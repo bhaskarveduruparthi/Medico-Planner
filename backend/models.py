@@ -147,6 +147,15 @@ class ErrorEntry(db.Model):
         return out
 
 
+class UserDoc(db.Model):
+    """Small JSON documents keyed by name (her edited routine)."""
+
+    __tablename__ = "user_doc"
+    key = db.Column(db.String(40), primary_key=True)
+    value = db.Column(db.JSON)
+    updated_at = db.Column(db.DateTime(timezone=True), default=now, onupdate=now)
+
+
 class Setting(db.Model):
     __tablename__ = "setting"
     key = db.Column(db.String(40), primary_key=True)

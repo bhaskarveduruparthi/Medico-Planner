@@ -1,7 +1,8 @@
 import { HttpClient, HttpErrorResponse, HttpHeaders } from '@angular/common/http';
 import { Injectable, computed, inject, signal } from '@angular/core';
 import { firstValueFrom } from 'rxjs';
-import { DayProgress, ErrorEntry, GtResult, Plan, Settings, SubjectState, SubjectStatus, UserData } from './models';
+import { DayProgress, GtResult, Plan, Settings, SubjectState, SubjectStatus, UserData } from './models';
+import { Routine, defaultRoutine } from './routine';
 import { todayIso } from './util';
 
 interface OutboxItem {
@@ -17,7 +18,8 @@ const EMPTY: UserData = {
     gts: {},
     subjects: [],
     errors: [],
-    settings: { marksCorrect: 4, marksNegative: 1, questionsPerGt: 200 }
+    settings: { marksCorrect: 4, marksNegative: 1, questionsPerGt: 200 },
+    routine: null
 };
 
 function read<T>(key: string, fallback: T): T {
@@ -58,6 +60,16 @@ export class Store {
 
     readonly pending = computed(() => this.outbox().length);
     readonly ready = computed(() => this.plan() !== null);
+
+    /** Her routine if she has edited it, else the workbook's. */
+    readonly routine = computed<Routine | null>(() => {
+        const plan = this.plan();
+        if (!plan) return null;
+        const base = defaultRoutine(plan);
+        const mine = this.data().routine;
+        return mine ? { study: mine.study ?? base.study, test: mine.test ?? base.test, buffer: mine.buffer ?? base.buffer } : base;
+    });
+    readonly routineEdited = computed(() => !!this.data().routine);
 
     private flushing = false;
 
@@ -256,21 +268,12 @@ export class Store {
         this.queue({ method: 'PUT', url: `/api/subject-status?k=${encodeURIComponent(subject)}-${rev}`, body: { ...rec } });
     }
 
-    saveError(entry: ErrorEntry) {
+    /** Save her whole routine; null goes back to the workbook's. */
+    saveRoutine(routine: Routine | null) {
         const d = structuredClone(this.data());
-        const i = d.errors.findIndex((e) => e.id === entry.id);
-        if (i >= 0) d.errors[i] = entry;
-        else d.errors.unshift({ ...entry, createdAt: new Date().toISOString() });
+        d.routine = routine;
         this.setData(d);
-        const { id, createdAt, ...body } = entry;
-        this.queue({ method: 'PUT', url: `/api/errors/${id}`, body });
-    }
-
-    deleteError(id: string) {
-        const d = structuredClone(this.data());
-        d.errors = d.errors.filter((e) => e.id !== id);
-        this.setData(d);
-        this.queue({ method: 'DELETE', url: `/api/errors/${id}` });
+        this.queue({ method: 'PUT', url: '/api/routine', body: { routine } });
     }
 
     saveSettings(patch: Partial<Settings>) {

@@ -82,10 +82,11 @@ def build_summary(plan, data, today_iso=None):
         sc = _score(r, settings)
         if sc is not None:
             att = r["correct"] + (r.get("incorrect") or 0)
-            gts.append({"no": g["no"], "score": sc, "accuracy": round(r["correct"] / att, 3) if att else None,
-                        "analysed": bool(r.get("analysisDone"))})
+            gts.append({"no": g["no"], "score": sc, "accuracy": round(r["correct"] / att, 3) if att else None})
     nxt = next((g for g in plan["gts"] if g["date"] >= today and not (data["gts"].get(g["no"]) or {}).get("correct")), None)
 
+    mcq_att = sum((x.get("mcqAttempted") or 0) for x in prog.values())
+    mcq_cor = sum((x.get("mcqCorrect") or 0) for x in prog.values())
     subjects_done = sum(1 for s in data["subjects"] if s.get("status") == "Completed")
     open_errors = [e for e in data["errors"] if not e.get("resolved")]
     days_left = (date.fromisoformat(plan["examDate"]) - date.fromisoformat(today)).days
@@ -122,6 +123,7 @@ def build_summary(plan, data, today_iso=None):
         "daysDone": sum(1 for x in prog.values() if x.get("status") == "Yes"),
         "backlog": sum(1 for x in days if x["date"] < today and (prog.get(x["date"]) or {}).get("status") != "Yes"),
         "revisions": {"done": subjects_done, "total": 76},
+        "mcqAccuracy": round(mcq_cor / mcq_att, 3) if mcq_att else None,
         "openErrors": len(open_errors),
         "highOpen": sum(1 for e in open_errors if e.get("priority") == "High"),
     }

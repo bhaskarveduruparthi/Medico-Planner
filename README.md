@@ -1,6 +1,6 @@
 # Medico Planner – NEET PG 2027 (Angular + Flask PWA)
 
-This is the *NEET PG 2027 Revision Planner* workbook turned into an installable app for iPad and iPhone. It covers the 125-day plan (16 Jan to 20 May 2027), the nightly progress log, 26 grand tests, the 19 × 4 subject tracker, the error notebook and the dashboard.
+This is the *NEET PG 2027 Revision Planner* workbook turned into an installable app for iPad and iPhone. It covers the 125-day plan (16 Jan to 20 May 2027), the nightly progress log, 26 grand tests (correct / incorrect), the 19 × 4 subject tracker, an editable daily routine and the dashboard.
 
 ```
 src/, public/, angular.json   Angular 21 + PrimeNG 21 (Aura) + Tailwind 4 (Sakai-NG stack), zoneless, signals, service worker
@@ -16,10 +16,10 @@ requirements.txt              Python dependencies
 
 | | iPhone | iPad portrait | iPad landscape |
 |---|---|---|---|
-| Navigation | Bottom tab bar (Today, Plan, Tests, Notebook, More) | Icon rail | Full sidebar |
+| Navigation | Bottom tab bar (Today, Plan, Tests, Progress, More) | Icon rail | Full sidebar |
 | Today | Plan, then tonight's log | Same, wider | Plan and log side by side |
 | Plan | Month grid, then a day list (tap opens the day) | Month grid with the selected day below | Grid with the day beside it |
-| Grand tests / Notebook | List, or editor with a Back link | List and editor side by side | Same |
+| Grand tests | List, or marks editor with a Back link | List and editor side by side | Same |
 
 - **Safe areas:** it respects the notch and home indicator, opens full screen from the Home Screen, and inputs use 16 px text so iOS doesn't zoom in.
 - **Touch-friendly input:** number fields have large − / + steppers. Pickers use iOS's native wheel and date pickers.
@@ -75,8 +75,8 @@ A home-screen web app can't add widgets on iOS, so the widgets run in the free *
 | Size | Shows |
 |---|---|
 | Small | Day N of 125, today's subjects in the cycle colour, blocks done |
-| Medium | The same, plus days to 20 May, the next grand test, and days behind (or open errors) |
-| Large | Today's study blocks with ticks, the 7 days around today, the next test, recent GT scores, open errors |
+| Medium | The same, plus days to 20 May, the next grand test, and days behind (or MCQ accuracy) |
+| Large | Today's study blocks with ticks, the 7 days around today, the next test, recent GT scores, MCQ accuracy |
 | Lock Screen | A ring of today's blocks (circular), today plus the next test (rectangular), one line (inline) |
 
 The widgets refresh about every 20 minutes and just after midnight. Offline, they keep today's last copy. Tapping one opens the planner.
@@ -99,7 +99,7 @@ python3 scripts/extract.py backend/data/planner_template.xlsx backend/data/plan.
 | PUT | `/api/progress/<YYYY-MM-DD>` | Day log (partial updates) |
 | PUT | `/api/gts/<GT-01>` | Grand test result |
 | PUT | `/api/subject-status` | `{subject, rev, status, completedOn}` |
-| PUT / DELETE | `/api/errors/<uuid>` | Error notebook entry (the client creates the id) |
+| PUT | `/api/routine` | `{routine}`: her study / test / buffer day timings (`null` resets) |
 | PUT | `/api/settings` | Marking scheme |
 | GET | `/api/export.xlsx`, `/api/backup` · POST `/api/restore` | Files |
 

@@ -102,22 +102,20 @@ export class Shell {
         return d ? dayKind(d) : 'r1';
     });
 
-    private pendingGt = () => this.stats.gtSummary().pendingAnalysis;
-    private openErrors = () => this.stats.openErrors().length;
+    private missingGt = () => this.stats.gtSummary().missing;
 
     tabItems: NavItem[] = [
         { path: '/', label: 'Today', icon: 'pi-sun', tab: 'today', exact: true },
         { path: '/plan', label: 'Plan', icon: 'pi-calendar', tab: 'plan' },
-        { path: '/tests', label: 'Tests', icon: 'pi-stopwatch', tab: 'tests', badge: this.pendingGt },
-        { path: '/notebook', label: 'Notebook', icon: 'pi-book', tab: 'notebook' },
+        { path: '/tests', label: 'Tests', icon: 'pi-stopwatch', tab: 'tests', badge: this.missingGt },
+        { path: '/progress', label: 'Progress', icon: 'pi-chart-bar', tab: 'progress' },
         { path: '/more', label: 'More', icon: 'pi-ellipsis-h', tab: 'more' }
     ];
 
     railItems: NavItem[] = [
         { path: '/', label: 'Today', icon: 'pi-sun', tab: 'today', exact: true },
         { path: '/plan', label: 'Plan', icon: 'pi-calendar', tab: 'plan' },
-        { path: '/tests', label: 'Grand tests', icon: 'pi-stopwatch', tab: 'tests', badge: this.pendingGt },
-        { path: '/notebook', label: 'Notebook', icon: 'pi-book', tab: 'notebook' },
+        { path: '/tests', label: 'Grand tests', icon: 'pi-stopwatch', tab: 'tests', badge: this.missingGt },
         { path: '/progress', label: 'Progress', icon: 'pi-chart-bar', tab: 'progress' },
         { path: '/subjects', label: 'Subjects', icon: 'pi-list-check', tab: 'subjects' },
         { path: '/guide', label: 'Routine', icon: 'pi-clock', tab: 'guide' },

@@ -4,10 +4,8 @@ import { toSignal } from '@angular/core/rxjs-interop';
 import { FormsModule } from '@angular/forms';
 import { ActivatedRoute, Router, RouterLink } from '@angular/router';
 import { ChartModule } from 'primeng/chart';
-import { InputTextModule } from 'primeng/inputtext';
-import { TextareaModule } from 'primeng/textarea';
 import { map } from 'rxjs';
-import { GT_MISTAKES, GtResult } from '../core/models';
+import { GtResult } from '../core/models';
 import { Stats } from '../core/stats.service';
 import { Store } from '../core/store.service';
 import { ThemeService } from '../core/theme.service';
@@ -19,7 +17,7 @@ type Row = ReturnType<Stats['gtRows']>[number];
 
 @Component({
     selector: 'app-tests',
-    imports: [NgTemplateOutlet, RouterLink, FormsModule, ChartModule, InputTextModule, TextareaModule, Stepper],
+    imports: [NgTemplateOutlet, RouterLink, FormsModule, ChartModule, Stepper],
     template: `
         <div class="page kind-gt">
             <header class="page-head" [class.only-ipad]="!!selectedNo()">
@@ -45,9 +43,7 @@ type Row = ReturnType<Stats['gtRows']>[number];
                                     @case ('done') {
                                         <span style="text-align:right">
                                             <span class="value" style="font-weight:600;color:var(--ink)">{{ r.score }}</span>
-                                            @if (!r.result?.analysisDone) {
-                                                <span class="sub" style="display:block;color:var(--warn)">Analysis due</span>
-                                            } @else if (r.delta != null) {
+                                            @if (r.delta != null) {
                                                 <span class="sub tnum" style="display:block" [style.color]="r.delta >= 0 ? 'var(--good)' : 'var(--bad)'">{{ r.delta >= 0 ? '▲' : '▼' }} {{ abs(r.delta) }}</span>
                                             }
                                         </span>
@@ -80,63 +76,30 @@ type Row = ReturnType<Stats['gtRows']>[number];
                             <div class="targets" style="margin-top:0;border-top:0;padding-top:0">
                                 <div><b>{{ liveScore() ?? '–' }}</b><span>Score / {{ maxScore() }}</span></div>
                                 <div><b>{{ liveAccuracy() }}</b><span>Accuracy</span></div>
-                                <div><b>{{ unattempted() ?? '–' }}</b><span>Unattempted</span></div>
-                                <div><b>{{ mistakeTotal() }}</b><span>Mistakes</span></div>
+                                <div><b>{{ attempted() ?? '–' }}</b><span>Attempted</span></div>
+                                <div><b>{{ unattempted() ?? '–' }}</b><span>Left blank</span></div>
                             </div>
                         </section>
 
                         <h3 class="group-title" style="margin-top:22px">
-                            <span>Result</span>
+                            <span>Marks</span>
                             <span class="save-state">{{ saved() ? (store.pending() ? 'Saved on this device' : 'Saved') : '' }}</span>
                         </h3>
                         <div class="group pad">
-                            <div class="fields three">
+                            <div class="fields">
                                 <div class="field">
                                     <label for="gt-c">Correct</label>
                                     <app-stepper inputId="gt-c" label="Correct" [max]="settings().questionsPerGt" [value]="form().correct" (changed)="set('correct', $event)" />
+                                    <span class="hint">+{{ settings().marksCorrect }} each</span>
                                 </div>
                                 <div class="field">
                                     <label for="gt-i">Incorrect</label>
                                     <app-stepper inputId="gt-i" label="Incorrect" [max]="settings().questionsPerGt" [value]="form().incorrect" (changed)="set('incorrect', $event)" />
-                                </div>
-                                <div class="field full-phone">
-                                    <label for="gt-r">Rank or percentile</label>
-                                    <input pInputText id="gt-r" [ngModel]="form().rank" (ngModelChange)="set('rank', $event, 800)" placeholder="e.g. 4,210" />
+                                    <span class="hint">−{{ settings().marksNegative }} each</span>
                                 </div>
                             </div>
+                            <p class="muted" style="font-size:13px;margin:14px 0 0">{{ settings().questionsPerGt }} questions. The rest count as left blank. Marking can be changed in Settings.</p>
                         </div>
-
-                        <h3 class="group-title" style="margin-top:22px">Why the marks were lost</h3>
-                        <div class="group pad">
-                            <div class="fields three">
-                                @for (m of mistakes; track m.key) {
-                                    <div class="field">
-                                        <label [for]="'gt-' + m.key">{{ m.label }}</label>
-                                        <app-stepper [inputId]="'gt-' + m.key" [label]="m.label" [max]="settings().questionsPerGt" [value]="$any(form()[m.key])" (changed)="set(m.key, $event)" />
-                                    </div>
-                                }
-                            </div>
-                        </div>
-
-                        <h3 class="group-title" style="margin-top:22px">Analysis</h3>
-                        <div class="group pad">
-                            <div class="field">
-                                <label id="gt-ad">Analysis completed?</label>
-                                <div class="segmented" role="radiogroup" aria-labelledby="gt-ad">
-                                    <button type="button" role="radio" class="yes" [class.on]="form().analysisDone" [attr.aria-checked]="form().analysisDone" (click)="set('analysisDone', true, 0)">Yes, analysed</button>
-                                    <button type="button" role="radio" [class.on]="!form().analysisDone" [attr.aria-checked]="!form().analysisDone" (click)="set('analysisDone', false, 0)">Not yet</button>
-                                </div>
-                            </div>
-                            <div class="field mt">
-                                <label for="gt-w">Weak subjects</label>
-                                <input pInputText id="gt-w" [ngModel]="form().weakSubjects" (ngModelChange)="set('weakSubjects', $event, 800)" placeholder="e.g. PSM, Pharmacology" />
-                            </div>
-                            <div class="field mt">
-                                <label for="gt-a">Action points</label>
-                                <textarea pTextarea id="gt-a" rows="3" [autoResize]="true" [ngModel]="form().actionPoints" (ngModelChange)="set('actionPoints', $event, 800)" placeholder="Three things to fix before the next test"></textarea>
-                            </div>
-                        </div>
-                        <p class="muted" style="font-size:13px;margin:12px 4px">Log individual wrong questions in the <a routerLink="/notebook" style="color:var(--accent);font-weight:600">error notebook</a>.</p>
                     } @else {
                         <div class="only-ipad"><ng-container *ngTemplateOutlet="summary" /></div>
                     }
@@ -168,7 +131,6 @@ type Row = ReturnType<Stats['gtRows']>[number];
             }
         </ng-template>
     `,
-    styles: [`@media (max-width: 767.98px) { .full-phone { grid-column: 1 / -1; } }`]
 })
 export class TestsPage {
     store = inject(Store);
@@ -177,7 +139,6 @@ export class TestsPage {
     private route = inject(ActivatedRoute);
     private router = inject(Router);
 
-    mistakes = GT_MISTAKES;
     selectedNo = toSignal(this.route.paramMap.pipe(map((p) => p.get('no'))), { initialValue: null });
     settings = computed(() => this.store.data().settings);
     selectedRow = computed<Row | null>(() => this.stats.gtRows().find((r) => r.plan.no === this.selectedNo()) ?? null);
@@ -207,7 +168,10 @@ export class TestsPage {
         const f = this.form();
         return f.correct == null ? null : this.settings().questionsPerGt - f.correct - (f.incorrect ?? 0);
     });
-    mistakeTotal = computed(() => GT_MISTAKES.reduce((s, m) => s + (Number(this.form()[m.key]) || 0), 0));
+    attempted = computed(() => {
+        const f = this.form();
+        return f.correct == null ? null : f.correct + (f.incorrect ?? 0);
+    });
 
     trendText = computed(() => {
         const t = this.stats.gtSummary().trend;

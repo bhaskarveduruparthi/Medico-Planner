@@ -18,7 +18,7 @@ from flask import Flask, abort, jsonify, request, send_file, send_from_directory
 
 from excel_export import build_workbook
 from widget_summary import build_summary
-from models import DEFAULT_SETTINGS, DayProgress, ErrorEntry, GtResult, Setting, SubjectStatus, db
+from models import DEFAULT_SETTINGS, DayProgress, ErrorEntry, GtResult, Setting, SubjectStatus, UserDoc, db
 
 BASE = Path(__file__).resolve().parent
 def _read_data(name: str) -> bytes:
@@ -40,6 +40,44 @@ SUBJECTS = [s["name"] for s in PLAN["subjects"]]
 DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 DAY_STATUS = {None, "Yes", "Partial", "No"}
 SUBJECT_STATUS = {"Not Started", "In Progress", "Completed"}
+ROUTINE_DAYS = ("study", "test", "buffer")
+TIME_RE = re.compile(r"^([01]\d|2[0-3]):[0-5]\d$")
+
+
+def clean_routine(value):
+    """Validate her routine: {study|test|buffer: [{id, start, end, label, activity, tag}]}. None resets it."""
+    if value is None:
+        return None
+    if not isinstance(value, dict):
+        abort(400, "routine must be an object")
+    out = {}
+    for day in ROUTINE_DAYS:
+        slots = value.get(day)
+        if slots is None:
+            continue
+        if not isinstance(slots, list) or len(slots) > 30:
+            abort(400, f"{day}: up to 30 slots")
+        clean = []
+        for s in slots:
+            if not isinstance(s, dict):
+                abort(400, "slot must be an object")
+            start, end = s.get("start") or None, s.get("end") or None
+            for v in (start, end):
+                if v is not None and (not isinstance(v, str) or not TIME_RE.match(v)):
+                    abort(400, "times must be HH:MM")
+            tag = s.get("tag") or None
+            if tag not in (None, "s1", "s2"):
+                abort(400, "bad tag")
+            clean.append({
+                "id": str(s.get("id") or "")[:40],
+                "start": start,
+                "end": end,
+                "label": (str(s["label"])[:40] if s.get("label") else None),
+                "activity": str(s.get("activity") or "")[:200],
+                "tag": tag,
+            })
+        out[day] = clean
+    return out
 
 
 def create_app():
@@ -133,6 +171,7 @@ def create_app():
             "subjects": [s.to_dict() for s in SubjectStatus.query.all()],
             "errors": [e.to_dict() for e in ErrorEntry.query.order_by(ErrorEntry.created_at.desc()).all()],
             "settings": settings_dict(),
+            "routine": (db.session.get(UserDoc, "routine").value if db.session.get(UserDoc, "routine") else None),
         }
 
     # ---------- auth ----------
@@ -283,6 +322,21 @@ def create_app():
             db.session.commit()
         return jsonify(ok=True)
 
+    @app.put("/api/routine")
+    def put_routine():
+        b = body()
+        routine = clean_routine(b.get("routine"))
+        doc = db.session.get(UserDoc, "routine")
+        if routine is None:
+            if doc:
+                db.session.delete(doc)
+        else:
+            doc = doc or UserDoc(key="routine")
+            doc.value = routine
+            db.session.add(doc)
+        db.session.commit()
+        return jsonify(routine=routine)
+
     @app.put("/api/settings")
     def put_settings():
         b = body()
@@ -326,6 +380,13 @@ def create_app():
         for s in b.get("subjects") or []:
             if s.get("subject") in SUBJECTS and s.get("rev") in (1, 2, 3, 4):
                 db.session.add(SubjectStatus(subject=s["subject"], rev=s["rev"], status=s.get("status"), completed_on=s.get("completedOn")))
+        if "routine" in b:
+            doc = db.session.get(UserDoc, "routine")
+            if doc:
+                db.session.delete(doc)
+            routine = clean_routine(b.get("routine"))
+            if routine is not None:
+                db.session.add(UserDoc(key="routine", value=routine))
         for e in b.get("errors") or []:
             if e.get("id"):
                 db.session.add(ErrorEntry(id=str(e["id"])[:40], **{c: e.get(k) for k, c in ErrorEntry.FIELDS.items()}))

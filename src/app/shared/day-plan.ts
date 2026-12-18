@@ -2,7 +2,8 @@ import { Component, computed, inject, input } from '@angular/core';
 import { RouterLink } from '@angular/router';
 import { PlanDay } from '../core/models';
 import { Store } from '../core/store.service';
-import { REV_NAMES, dayKind, fmtDate, sessionSlots, topicSections } from '../core/util';
+import { ROUTINE_DAYS, isNowSlot, routineDayOf, sessionContent, slotTime } from '../core/routine';
+import { REV_NAMES, dayKind, fmtDate, topicSections } from '../core/util';
 
 /** What the plan says for one day: subjects, targets, blocks to tick, sessions and topics. */
 @Component({
@@ -50,22 +51,30 @@ import { REV_NAMES, dayKind, fmtDate, sessionSlots, topicSections } from '../cor
         @if (d.gt) {
             <a class="group row mt" [routerLink]="['/tests', d.gt]" style="display:flex">
                 <span class="dot kind-gt"></span>
-                <span class="grow"><span class="title">Enter {{ d.gt }} score and analysis</span><span class="sub" style="display:block">Score, mistake categories and action points</span></span>
+                <span class="grow"><span class="title">Enter {{ d.gt }} marks</span><span class="sub" style="display:block">Correct and incorrect answers</span></span>
                 <i class="pi pi-chevron-right chev"></i>
             </a>
         }
 
-        <h3 class="group-title" style="margin-top:22px">Sessions</h3>
+        <h3 class="group-title" style="margin-top:22px">
+            <span>{{ routineTitle() }}</span>
+            <a [routerLink]="['/guide']" [queryParams]="{ day: routineKey() }" style="color:var(--accent);font-weight:600">Edit times</a>
+        </h3>
         <div class="group timeline">
             @for (s of slots(); track $index) {
                 <div class="slot" [class.now]="s.now">
                     <time>{{ s.time || '—' }}</time>
-                    <div>{{ s.text }}</div>
+                    <div>
+                        {{ s.text }}
+                        @if (s.extra) {
+                            <span style="display:block;font-weight:600;color:color-mix(in srgb, var(--accent) 85%, var(--ink))">{{ s.extra }}</span>
+                        }
+                    </div>
                 </div>
             }
             @if (d.gtAnalysis && !d.gt) {
                 <div class="slot">
-                    <time>Recall slot</time>
+                    <time>Note</time>
                     <div>{{ d.gtAnalysis }}</div>
                 </div>
             }
@@ -114,15 +123,20 @@ export class DayPlan {
 
     sections = computed(() => topicSections(this.day().topics));
 
+    routineKey = computed(() => routineDayOf(this.day()));
+    routineTitle = computed(() => `${ROUTINE_DAYS.find((x) => x.key === this.routineKey())!.label} routine`);
+
+    /** Her routine for this kind of day, with the day's subjects in the Session 1 / 2 slots. */
     slots = computed(() => {
-        const isToday = this.day().date === this.store.today();
-        const now = new Date();
-        const mins = now.getHours() * 60 + now.getMinutes();
-        return sessionSlots(this.day().sessionPlan).map((s) => {
-            const m = s.time.match(/(\d{2}):(\d{2})–(\d{2}):(\d{2})/);
-            const inside = !!m && isToday && mins >= +m[1] * 60 + +m[2] && mins < +m[3] * 60 + +m[4];
-            return { ...s, now: inside };
-        });
+        const day = this.day();
+        const isToday = day.date === this.store.today();
+        const content = sessionContent(day);
+        return (this.store.routine()?.[this.routineKey()] ?? []).map((s) => ({
+            time: slotTime(s),
+            text: s.activity,
+            extra: s.tag ? content[s.tag] : null,
+            now: isToday && isNowSlot(s)
+        }));
     });
 
     isDone(i: number) {

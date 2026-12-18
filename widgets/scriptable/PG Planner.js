@@ -327,7 +327,7 @@ function mediumWidget(res) {
   const facts = [[String(d.daysLeft), "days to 20 May", C.ink]];
   if (d.nextGt) facts.push([d.nextGt.no, whenText(d.nextGt.inDays, d.nextGt.weekday), kindColor("gt")]);
   if (d.phase === "during" && d.backlog > 0) facts.push([String(d.backlog), d.backlog === 1 ? "day behind" : "days behind", C.bad]);
-  else facts.push([String(d.openErrors), d.openErrors === 1 ? "open error" : "open errors", C.ink]);
+  else facts.push([d.mcqAccuracy == null ? "–" : `${Math.round(d.mcqAccuracy * 100)}%`, "MCQ accuracy", C.ink]);
   for (const [v, label, color] of facts) {
     const f = vstack(right, 0);
     addText(f, v, 17, "bold", color, { scale: 0.7 });
@@ -407,10 +407,10 @@ function largeWidget(res) {
     addText(sc, "After GT-01", 13, "semibold", C.ink2);
   }
   bottom.addSpacer();
-  const er = vstack(bottom, 0);
-  addText(er, "Errors open", 11, "medium", C.ink3);
-  addText(er, String(d.openErrors), 15, "bold", d.highOpen ? C.bad : C.ink);
-  addText(er, d.highOpen ? `${d.highOpen} high` : " ", 11, "medium", C.ink2);
+  const mc = vstack(bottom, 0);
+  addText(mc, "MCQ accuracy", 11, "medium", C.ink3);
+  addText(mc, d.mcqAccuracy == null ? "–" : `${Math.round(d.mcqAccuracy * 100)}%`, 15, "bold", C.ink);
+  addText(mc, `${d.revisions.done}/76 revised`, 11, "medium", C.ink2);
   staleNote(w, res);
   return w;
 }

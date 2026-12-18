@@ -146,8 +146,8 @@ def build_workbook(template_path, plan, data):
                          ("S", "misinterpretation"), ("T", "timeMgmt"), ("V", "weakSubjects"),
                          ("X", "actionPoints")):
             gtt.set(f"{col}{r}", g.get(key))
-        if g.get("correct") is not None or g.get("analysisDone"):
-            gtt.set(f"W{r}", "Yes" if g.get("analysisDone") else "No")
+        if g.get("analysisDone"):
+            gtt.set(f"W{r}", "Yes")
 
     srt = sheets["Subject Revision Tracker"]
     rows = {s["name"]: s["row"] for s in plan["subjects"]}

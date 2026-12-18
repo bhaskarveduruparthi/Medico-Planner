@@ -84,17 +84,6 @@ export function shortLabel(day: PlanDay): string {
     return day.subjects;
 }
 
-/** Parse "S1 08:45–11:45: ANAT – x\nS2 ..." or "09:00–12:30 GT | 14:00–17:30 Analysis" into slots. */
-export function sessionSlots(plan: string | null): { time: string; text: string }[] {
-    if (!plan) return [];
-    const parts = plan.split(/\n|\s\|\s/).map((s) => s.trim()).filter(Boolean);
-    return parts.map((p) => {
-        const m = p.match(/^(S\d\s)?(\d{2}:\d{2}–\d{2}:\d{2}):?\s*(.*)$/);
-        if (m) return { time: (m[1] ?? '') + m[2], text: m[3] };
-        return { time: '', text: p };
-    });
-}
-
 /** Split "Anatomy: A (x); B (y)\nPhysiology: ...\nFocus: ..." into subject sections. */
 export function topicSections(text: string | null): { title: string; items: string[] }[] {
     if (!text) return [];

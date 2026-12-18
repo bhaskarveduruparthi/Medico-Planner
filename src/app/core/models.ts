@@ -1,3 +1,5 @@
+import type { Routine } from './routine';
+
 export interface Block {
     i: number;
     subject: string;
@@ -141,13 +143,5 @@ export interface UserData {
     subjects: SubjectStatus[];
     errors: ErrorEntry[];
     settings: Settings;
+    routine: Routine | null;
 }
-
-export const GT_MISTAKES: { key: keyof GtResult; label: string }[] = [
-    { key: 'conceptual', label: 'Conceptual' },
-    { key: 'knowledgeGap', label: 'Knowledge gap' },
-    { key: 'silly', label: 'Silly' },
-    { key: 'incorrectGuess', label: 'Incorrect guess' },
-    { key: 'misinterpretation', label: 'Misread question' },
-    { key: 'timeMgmt', label: 'Time management' }
-];

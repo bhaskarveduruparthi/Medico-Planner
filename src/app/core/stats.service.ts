@@ -1,5 +1,5 @@
 import { Injectable, computed, inject } from '@angular/core';
-import { GT_MISTAKES, GtResult, PlanDay } from './models';
+import { GtResult, PlanDay } from './models';
 import { Store } from './store.service';
 import { addDays, completion, daysBetween, gtAccuracy, gtScore } from './util';
 
@@ -99,17 +99,10 @@ export class Stats {
             latest: latest ?? null,
             trend: latest && previous ? (latest.score as number) - (previous.score as number) : null,
             avgAccuracy: done.length ? done.reduce((a, r) => a + (r.accuracy ?? 0), 0) / done.length : null,
-            pendingAnalysis: done.filter((r) => !r.result?.analysisDone).length,
+            missing: this.gtRows().filter((r) => r.state === 'missing').length,
             next: this.gtRows().find((r) => r.state === 'today' || r.state === 'upcoming') ?? null
         };
     });
-
-    readonly mistakeTotals = computed(() =>
-        GT_MISTAKES.map((m) => ({
-            label: m.label,
-            value: Object.values(this.store.data().gts).reduce((s, g) => s + (Number(g[m.key]) || 0), 0)
-        }))
-    );
 
     readonly revisionProgress = computed(() => {
         const subs = this.store.data().subjects;
@@ -129,7 +122,7 @@ export class Stats {
         return [...count.values()].filter((n) => n === 4).length;
     });
 
-    readonly openErrors = computed(() => this.store.data().errors.filter((e) => !e.resolved));
+    readonly daysDone = computed(() => Object.values(this.store.data().progress).filter((p) => p.status === 'Yes').length);
 
     /** Weekly planned vs effective hours, weeks starting Saturday 16 Jan like the workbook. */
     readonly weeks = computed(() => {

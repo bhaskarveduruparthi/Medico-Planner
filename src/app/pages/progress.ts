@@ -25,8 +25,8 @@ import { baseChartOptions, cssVar } from '../shared/chart-theme';
                 <a class="tile" routerLink="/plan"><span class="k">Backlog</span><span class="v" [style.color]="stats.backlog().length ? 'var(--bad)' : null">{{ stats.backlog().length }}</span><span class="h">past days not marked done</span></a>
                 <div class="tile"><span class="k">Study hours</span><span class="v">{{ round(stats.hoursDone()) }}</span><span class="h">of {{ round(stats.hoursPlanned()) }} planned</span></div>
                 <div class="tile"><span class="k">MCQs attempted</span><span class="v">{{ stats.mcq().attempted.toLocaleString('en-IN') }}</span><span class="h">accuracy {{ pctFn(stats.mcq().accuracy) }}</span></div>
-                <a class="tile" routerLink="/tests"><span class="k">Grand tests</span><span class="v">{{ stats.gtSummary().attempted }}</span><span class="h">of 26, {{ stats.gtSummary().pendingAnalysis }} awaiting analysis</span></a>
-                <a class="tile" routerLink="/notebook"><span class="k">Open errors</span><span class="v">{{ stats.openErrors().length }}</span><span class="h">in the error notebook</span></a>
+                <a class="tile" routerLink="/tests"><span class="k">Grand tests</span><span class="v">{{ stats.gtSummary().attempted }}</span><span class="h">of 26, average {{ roundN(stats.gtSummary().average) }}</span></a>
+                <a class="tile" routerLink="/plan"><span class="k">Days done</span><span class="v">{{ stats.daysDone() }}</span><span class="h">of 125 marked done</span></a>
             </div>
 
             <div class="two-col" style="margin-top:4px">
@@ -59,12 +59,12 @@ import { baseChartOptions, cssVar } from '../shared/chart-theme';
                         }
                     </div>
 
-                    <h3 class="group-title" style="margin-top:22px">Where grand-test marks went</h3>
+                    <h3 class="group-title" style="margin-top:22px">MCQ accuracy by week</h3>
                     <div class="group pad">
-                        @if (mistakeSum() > 0) {
-                            <div class="chart-box" style="height:220px"><p-chart type="bar" [data]="mistakeData()" [options]="hbarOptions()" height="100%" /></div>
+                        @if (stats.mcq().attempted > 0) {
+                            <div class="chart-box" style="height:220px"><p-chart type="line" [data]="accuracyData()" [options]="pctOptions()" height="100%" /></div>
                         } @else {
-                            <div class="empty"><i class="pi pi-filter"></i>Tag mistakes on each grand test to see the pattern here.</div>
+                            <div class="empty"><i class="pi pi-percentage"></i>Accuracy appears after the first night's MCQ log.</div>
                         }
                     </div>
 
@@ -93,7 +93,7 @@ export class ProgressPage {
     pctFn = (v: number | null) => pct(v);
     round = (v: number) => Math.round(v).toLocaleString('en-IN');
     fmt = (iso: string) => fmtDate(iso);
-    mistakeSum = computed(() => this.stats.mistakeTotals().reduce((s, m) => s + m.value, 0));
+    roundN = (v: number | null) => (v == null ? '–' : Math.round(v));
 
     hoursData = computed(() => {
         this.theme.mode();
@@ -116,10 +116,13 @@ export class ProgressPage {
         };
     });
 
-    mistakeData = computed(() => {
+    accuracyData = computed(() => {
         this.theme.mode();
-        const m = this.stats.mistakeTotals();
-        return { labels: m.map((x) => x.label), datasets: [{ label: 'Questions', data: m.map((x) => x.value), backgroundColor: cssVar('--r4'), borderRadius: 4 }] };
+        const w = this.stats.weeks().filter((x) => x.mcqs > 0);
+        return {
+            labels: w.map((x) => fmtDate(x.start)),
+            datasets: [{ label: 'Accuracy %', data: w.map((x) => Math.round((x.correct / x.mcqs) * 100)), borderColor: cssVar('--r1'), backgroundColor: cssVar('--r1'), tension: 0.3, pointRadius: 3 }]
+        };
     });
 
     barOptions = computed(() => {
@@ -132,10 +135,11 @@ export class ProgressPage {
         o.plugins.legend.display = false;
         return o;
     });
-    hbarOptions = computed(() => {
+    pctOptions = computed(() => {
         this.theme.mode();
-        const o = baseChartOptions({ indexAxis: 'y' }) as { plugins: { legend: { display?: boolean } } };
+        const o = baseChartOptions() as { plugins: { legend: { display?: boolean } }; scales: { y: Record<string, unknown> } };
         o.plugins.legend.display = false;
+        o.scales.y = { ...o.scales.y, beginAtZero: false, suggestedMin: 40, max: 100 };
         return o;
     });
 }
