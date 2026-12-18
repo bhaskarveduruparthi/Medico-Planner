@@ -57,8 +57,10 @@ def create_app():
         data_dir = Path(os.environ.get("DATA_DIR", "/tmp" if db_missing else BASE / "instance"))
         data_dir.mkdir(parents=True, exist_ok=True)
         db_url = f"sqlite:///{data_dir / 'planner.db'}"
-    if db_url.startswith("postgres://"):  # Heroku/Render/Neon style URLs
-        db_url = db_url.replace("postgres://", "postgresql://", 1)
+    # Use the psycopg 3 driver explicitly (postgres:// and postgresql:// both come from providers).
+    for prefix in ("postgres://", "postgresql://"):
+        if db_url.startswith(prefix):
+            db_url = "postgresql+psycopg://" + db_url[len(prefix):]
     app.config["SQLALCHEMY_DATABASE_URI"] = db_url
     engine_opts = {"pool_pre_ping": True}
     if db_url.startswith("postgresql"):
