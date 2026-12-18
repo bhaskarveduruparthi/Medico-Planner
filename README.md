@@ -64,22 +64,28 @@ For live reload, run `python backend/app.py` in one terminal and `npm start` in 
 
 ## Home Screen & Lock Screen widgets (iPhone / iPad)
 
-A home-screen web app can't add widgets on iOS, so the widgets run in the free **Scriptable** app and read `/api/widget`, a small summary that uses the same passcode.
+A home-screen web app can't add widgets on iOS, so the widgets run in the free **Scriptable** app and read `/api/widget`, a small summary behind the same passcode. There are six analytics widgets, one script each, in `widgets/scriptable/`:
+
+| Script | Small | Medium | Large | Lock Screen |
+|---|---|---|---|---|
+| **PG Today** | Today's subject, blocks done | + days to 20 May, next GT, days behind | Blocks with ticks, 7-day strip, next test, accuracy | Today's blocks ring |
+| **PG Scores** | Latest GT score, change, last 8 bars | Latest, average, best + all 26 test slots | Latest, average, best, accuracy, big chart, next test | Latest score ring |
+| **PG Revisions** | % of the syllabus, R1–R4 columns | R1–R4 progress bars | Bars + the 19 subjects of the current revision | % revised ring |
+| **PG MCQs** | Overall accuracy, accuracy by week | + attempted, this week | Accuracy and questions by week, today vs target | Accuracy ring |
+| **PG Hours** | Hours in the last 7 days vs plan | + planned vs studied by week | Per day, in all, % of plan, weekly chart | 7-day hours ring |
+| **PG Consistency** | Current streak, last 14 days | Streak + the whole 125-day map | Streak, best, done, behind + large 125-day map | Streak ring |
+
+Setup on the iPad / iPhone:
 
 1. Install **Scriptable** from the App Store.
-2. Open `widgets/scriptable/PG Planner.js`, copy all of it, and in Scriptable tap **+**, paste, and name the script **PG Planner**.
-3. Tap ▶ once and enter the planner passcode. It is stored in the iOS Keychain, not in the script.
-4. **Home Screen:** touch and hold → **Edit → Add Widget → Scriptable** → pick Small, Medium or Large → tap the new widget → **Script: PG Planner**.
-   **Lock Screen:** touch and hold the Lock Screen → **Customize → Lock Screen** → tap the widget area → **Scriptable** → tap it → **Script: PG Planner**.
+2. For each widget you want: in Scriptable tap **+**, paste the whole file (e.g. `PG Scores.js`) and name it the same.
+3. Run any one of them once (▶) and enter the planner passcode. It is stored in the iOS Keychain and shared by all six.
+4. **Home Screen:** touch and hold → **Edit → Add Widget → Scriptable** → pick a size → tap the widget → **Script:** choose the one you want. Add as many as you like.
+   **Lock Screen:** **Customize → Lock Screen** → add a Scriptable widget → tap it → **Script:** choose one.
 
-| Size | Shows |
-|---|---|
-| Small | Day N of 125, today's subjects in the cycle colour, blocks done |
-| Medium | The same, plus days to 20 May, the next grand test, and days behind (or MCQ accuracy) |
-| Large | Today's study blocks with ticks, the 7 days around today, the next test, recent GT scores, MCQ accuracy |
-| Lock Screen | A ring of today's blocks (circular), today plus the next test (rectangular), one line (inline) |
+Any of the scripts can show another view if you type `today`, `scores`, `revisions`, `mcq`, `hours` or `consistency` in the widget's **Parameter** field. The widgets refresh about every 20 minutes and just after midnight, keep today's last copy offline, and open the matching page of the planner when tapped.
 
-The widgets refresh about every 20 minutes and just after midnight. Offline, they keep today's last copy. Tapping one opens the planner.
+The six files are generated from `widgets/scriptable/src/planner-widgets.js`: run `node scripts/build-widgets.mjs` after editing it.
 
 ## Updating the plan
 

@@ -91,7 +91,10 @@ def build_summary(plan, data, today_iso=None):
     open_errors = [e for e in data["errors"] if not e.get("resolved")]
     days_left = (date.fromisoformat(plan["examDate"]) - date.fromisoformat(today)).days
 
+    analytics = _analytics(plan, data, today, d)
+
     return {
+        **analytics,
         "today": today,
         "phase": phase,
         "daysLeft": max(0, days_left),
@@ -126,4 +129,113 @@ def build_summary(plan, data, today_iso=None):
         "mcqAccuracy": round(mcq_cor / mcq_att, 3) if mcq_att else None,
         "openErrors": len(open_errors),
         "highOpen": sum(1 for e in open_errors if e.get("priority") == "High"),
+    }
+
+
+def _analytics(plan, data, today, focus):
+    """Series for the analytics widgets: scores, revisions, MCQs, hours and consistency."""
+    days = plan["days"]
+    prog = data["progress"]
+    settings = data["settings"]
+    start = date.fromisoformat(plan["startDate"])
+    end = date.fromisoformat(plan["endDate"])
+    t = date.fromisoformat(today)
+
+    # Weeks run Saturday to Friday from the plan's first day, as in the workbook.
+    weeks = []
+    ws = start
+    while ws <= end:
+        we = ws + timedelta(days=6)
+        span = [x for x in days if ws.isoformat() <= x["date"] <= we.isoformat()]
+        att = sum((prog.get(x["date"]) or {}).get("mcqAttempted") or 0 for x in span)
+        cor = sum((prog.get(x["date"]) or {}).get("mcqCorrect") or 0 for x in span)
+        weeks.append({
+            "label": f"{ws.day} {ws.strftime('%b')}",
+            "planned": round(sum(x["plannedHours"] for x in span), 1),
+            "hours": round(sum((prog.get(x["date"]) or {}).get("hours") or 0 for x in span), 1),
+            "mcqs": att,
+            "accuracy": round(cor / att, 3) if att else None,
+            "past": ws <= t,
+        })
+        ws += timedelta(days=7)
+    current_week = max(0, min(len(weeks) - 1, (t - start).days // 7)) if t >= start else -1
+    shown = weeks[: current_week + 1][-8:] if current_week >= 0 else []
+
+    # Consistency: one character per plan day.
+    code = []
+    for x in days:
+        st = (prog.get(x["date"]) or {}).get("status")
+        if st == "Yes":
+            code.append("y")
+        elif st == "Partial":
+            code.append("p")
+        elif st == "No":
+            code.append("n")
+        elif x["date"] < today:
+            code.append("m")
+        else:
+            code.append("f")
+    statuses = "".join(code)
+    best = run = 0
+    for c in code[: max(0, min(len(days), (t - start).days + 1))]:
+        run = run + 1 if c == "y" else 0
+        best = max(best, run)
+    current = 0
+    idx_today = (t - start).days
+    i = min(idx_today, len(days) - 1)
+    if 0 <= i < len(days) and code[i] != "y":
+        i -= 1  # today not done yet: count the streak up to yesterday
+    while i >= 0 and code[i] == "y":
+        current += 1
+        i -= 1
+
+    # Revisions: counts per cycle and each subject's status in the current one.
+    rev_now = focus["rev"] if t >= start else 1
+    status_of = {(s["subject"], s["rev"]): s.get("status") or "Not Started" for s in data["subjects"]}
+    revs = []
+    for r in (1, 2, 3, 4):
+        st = [status_of.get((s["name"], r), "Not Started") for s in plan["subjects"]]
+        revs.append({"rev": r, "done": st.count("Completed"), "doing": st.count("In Progress")})
+    subjects = [
+        {"abbr": ABBR.get(s["name"], s["name"]), "status": status_of.get((s["name"], rev_now), "Not Started")}
+        for s in plan["subjects"]
+    ]
+
+    # Grand tests: every entered score, plus summary numbers.
+    scored = []
+    for g in plan["gts"]:
+        sc = _score(data["gts"].get(g["no"]), settings)
+        if sc is not None:
+            r = data["gts"][g["no"]]
+            att = r["correct"] + (r.get("incorrect") or 0)
+            scored.append({"no": g["no"], "score": sc, "accuracy": round(r["correct"] / att, 3) if att else None})
+    vals = [s["score"] for s in scored]
+    accs = [s["accuracy"] for s in scored if s["accuracy"] is not None]
+
+    tot_att = sum((x.get("mcqAttempted") or 0) for x in prog.values())
+    last7 = [x for x in days if (t - timedelta(days=6)).isoformat() <= x["date"] <= today]
+    hours7 = sum((prog.get(x["date"]) or {}).get("hours") or 0 for x in last7)
+
+    return {
+        "weeks": shown,
+        "weekIndex": current_week,
+        "statuses": statuses,
+        "streak": {"current": current, "best": best},
+        "revisionNow": rev_now,
+        "revisionsByCycle": revs,
+        "subjectsNow": subjects,
+        "allScores": scored,
+        "scoreStats": {
+            "count": len(scored),
+            "average": round(sum(vals) / len(vals), 1) if vals else None,
+            "best": max(vals) if vals else None,
+            "latest": vals[-1] if vals else None,
+            "delta": vals[-1] - vals[-2] if len(vals) > 1 else None,
+            "avgAccuracy": round(sum(accs) / len(accs), 3) if accs else None,
+        },
+        "mcqTotal": tot_att,
+        "hoursTotal": round(sum((x.get("hours") or 0) for x in prog.values()), 1),
+        "hoursPlanned": round(sum(x["plannedHours"] for x in days), 1),
+        "hoursLast7": round(hours7, 1),
+        "plannedLast7": round(sum(x["plannedHours"] for x in last7), 1),
     }
