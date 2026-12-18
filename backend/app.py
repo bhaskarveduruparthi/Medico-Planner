@@ -17,6 +17,7 @@ from pathlib import Path
 from flask import Flask, abort, jsonify, request, send_file, send_from_directory
 
 from excel_export import build_workbook
+from widget_summary import build_summary
 from models import DEFAULT_SETTINGS, DayProgress, ErrorEntry, GtResult, Setting, SubjectStatus, db
 
 BASE = Path(__file__).resolve().parent
@@ -175,6 +176,15 @@ def create_app():
     @app.get("/api/data")
     def data():
         return jsonify(user_data())
+
+    @app.get("/api/widget")
+    def widget():
+        """Small summary for Home Screen widgets. ?date=YYYY-MM-DD is the device's local date."""
+        day = request.args.get("date")
+        day = opt_date(day) if day else None
+        resp = jsonify(build_summary(PLAN, user_data(), day))
+        resp.headers["Cache-Control"] = "no-store"
+        return resp
 
     # ---------- write (all idempotent PUT/DELETE so the offline queue can replay safely) ----------
     @app.put("/api/progress/<day>")

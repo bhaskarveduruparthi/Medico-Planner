@@ -62,6 +62,25 @@ For live reload, run `python backend/app.py` in one terminal and `npm start` in 
 2. Tap **Share → Add to Home Screen → Add**.
 3. Open it from the Home Screen icon. It runs full screen and keeps working offline.
 
+## Home Screen & Lock Screen widgets (iPhone / iPad)
+
+A home-screen web app can't add widgets on iOS, so the widgets run in the free **Scriptable** app and read `/api/widget`, a small summary that uses the same passcode.
+
+1. Install **Scriptable** from the App Store.
+2. Open `widgets/scriptable/PG Planner.js`, copy all of it, and in Scriptable tap **+**, paste, and name the script **PG Planner**.
+3. Tap ▶ once and enter the planner passcode. It is stored in the iOS Keychain, not in the script.
+4. **Home Screen:** touch and hold → **Edit → Add Widget → Scriptable** → pick Small, Medium or Large → tap the new widget → **Script: PG Planner**.
+   **Lock Screen:** touch and hold the Lock Screen → **Customize → Lock Screen** → tap the widget area → **Scriptable** → tap it → **Script: PG Planner**.
+
+| Size | Shows |
+|---|---|
+| Small | Day N of 125, today's subjects in the cycle colour, blocks done |
+| Medium | The same, plus days to 20 May, the next grand test, and days behind (or open errors) |
+| Large | Today's study blocks with ticks, the 7 days around today, the next test, recent GT scores, open errors |
+| Lock Screen | A ring of today's blocks (circular), today plus the next test (rectangular), one line (inline) |
+
+The widgets refresh about every 20 minutes and just after midnight. Offline, they keep today's last copy. Tapping one opens the planner.
+
 ## Updating the plan
 
 If the workbook changes, re-extract the plan:
@@ -75,6 +94,7 @@ python3 scripts/extract.py backend/data/planner_template.xlsx backend/data/plan.
 | Method | Path | |
 |---|---|---|
 | GET | `/api/plan` | Static plan |
+| GET | `/api/widget?date=YYYY-MM-DD` | Summary for the widgets |
 | GET | `/api/data` | All her logged data |
 | PUT | `/api/progress/<YYYY-MM-DD>` | Day log (partial updates) |
 | PUT | `/api/gts/<GT-01>` | Grand test result |
