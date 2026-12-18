@@ -1,0 +1,5485 @@
+{
+ "title": "NEET PG 2027 – Master Revision Calendar (16 Jan – 20 May 2027 · 125 days · 4 revisions · 26 GTs)",
+ "examDate": "2027-05-20",
+ "startDate": "2027-01-16",
+ "endDate": "2027-05-20",
+ "days": [
+  {
+   "row": 4,
+   "date": "2027-01-16",
+   "weekday": "Saturday",
+   "dayNo": 1,
+   "rev": 1,
+   "cycle": "R1 – Comprehensive",
+   "dayType": "Study",
+   "subjects": "Anatomy",
+   "topics": "Anatomy: Gen Anat & Histo (general anatomy, histology – epithelia, connective tissue, cartilage); Embryology (general & systemic embryology, pharyngeal arches, congenital anomalies); Upper Limb (brachial plexus, nerve injuries, axilla, arm/forearm/hand, joints); Lower Limb (lumbosacral plexus, femoral triangle, popliteal fossa, gait, joints); Thorax (mediastinum, heart & coronary supply, lungs, pleura, diaphragm); Abdomen (peritoneum, stomach, gut blood supply, liver, kidney, posterior wall)\nFocus: Concepts + notes, subject MCQs, PYQs, image Qs; start error notebook",
+   "sessionPlan": "S1 08:45–11:45: ANAT – Gen Anat & Histo, Embryology, Upper Limb, Lower Limb\nS2 14:30–17:30: ANAT – Thorax, Abdomen",
+   "mcqTarget": 80,
+   "pyqTarget": 30,
+   "imageTarget": 20,
+   "gt": null,
+   "gtAnalysis": null,
+   "buffer": false,
+   "plannedHours": 10,
+   "remarks": "R1 – Comprehensive begins",
+   "topicsShort": "ANAT: Gen Anat & Histo → Abdomen",
+   "blocks": [
+    {
+     "i": 0,
+     "subject": "Anatomy",
+     "topics": "Gen Anat & Histo, Embryology",
+     "hours": 1.5
+    },
+    {
+     "i": 1,
+     "subject": "Anatomy",
+     "topics": "Upper Limb, Lower Limb",
+     "hours": 1.5
+    },
+    {
+     "i": 2,
+     "subject": "Anatomy",
+     "topics": "Thorax",
+     "hours": 1.5
+    },
+    {
+     "i": 3,
+     "subject": "Anatomy",
+     "topics": "Abdomen",
+     "hours": 1.5
+    }
+   ]
+  },
+  {
+   "row": 5,
+   "date": "2027-01-17",
+   "weekday": "Sunday",
+   "dayNo": 2,
+   "rev": 1,
+   "cycle": "R1 – Comprehensive",
+   "dayType": "Study",
+   "subjects": "Anatomy",
+   "topics": "Anatomy: Pelvis & Perineum (pelvic viscera, perineal pouches, pudendal canal, lymphatics); H&N I (scalp, face, neck triangles, parotid, submandibular, thyroid); H&N II (cranial cavity, orbit, pharynx, larynx, nose, ear, TMJ); Neuro I (spinal cord, ascending/descending tracts, brainstem lesions)\nFocus: Concepts + notes, subject MCQs, PYQs, image Qs; start error notebook",
+   "sessionPlan": "S1 08:45–11:45: ANAT – Pelvis & Perineum, H&N I\nS2 14:30–17:30: ANAT – H&N II, Neuro I",
+   "mcqTarget": 80,
+   "pyqTarget": 30,
+   "imageTarget": 20,
+   "gt": null,
+   "gtAnalysis": null,
+   "buffer": false,
+   "plannedHours": 10,
+   "remarks": null,
+   "topicsShort": "ANAT: Pelvis & Perineum → Neuro I",
+   "blocks": [
+    {
+     "i": 0,
+     "subject": "Anatomy",
+     "topics": "Pelvis & Perineum",
+     "hours": 1.5
+    },
+    {
+     "i": 1,
+     "subject": "Anatomy",
+     "topics": "H&N I",
+     "hours": 1.5
+    },
+    {
+     "i": 2,
+     "subject": "Anatomy",
+     "topics": "H&N II",
+     "hours": 1.5
+    },
+    {
+     "i": 3,
+     "subject": "Anatomy",
+     "topics": "Neuro I",
+     "hours": 1.5
+    }
+   ]
+  },
+  {
+   "row": 6,
+   "date": "2027-01-18",
+   "weekday": "Monday",
+   "dayNo": 3,
+   "rev": 1,
+   "cycle": "R1 – Comprehensive",
+   "dayType": "Study",
+   "subjects": "Anatomy + Physiology",
+   "topics": "Anatomy: Neuro II (cerebrum, basal ganglia, thalamus, ventricles, cerebral blood supply); Back & CN (back, joints, cranial nerves – nuclei, course & lesions)\nPhysiology: Gen & Fluids (general physiology, transport, body fluids, membrane potentials); Nerve-Muscle (nerve fibres, NMJ, skeletal/smooth/cardiac muscle); Blood (RBC, WBC, haemostasis, blood groups, immunity basics); CVS I (cardiac cycle, heart sounds, ECG, cardiac output)\nFocus: Concepts + notes, subject MCQs, PYQs, image Qs; start error notebook",
+   "sessionPlan": "S1 08:45–11:45: ANAT – Neuro II, Back & CN\nS2 14:30–17:30: PHYS – Gen & Fluids, Nerve-Muscle, Blood, CVS I",
+   "mcqTarget": 80,
+   "pyqTarget": 30,
+   "imageTarget": 20,
+   "gt": null,
+   "gtAnalysis": null,
+   "buffer": false,
+   "plannedHours": 10,
+   "remarks": null,
+   "topicsShort": "ANAT: Neuro II, Back & CN · PHYS: Gen & Fluids → CVS I",
+   "blocks": [
+    {
+     "i": 0,
+     "subject": "Anatomy",
+     "topics": "Neuro II",
+     "hours": 1.5
+    },
+    {
+     "i": 1,
+     "subject": "Anatomy",
+     "topics": "Back & CN",
+     "hours": 1.5
+    },
+    {
+     "i": 2,
+     "subject": "Physiology",
+     "topics": "Gen & Fluids, Nerve-Muscle",
+     "hours": 1.5
+    },
+    {
+     "i": 3,
+     "subject": "Physiology",
+     "topics": "Blood, CVS I",
+     "hours": 1.5
+    }
+   ]
+  },
+  {
+   "row": 7,
+   "date": "2027-01-19",
+   "weekday": "Tuesday",
+   "dayNo": 4,
+   "rev": 1,
+   "cycle": "R1 – Comprehensive",
+   "dayType": "Study",
+   "subjects": "Physiology",
+   "topics": "Physiology: CVS II (haemodynamics, BP regulation, regional circulation, shock); Respiratory (mechanics, PFT, gas transport, regulation, hypoxia); Renal (GFR, tubular function, concentration, acid–base); GIT (GI hormones, secretions, motility, digestion & absorption); Endocrine (pituitary, thyroid, adrenal, pancreas, calcium, reproduction); CNS I (receptors, sensory pathways, pain, reflexes, spinal cord)\nFocus: Concepts + notes, subject MCQs, PYQs, image Qs; start error notebook",
+   "sessionPlan": "S1 08:45–11:45: PHYS – CVS II, Respiratory, Renal, GIT\nS2 14:30–17:30: PHYS – Endocrine, CNS I",
+   "mcqTarget": 80,
+   "pyqTarget": 30,
+   "imageTarget": 20,
+   "gt": null,
+   "gtAnalysis": null,
+   "buffer": false,
+   "plannedHours": 10,
+   "remarks": null,
+   "topicsShort": "PHYS: CVS II → CNS I",
+   "blocks": [
+    {
+     "i": 0,
+     "subject": "Physiology",
+     "topics": "CVS II, Respiratory",
+     "hours": 1.5
+    },
+    {
+     "i": 1,
+     "subject": "Physiology",
+     "topics": "Renal, GIT",
+     "hours": 1.5
+    },
+    {
+     "i": 2,
+     "subject": "Physiology",
+     "topics": "Endocrine",
+     "hours": 1.5
+    },
+    {
+     "i": 3,
+     "subject": "Physiology",
+     "topics": "CNS I",
+     "hours": 1.5
+    }
+   ]
+  },
+  {
+   "row": 8,
+   "date": "2027-01-20",
+   "weekday": "Wednesday",
+   "dayNo": 5,
+   "rev": 1,
+   "cycle": "R1 – Comprehensive",
+   "dayType": "Study",
+   "subjects": "Physiology + Biochemistry",
+   "topics": "Physiology: CNS II (motor control, cerebellum, basal ganglia, sleep, EEG, memory); Special Senses (vision, hearing, taste, smell, environmental physiology)\nBiochemistry: Carbs (carbohydrate chemistry & metabolism, glycogen storage disorders); Lipids (lipid chemistry, β-oxidation, lipoproteins, ketone bodies); Proteins & Urea (amino acids, protein structure, urea cycle, aminoacidurias); Enzymes & ETC (enzyme kinetics, inhibition, bioenergetics, ETC)\nFocus: Concepts + notes, subject MCQs, PYQs, image Qs; start error notebook",
+   "sessionPlan": "S1 08:45–11:45: PHYS – CNS II, Special Senses\nS2 14:30–17:30: BIOC – Carbs, Lipids, Proteins & Urea, Enzymes & ETC",
+   "mcqTarget": 80,
+   "pyqTarget": 30,
+   "imageTarget": 20,
+   "gt": null,
+   "gtAnalysis": null,
+   "buffer": false,
+   "plannedHours": 10,
+   "remarks": null,
+   "topicsShort": "PHYS: CNS II, Special Senses · BIOC: Carbs → Enzymes & ETC",
+   "blocks": [
+    {
+     "i": 0,
+     "subject": "Physiology",
+     "topics": "CNS II",
+     "hours": 1.5
+    },
+    {
+     "i": 1,
+     "subject": "Physiology",
+     "topics": "Special Senses",
+     "hours": 1.5
+    },
+    {
+     "i": 2,
+     "subject": "Biochemistry",
+     "topics": "Carbs, Lipids",
+     "hours": 1.5
+    },
+    {
+     "i": 3,
+     "subject": "Biochemistry",
+     "topics": "Proteins & Urea, Enzymes & ETC",
+     "hours": 1.5
+    }
+   ]
+  },
+  {
+   "row": 9,
+   "date": "2027-01-21",
+   "weekday": "Thursday",
+   "dayNo": 6,
+   "rev": 1,
+   "cycle": "R1 – Comprehensive",
+   "dayType": "Grand Test",
+   "subjects": "Grand Test GT-01 (all 19 subjects)",
+   "topics": "Full-length 200-Q test (3.5 h) → same-day detailed analysis (3.5 h) → error notebook entries & action points (1.5 h). No new subject today.",
+   "sessionPlan": "09:00–12:30 GT | 14:00–17:30 Analysis | 18:30–20:00 Error notebook",
+   "mcqTarget": 0,
+   "pyqTarget": 0,
+   "imageTarget": 0,
+   "gt": "GT-01",
+   "gtAnalysis": "GT-01: same day 14:00–17:30 + error log",
+   "buffer": false,
+   "plannedHours": 8.5,
+   "remarks": null,
+   "topicsShort": "200 Q test + same-day analysis + error log",
+   "blocks": []
+  },
+  {
+   "row": 10,
+   "date": "2027-01-22",
+   "weekday": "Friday",
+   "dayNo": 7,
+   "rev": 1,
+   "cycle": "R1 – Comprehensive",
+   "dayType": "Buffer",
+   "subjects": "Buffer / Backlog day",
+   "topics": "1) Finish backlog: pending topics, MCQs, PYQs and GT-analysis items. Catch-up pool: ANAT, BIOC, PHYS.\n2) No backlog? Weak subjects from the last GT, extra image Qs, volatile topics.",
+   "sessionPlan": "S1 08:45–11:45 backlog | S2 14:30–17:30 weak areas / GT backlog",
+   "mcqTarget": 60,
+   "pyqTarget": 20,
+   "imageTarget": 20,
+   "gt": null,
+   "gtAnalysis": "GT-01 follow-up: re-attempt wrong/guessed Qs (1 h, recall slot)",
+   "buffer": true,
+   "plannedHours": 9,
+   "remarks": null,
+   "topicsShort": "Backlog: ANAT, BIOC, PHYS · else weak areas, images",
+   "blocks": []
+  },
+  {
+   "row": 11,
+   "date": "2027-01-23",
+   "weekday": "Saturday",
+   "dayNo": 8,
+   "rev": 1,
+   "cycle": "R1 – Comprehensive",
+   "dayType": "Study",
+   "subjects": "Biochemistry",
+   "topics": "Biochemistry: Vitamins (fat- & water-soluble vitamins, minerals, deficiency states); Mol Bio (DNA replication, transcription, translation, mutations); Mol Techniques (PCR, blotting, microarray, CRISPR, genetics); Heme & Nutrition (heme synthesis, porphyrias, bilirubin, nutrition); IEM & LSD (inborn errors, lysosomal storage, mucopolysaccharidoses); Clinical Biochem (hormone action, LFT/KFT, acid–base, free radicals)\nFocus: Concepts + notes, subject MCQs, PYQs, image Qs; start error notebook",
+   "sessionPlan": "S1 08:45–11:45: BIOC – Vitamins, Mol Bio, Mol Techniques, Heme & Nutrition\nS2 14:30–17:30: BIOC – IEM & LSD, Clinical Biochem",
+   "mcqTarget": 80,
+   "pyqTarget": 30,
+   "imageTarget": 20,
+   "gt": null,
+   "gtAnalysis": null,
+   "buffer": false,
+   "plannedHours": 10,
+   "remarks": null,
+   "topicsShort": "BIOC: Vitamins → Clinical Biochem",
+   "blocks": [
+    {
+     "i": 0,
+     "subject": "Biochemistry",
+     "topics": "Vitamins, Mol Bio",
+     "hours": 1.5
+    },
+    {
+     "i": 1,
+     "subject": "Biochemistry",
+     "topics": "Mol Techniques, Heme & Nutrition",
+     "hours": 1.5
+    },
+    {
+     "i": 2,
+     "subject": "Biochemistry",
+     "topics": "IEM & LSD",
+     "hours": 1.5
+    },
+    {
+     "i": 3,
+     "subject": "Biochemistry",
+     "topics": "Clinical Biochem",
+     "hours": 1.5
+    }
+   ]
+  },
+  {
+   "row": 12,
+   "date": "2027-01-24",
+   "weekday": "Sunday",
+   "dayNo": 9,
+   "rev": 1,
+   "cycle": "R1 – Comprehensive",
+   "dayType": "Study",
+   "subjects": "Pathology",
+   "topics": "Pathology: Cell Injury (cell injury, adaptations, necrosis, apoptosis, calcification); Inflammation (acute/chronic inflammation, mediators, repair & healing); Haemodynamics (oedema, thrombosis, embolism, infarction, shock); Immunity (hypersensitivity, transplant, autoimmunity, amyloidosis); Neoplasia (oncogenes, tumour suppressors, carcinogenesis, markers)\nFocus: Concepts + notes, subject MCQs, PYQs, image Qs; start error notebook",
+   "sessionPlan": "S1 08:45–11:45: PATH – Cell Injury, Inflammation, Haemodynamics\nS2 14:30–17:30: PATH – Immunity, Neoplasia",
+   "mcqTarget": 80,
+   "pyqTarget": 30,
+   "imageTarget": 20,
+   "gt": null,
+   "gtAnalysis": null,
+   "buffer": false,
+   "plannedHours": 10,
+   "remarks": null,
+   "topicsShort": "PATH: Cell Injury → Neoplasia",
+   "blocks": [
+    {
+     "i": 0,
+     "subject": "Pathology",
+     "topics": "Cell Injury, Inflammation",
+     "hours": 1.5
+    },
+    {
+     "i": 1,
+     "subject": "Pathology",
+     "topics": "Haemodynamics",
+     "hours": 1.5
+    },
+    {
+     "i": 2,
+     "subject": "Pathology",
+     "topics": "Immunity",
+     "hours": 1.5
+    },
+    {
+     "i": 3,
+     "subject": "Pathology",
+     "topics": "Neoplasia",
+     "hours": 1.5
+    }
+   ]
+  },
+  {
+   "row": 13,
+   "date": "2027-01-25",
+   "weekday": "Monday",
+   "dayNo": 10,
+   "rev": 1,
+   "cycle": "R1 – Comprehensive",
+   "dayType": "Study",
+   "subjects": "Pathology",
+   "topics": "Pathology: Genetics (cytogenetic & single-gene disorders, paediatric tumours); Haem I (RBC disorders – anaemias, haemolysis, thalassaemia); Haem II (WBC disorders – leukaemias, lymphomas, myeloma); Haem III (platelets, coagulation disorders, transfusion)\nFocus: Concepts + notes, subject MCQs, PYQs, image Qs; start error notebook",
+   "sessionPlan": "S1 08:45–11:45: PATH – Genetics, Haem I\nS2 14:30–17:30: PATH – Haem II, Haem III",
+   "mcqTarget": 80,
+   "pyqTarget": 30,
+   "imageTarget": 20,
+   "gt": null,
+   "gtAnalysis": null,
+   "buffer": false,
+   "plannedHours": 10,
+   "remarks": null,
+   "topicsShort": "PATH: Genetics → Haem III",
+   "blocks": [
+    {
+     "i": 0,
+     "subject": "Pathology",
+     "topics": "Genetics",
+     "hours": 1.5
+    },
+    {
+     "i": 1,
+     "subject": "Pathology",
+     "topics": "Haem I",
+     "hours": 1.5
+    },
+    {
+     "i": 2,
+     "subject": "Pathology",
+     "topics": "Haem II",
+     "hours": 1.5
+    },
+    {
+     "i": 3,
+     "subject": "Pathology",
+     "topics": "Haem III",
+     "hours": 1.5
+    }
+   ]
+  },
+  {
+   "row": 14,
+   "date": "2027-01-26",
+   "weekday": "Tuesday",
+   "dayNo": 11,
+   "rev": 1,
+   "cycle": "R1 – Comprehensive",
+   "dayType": "Study",
+   "subjects": "Pathology",
+   "topics": "Pathology: Sys I (CVS & respiratory pathology); Sys II (GIT, liver, gall bladder & pancreas pathology); Sys III (kidney, male & female genital tract, breast); Sys IV (CNS, bone, endocrine & skin pathology)\nFocus: Concepts + notes, subject MCQs, PYQs, image Qs; start error notebook",
+   "sessionPlan": "S1 08:45–11:45: PATH – Sys I, Sys II\nS2 14:30–17:30: PATH – Sys III, Sys IV",
+   "mcqTarget": 80,
+   "pyqTarget": 30,
+   "imageTarget": 20,
+   "gt": null,
+   "gtAnalysis": null,
+   "buffer": false,
+   "plannedHours": 10,
+   "remarks": null,
+   "topicsShort": "PATH: Sys I → Sys IV",
+   "blocks": [
+    {
+     "i": 0,
+     "subject": "Pathology",
+     "topics": "Sys I",
+     "hours": 1.5
+    },
+    {
+     "i": 1,
+     "subject": "Pathology",
+     "topics": "Sys II",
+     "hours": 1.5
+    },
+    {
+     "i": 2,
+     "subject": "Pathology",
+     "topics": "Sys III",
+     "hours": 1.5
+    },
+    {
+     "i": 3,
+     "subject": "Pathology",
+     "topics": "Sys IV",
+     "hours": 1.5
+    }
+   ]
+  },
+  {
+   "row": 15,
+   "date": "2027-01-27",
+   "weekday": "Wednesday",
+   "dayNo": 12,
+   "rev": 1,
+   "cycle": "R1 – Comprehensive",
+   "dayType": "Study",
+   "subjects": "Pharmacology",
+   "topics": "Pharmacology: Gen Pharm (pharmacokinetics, pharmacodynamics, drug interactions); ANS I (cholinergic & anticholinergic drugs, NM blockers); ANS II (adrenergic agonists & blockers, glaucoma drugs); Autacoids & Resp (NSAIDs, histamine, serotonin, asthma & cough drugs); CVS (antihypertensives, antianginals, heart failure, antiarrhythmics); Kidney & Blood (diuretics, anticoagulants, antiplatelets, haematinics, lipid drugs)\nFocus: Concepts + notes, subject MCQs, PYQs, image Qs; start error notebook",
+   "sessionPlan": "S1 08:45–11:45: PHAR – Gen Pharm, ANS I, ANS II, Autacoids & Resp\nS2 14:30–17:30: PHAR – CVS, Kidney & Blood",
+   "mcqTarget": 80,
+   "pyqTarget": 30,
+   "imageTarget": 20,
+   "gt": null,
+   "gtAnalysis": null,
+   "buffer": false,
+   "plannedHours": 10,
+   "remarks": null,
+   "topicsShort": "PHAR: Gen Pharm → Kidney & Blood",
+   "blocks": [
+    {
+     "i": 0,
+     "subject": "Pharmacology",
+     "topics": "Gen Pharm, ANS I",
+     "hours": 1.5
+    },
+    {
+     "i": 1,
+     "subject": "Pharmacology",
+     "topics": "ANS II, Autacoids & Resp",
+     "hours": 1.5
+    },
+    {
+     "i": 2,
+     "subject": "Pharmacology",
+     "topics": "CVS",
+     "hours": 1.5
+    },
+    {
+     "i": 3,
+     "subject": "Pharmacology",
+     "topics": "Kidney & Blood",
+     "hours": 1.5
+    }
+   ]
+  },
+  {
+   "row": 16,
+   "date": "2027-01-28",
+   "weekday": "Thursday",
+   "dayNo": 13,
+   "rev": 1,
+   "cycle": "R1 – Comprehensive",
+   "dayType": "Grand Test",
+   "subjects": "Grand Test GT-02 (all 19 subjects)",
+   "topics": "Full-length 200-Q test (3.5 h) → same-day detailed analysis (3.5 h) → error notebook entries & action points (1.5 h). No new subject today.",
+   "sessionPlan": "09:00–12:30 GT | 14:00–17:30 Analysis | 18:30–20:00 Error notebook",
+   "mcqTarget": 0,
+   "pyqTarget": 0,
+   "imageTarget": 0,
+   "gt": "GT-02",
+   "gtAnalysis": "GT-02: same day 14:00–17:30 + error log",
+   "buffer": false,
+   "plannedHours": 8.5,
+   "remarks": null,
+   "topicsShort": "200 Q test + same-day analysis + error log",
+   "blocks": []
+  },
+  {
+   "row": 17,
+   "date": "2027-01-29",
+   "weekday": "Friday",
+   "dayNo": 14,
+   "rev": 1,
+   "cycle": "R1 – Comprehensive",
+   "dayType": "Buffer",
+   "subjects": "Buffer / Backlog day",
+   "topics": "1) Finish backlog: pending topics, MCQs, PYQs and GT-analysis items. Catch-up pool: BIOC, PATH, PHAR.\n2) No backlog? Weak subjects from the last GT, extra image Qs, volatile topics.",
+   "sessionPlan": "S1 08:45–11:45 backlog | S2 14:30–17:30 weak areas / GT backlog",
+   "mcqTarget": 60,
+   "pyqTarget": 20,
+   "imageTarget": 20,
+   "gt": null,
+   "gtAnalysis": "GT-02 follow-up: re-attempt wrong/guessed Qs (1 h, recall slot)",
+   "buffer": true,
+   "plannedHours": 9,
+   "remarks": null,
+   "topicsShort": "Backlog: BIOC, PATH, PHAR · else weak areas, images",
+   "blocks": []
+  },
+  {
+   "row": 18,
+   "date": "2027-01-30",
+   "weekday": "Saturday",
+   "dayNo": 15,
+   "rev": 1,
+   "cycle": "R1 – Comprehensive",
+   "dayType": "Study",
+   "subjects": "Pharmacology",
+   "topics": "Pharmacology: CNS I (sedatives, antiepileptics, general & local anaesthetics); CNS II (antipsychotics, antidepressants, opioids, antiparkinson drugs); Endocrine (insulin & OHAs, thyroid, steroids, sex hormones, bone); AMA I (β-lactams, aminoglycosides, macrolides, quinolones)\nFocus: Concepts + notes, subject MCQs, PYQs, image Qs; start error notebook",
+   "sessionPlan": "S1 08:45–11:45: PHAR – CNS I, CNS II\nS2 14:30–17:30: PHAR – Endocrine, AMA I",
+   "mcqTarget": 80,
+   "pyqTarget": 30,
+   "imageTarget": 20,
+   "gt": null,
+   "gtAnalysis": null,
+   "buffer": false,
+   "plannedHours": 10,
+   "remarks": null,
+   "topicsShort": "PHAR: CNS I → AMA I",
+   "blocks": [
+    {
+     "i": 0,
+     "subject": "Pharmacology",
+     "topics": "CNS I",
+     "hours": 1.5
+    },
+    {
+     "i": 1,
+     "subject": "Pharmacology",
+     "topics": "CNS II",
+     "hours": 1.5
+    },
+    {
+     "i": 2,
+     "subject": "Pharmacology",
+     "topics": "Endocrine",
+     "hours": 1.5
+    },
+    {
+     "i": 3,
+     "subject": "Pharmacology",
+     "topics": "AMA I",
+     "hours": 1.5
+    }
+   ]
+  },
+  {
+   "row": 19,
+   "date": "2027-01-31",
+   "weekday": "Sunday",
+   "dayNo": 16,
+   "rev": 1,
+   "cycle": "R1 – Comprehensive",
+   "dayType": "Study",
+   "subjects": "Pharmacology + Microbiology",
+   "topics": "Pharmacology: AMA II (anti-TB, leprosy, antifungal, antiviral, antimalarial); Cancer & Misc (anticancer, immunomodulators, GIT drugs, toxicology, new drugs)\nMicrobiology: Gen Micro (bacterial structure, genetics, sterilisation, culture media); Immunology (antigen–antibody, complement, hypersensitivity, immunodeficiency); Bact I (Staph, Strep, Pneumococcus, Corynebacterium, Bacillus, Clostridia); Bact II (Neisseria, Enterobacteriaceae, Vibrio, Pseudomonas, H. influenzae)\nFocus: Concepts + notes, subject MCQs, PYQs, image Qs; start error notebook",
+   "sessionPlan": "S1 08:45–11:45: PHAR – AMA II, Cancer & Misc\nS2 14:30–17:30: MICR – Gen Micro, Immunology, Bact I, Bact II",
+   "mcqTarget": 80,
+   "pyqTarget": 30,
+   "imageTarget": 20,
+   "gt": null,
+   "gtAnalysis": null,
+   "buffer": false,
+   "plannedHours": 10,
+   "remarks": null,
+   "topicsShort": "PHAR: AMA II, Cancer & Misc · MICR: Gen Micro → Bact II",
+   "blocks": [
+    {
+     "i": 0,
+     "subject": "Pharmacology",
+     "topics": "AMA II",
+     "hours": 1.5
+    },
+    {
+     "i": 1,
+     "subject": "Pharmacology",
+     "topics": "Cancer & Misc",
+     "hours": 1.5
+    },
+    {
+     "i": 2,
+     "subject": "Microbiology",
+     "topics": "Gen Micro, Immunology",
+     "hours": 1.5
+    },
+    {
+     "i": 3,
+     "subject": "Microbiology",
+     "topics": "Bact I, Bact II",
+     "hours": 1.5
+    }
+   ]
+  },
+  {
+   "row": 20,
+   "date": "2027-02-01",
+   "weekday": "Monday",
+   "dayNo": 17,
+   "rev": 1,
+   "cycle": "R1 – Comprehensive",
+   "dayType": "Study",
+   "subjects": "Microbiology",
+   "topics": "Microbiology: Bact III (Mycobacteria, spirochetes, Rickettsia, Chlamydia, Mycoplasma); Virology I (general virology, DNA viruses, herpes viruses); Virology II (RNA viruses, HIV, hepatitis viruses, arboviruses); Mycology (superficial, subcutaneous, systemic & opportunistic fungi); Parasit I (protozoa – Plasmodium, Entamoeba, Giardia, Leishmania)\nFocus: Concepts + notes, subject MCQs, PYQs, image Qs; start error notebook",
+   "sessionPlan": "S1 08:45–11:45: MICR – Bact III, Virology I, Virology II\nS2 14:30–17:30: MICR – Mycology, Parasit I",
+   "mcqTarget": 80,
+   "pyqTarget": 30,
+   "imageTarget": 20,
+   "gt": null,
+   "gtAnalysis": null,
+   "buffer": false,
+   "plannedHours": 10,
+   "remarks": null,
+   "topicsShort": "MICR: Bact III → Parasit I",
+   "blocks": [
+    {
+     "i": 0,
+     "subject": "Microbiology",
+     "topics": "Bact III, Virology I",
+     "hours": 1.5
+    },
+    {
+     "i": 1,
+     "subject": "Microbiology",
+     "topics": "Virology II",
+     "hours": 1.5
+    },
+    {
+     "i": 2,
+     "subject": "Microbiology",
+     "topics": "Mycology",
+     "hours": 1.5
+    },
+    {
+     "i": 3,
+     "subject": "Microbiology",
+     "topics": "Parasit I",
+     "hours": 1.5
+    }
+   ]
+  },
+  {
+   "row": 21,
+   "date": "2027-02-02",
+   "weekday": "Tuesday",
+   "dayNo": 18,
+   "rev": 1,
+   "cycle": "R1 – Comprehensive",
+   "dayType": "Study",
+   "subjects": "Microbiology + Forensic Medicine (FMT)",
+   "topics": "Microbiology: Parasit II (helminths – cestodes, trematodes, nematodes); Applied (HAI, biomedical waste, specimen collection, lab diagnosis)\nForensic Medicine (FMT): Jurisprudence (legal procedures, courts, consent, ethics, IPC/BNS sections); Thanatology (identification, death, postmortem changes, autopsy); Injuries (mechanical, firearm, thermal injuries, asphyxial deaths); Sexual & Psych (sexual offences, infanticide, forensic psychiatry)\nFocus: Concepts + notes, subject MCQs, PYQs, image Qs; start error notebook",
+   "sessionPlan": "S1 08:45–11:45: MICR – Parasit II, Applied\nS2 14:30–17:30: FMT – Jurisprudence, Thanatology, Injuries, Sexual & Psych",
+   "mcqTarget": 80,
+   "pyqTarget": 30,
+   "imageTarget": 20,
+   "gt": null,
+   "gtAnalysis": null,
+   "buffer": false,
+   "plannedHours": 10,
+   "remarks": null,
+   "topicsShort": "MICR: Parasit II, Applied · FMT: Jurisprudence → Sexual & Psych",
+   "blocks": [
+    {
+     "i": 0,
+     "subject": "Microbiology",
+     "topics": "Parasit II",
+     "hours": 1.5
+    },
+    {
+     "i": 1,
+     "subject": "Microbiology",
+     "topics": "Applied",
+     "hours": 1.5
+    },
+    {
+     "i": 2,
+     "subject": "Forensic Medicine (FMT)",
+     "topics": "Jurisprudence, Thanatology",
+     "hours": 1.5
+    },
+    {
+     "i": 3,
+     "subject": "Forensic Medicine (FMT)",
+     "topics": "Injuries, Sexual & Psych",
+     "hours": 1.5
+    }
+   ]
+  },
+  {
+   "row": 22,
+   "date": "2027-02-03",
+   "weekday": "Wednesday",
+   "dayNo": 19,
+   "rev": 1,
+   "cycle": "R1 – Comprehensive",
+   "dayType": "Study",
+   "subjects": "Forensic Medicine (FMT) + Community Medicine (PSM)",
+   "topics": "Forensic Medicine (FMT): Tox I (general toxicology, corrosives, metals, insecticides); Tox II (plant poisons, snake bite, drugs of abuse, irritants)\nCommunity Medicine (PSM): Health Concepts (concept of health & disease, indicators, levels of prevention); Epi I (measurements, study designs, bias, association & causation); Epi II (screening, infectious disease epidemiology, outbreaks)\nFocus: Concepts + notes, subject MCQs, PYQs, image Qs; start error notebook",
+   "sessionPlan": "S1 08:45–11:45: FMT – Tox I, Tox II\nS2 14:30–17:30: PSM – Health Concepts, Epi I, Epi II",
+   "mcqTarget": 80,
+   "pyqTarget": 30,
+   "imageTarget": 20,
+   "gt": null,
+   "gtAnalysis": null,
+   "buffer": false,
+   "plannedHours": 10,
+   "remarks": null,
+   "topicsShort": "FMT: Tox I, Tox II · PSM: Health Concepts → Epi II",
+   "blocks": [
+    {
+     "i": 0,
+     "subject": "Forensic Medicine (FMT)",
+     "topics": "Tox I",
+     "hours": 1.5
+    },
+    {
+     "i": 1,
+     "subject": "Forensic Medicine (FMT)",
+     "topics": "Tox II",
+     "hours": 1.5
+    },
+    {
+     "i": 2,
+     "subject": "Community Medicine (PSM)",
+     "topics": "Health Concepts, Epi I",
+     "hours": 1.5
+    },
+    {
+     "i": 3,
+     "subject": "Community Medicine (PSM)",
+     "topics": "Epi II",
+     "hours": 1.5
+    }
+   ]
+  },
+  {
+   "row": 23,
+   "date": "2027-02-04",
+   "weekday": "Thursday",
+   "dayNo": 20,
+   "rev": 1,
+   "cycle": "R1 – Comprehensive",
+   "dayType": "Grand Test",
+   "subjects": "Grand Test GT-03 (all 19 subjects)",
+   "topics": "Full-length 200-Q test (3.5 h) → same-day detailed analysis (3.5 h) → error notebook entries & action points (1.5 h). No new subject today.",
+   "sessionPlan": "09:00–12:30 GT | 14:00–17:30 Analysis | 18:30–20:00 Error notebook",
+   "mcqTarget": 0,
+   "pyqTarget": 0,
+   "imageTarget": 0,
+   "gt": "GT-03",
+   "gtAnalysis": "GT-03: same day 14:00–17:30 + error log",
+   "buffer": false,
+   "plannedHours": 8.5,
+   "remarks": null,
+   "topicsShort": "200 Q test + same-day analysis + error log",
+   "blocks": []
+  },
+  {
+   "row": 24,
+   "date": "2027-02-05",
+   "weekday": "Friday",
+   "dayNo": 21,
+   "rev": 1,
+   "cycle": "R1 – Comprehensive",
+   "dayType": "Buffer",
+   "subjects": "Buffer / Backlog day",
+   "topics": "1) Finish backlog: pending topics, MCQs, PYQs and GT-analysis items. Catch-up pool: PHAR, MICR, PSM, FMT.\n2) No backlog? Weak subjects from the last GT, extra image Qs, volatile topics.",
+   "sessionPlan": "S1 08:45–11:45 backlog | S2 14:30–17:30 weak areas / GT backlog",
+   "mcqTarget": 60,
+   "pyqTarget": 20,
+   "imageTarget": 20,
+   "gt": null,
+   "gtAnalysis": "GT-03 follow-up: re-attempt wrong/guessed Qs (1 h, recall slot)",
+   "buffer": true,
+   "plannedHours": 9,
+   "remarks": null,
+   "topicsShort": "Backlog: PHAR, MICR, PSM, FMT · else weak areas, images",
+   "blocks": []
+  },
+  {
+   "row": 25,
+   "date": "2027-02-06",
+   "weekday": "Saturday",
+   "dayNo": 22,
+   "rev": 1,
+   "cycle": "R1 – Comprehensive",
+   "dayType": "Study",
+   "subjects": "Community Medicine (PSM)",
+   "topics": "Community Medicine (PSM): Biostatistics (data, sampling, measures, tests of significance); Vaccines (immunisation schedule, cold chain, AEFI); CD I (respiratory & vaccine-preventable infections); CD II (vector-borne, zoonoses, TB, leprosy, HIV, STI)\nFocus: Concepts + notes, subject MCQs, PYQs, image Qs; start error notebook",
+   "sessionPlan": "S1 08:45–11:45: PSM – Biostatistics, Vaccines\nS2 14:30–17:30: PSM – CD I, CD II",
+   "mcqTarget": 80,
+   "pyqTarget": 30,
+   "imageTarget": 20,
+   "gt": null,
+   "gtAnalysis": null,
+   "buffer": false,
+   "plannedHours": 10,
+   "remarks": null,
+   "topicsShort": "PSM: Biostatistics → CD II",
+   "blocks": [
+    {
+     "i": 0,
+     "subject": "Community Medicine (PSM)",
+     "topics": "Biostatistics",
+     "hours": 1.5
+    },
+    {
+     "i": 1,
+     "subject": "Community Medicine (PSM)",
+     "topics": "Vaccines",
+     "hours": 1.5
+    },
+    {
+     "i": 2,
+     "subject": "Community Medicine (PSM)",
+     "topics": "CD I",
+     "hours": 1.5
+    },
+    {
+     "i": 3,
+     "subject": "Community Medicine (PSM)",
+     "topics": "CD II",
+     "hours": 1.5
+    }
+   ]
+  },
+  {
+   "row": 26,
+   "date": "2027-02-07",
+   "weekday": "Sunday",
+   "dayNo": 23,
+   "rev": 1,
+   "cycle": "R1 – Comprehensive",
+   "dayType": "Study",
+   "subjects": "Community Medicine (PSM)",
+   "topics": "Community Medicine (PSM): NCD & Programmes (NCDs and national health programmes); Nutrition (nutrients, deficiencies, nutrition programmes, food safety); MCH & Demography (MCH indicators, demography, family planning); Env & Occ (water, air, housing, entomology, occupational health)\nFocus: Concepts + notes, subject MCQs, PYQs, image Qs; start error notebook",
+   "sessionPlan": "S1 08:45–11:45: PSM – NCD & Programmes, Nutrition\nS2 14:30–17:30: PSM – MCH & Demography, Env & Occ",
+   "mcqTarget": 80,
+   "pyqTarget": 30,
+   "imageTarget": 20,
+   "gt": null,
+   "gtAnalysis": null,
+   "buffer": false,
+   "plannedHours": 10,
+   "remarks": null,
+   "topicsShort": "PSM: NCD & Programmes → Env & Occ",
+   "blocks": [
+    {
+     "i": 0,
+     "subject": "Community Medicine (PSM)",
+     "topics": "NCD & Programmes",
+     "hours": 1.5
+    },
+    {
+     "i": 1,
+     "subject": "Community Medicine (PSM)",
+     "topics": "Nutrition",
+     "hours": 1.5
+    },
+    {
+     "i": 2,
+     "subject": "Community Medicine (PSM)",
+     "topics": "MCH & Demography",
+     "hours": 1.5
+    },
+    {
+     "i": 3,
+     "subject": "Community Medicine (PSM)",
+     "topics": "Env & Occ",
+     "hours": 1.5
+    }
+   ]
+  },
+  {
+   "row": 27,
+   "date": "2027-02-08",
+   "weekday": "Monday",
+   "dayNo": 24,
+   "rev": 1,
+   "cycle": "R1 – Comprehensive",
+   "dayType": "Study",
+   "subjects": "Community Medicine (PSM) + General Medicine",
+   "topics": "Community Medicine (PSM): Health System (health care delivery, planning, management, BMW); Misc (genetics, mental health, health education, international health)\nGeneral Medicine: Cardio I (IHD, ACS, heart failure); Cardio II (valvular disease, arrhythmias, ECG interpretation)\nFocus: Concepts + notes, subject MCQs, PYQs, image Qs; start error notebook",
+   "sessionPlan": "S1 08:45–11:45: PSM – Health System, Misc\nS2 14:30–17:30: MED – Cardio I, Cardio II",
+   "mcqTarget": 80,
+   "pyqTarget": 30,
+   "imageTarget": 20,
+   "gt": null,
+   "gtAnalysis": null,
+   "buffer": false,
+   "plannedHours": 10,
+   "remarks": null,
+   "topicsShort": "PSM: Health System, Misc · MED: Cardio I, Cardio II",
+   "blocks": [
+    {
+     "i": 0,
+     "subject": "Community Medicine (PSM)",
+     "topics": "Health System",
+     "hours": 1.5
+    },
+    {
+     "i": 1,
+     "subject": "Community Medicine (PSM)",
+     "topics": "Misc",
+     "hours": 1.5
+    },
+    {
+     "i": 2,
+     "subject": "General Medicine",
+     "topics": "Cardio I",
+     "hours": 1.5
+    },
+    {
+     "i": 3,
+     "subject": "General Medicine",
+     "topics": "Cardio II",
+     "hours": 1.5
+    }
+   ]
+  },
+  {
+   "row": 28,
+   "date": "2027-02-09",
+   "weekday": "Tuesday",
+   "dayNo": 25,
+   "rev": 1,
+   "cycle": "R1 – Comprehensive",
+   "dayType": "Study",
+   "subjects": "General Medicine",
+   "topics": "General Medicine: Cardio III (cardiomyopathies, pericardium, hypertension, congenital); Resp I (asthma, COPD, PFT interpretation, bronchiectasis); Resp II (ILD, pneumonia, pleural disease, lung cancer, sleep apnoea); Neph I (AKI, CKD, glomerular diseases)\nFocus: Concepts + notes, subject MCQs, PYQs, image Qs; start error notebook",
+   "sessionPlan": "S1 08:45–11:45: MED – Cardio III, Resp I\nS2 14:30–17:30: MED – Resp II, Neph I",
+   "mcqTarget": 80,
+   "pyqTarget": 30,
+   "imageTarget": 20,
+   "gt": null,
+   "gtAnalysis": null,
+   "buffer": false,
+   "plannedHours": 10,
+   "remarks": null,
+   "topicsShort": "MED: Cardio III → Neph I",
+   "blocks": [
+    {
+     "i": 0,
+     "subject": "General Medicine",
+     "topics": "Cardio III",
+     "hours": 1.5
+    },
+    {
+     "i": 1,
+     "subject": "General Medicine",
+     "topics": "Resp I",
+     "hours": 1.5
+    },
+    {
+     "i": 2,
+     "subject": "General Medicine",
+     "topics": "Resp II",
+     "hours": 1.5
+    },
+    {
+     "i": 3,
+     "subject": "General Medicine",
+     "topics": "Neph I",
+     "hours": 1.5
+    }
+   ]
+  },
+  {
+   "row": 29,
+   "date": "2027-02-10",
+   "weekday": "Wednesday",
+   "dayNo": 26,
+   "rev": 1,
+   "cycle": "R1 – Comprehensive",
+   "dayType": "Study",
+   "subjects": "General Medicine",
+   "topics": "General Medicine: Neph II (electrolytes, acid–base, tubular disorders); GI (oesophagus, PUD, IBD, malabsorption); Liver (hepatitis, cirrhosis, pancreatitis); Endo I (pituitary, thyroid, adrenal)\nFocus: Concepts + notes, subject MCQs, PYQs, image Qs; start error notebook",
+   "sessionPlan": "S1 08:45–11:45: MED – Neph II, GI\nS2 14:30–17:30: MED – Liver, Endo I",
+   "mcqTarget": 80,
+   "pyqTarget": 30,
+   "imageTarget": 20,
+   "gt": null,
+   "gtAnalysis": null,
+   "buffer": false,
+   "plannedHours": 10,
+   "remarks": null,
+   "topicsShort": "MED: Neph II → Endo I",
+   "blocks": [
+    {
+     "i": 0,
+     "subject": "General Medicine",
+     "topics": "Neph II",
+     "hours": 1.5
+    },
+    {
+     "i": 1,
+     "subject": "General Medicine",
+     "topics": "GI",
+     "hours": 1.5
+    },
+    {
+     "i": 2,
+     "subject": "General Medicine",
+     "topics": "Liver",
+     "hours": 1.5
+    },
+    {
+     "i": 3,
+     "subject": "General Medicine",
+     "topics": "Endo I",
+     "hours": 1.5
+    }
+   ]
+  },
+  {
+   "row": 30,
+   "date": "2027-02-11",
+   "weekday": "Thursday",
+   "dayNo": 27,
+   "rev": 1,
+   "cycle": "R1 – Comprehensive",
+   "dayType": "Grand Test",
+   "subjects": "Grand Test GT-04 (all 19 subjects)",
+   "topics": "Full-length 200-Q test (3.5 h) → same-day detailed analysis (3.5 h) → error notebook entries & action points (1.5 h). No new subject today.",
+   "sessionPlan": "09:00–12:30 GT | 14:00–17:30 Analysis | 18:30–20:00 Error notebook",
+   "mcqTarget": 0,
+   "pyqTarget": 0,
+   "imageTarget": 0,
+   "gt": "GT-04",
+   "gtAnalysis": "GT-04: same day 14:00–17:30 + error log",
+   "buffer": false,
+   "plannedHours": 8.5,
+   "remarks": null,
+   "topicsShort": "200 Q test + same-day analysis + error log",
+   "blocks": []
+  },
+  {
+   "row": 31,
+   "date": "2027-02-12",
+   "weekday": "Friday",
+   "dayNo": 28,
+   "rev": 1,
+   "cycle": "R1 – Comprehensive",
+   "dayType": "Buffer",
+   "subjects": "Buffer / Backlog day",
+   "topics": "1) Finish backlog: pending topics, MCQs, PYQs and GT-analysis items. Catch-up pool: PSM, MED.\n2) No backlog? Weak subjects from the last GT, extra image Qs, volatile topics.",
+   "sessionPlan": "S1 08:45–11:45 backlog | S2 14:30–17:30 weak areas / GT backlog",
+   "mcqTarget": 60,
+   "pyqTarget": 20,
+   "imageTarget": 20,
+   "gt": null,
+   "gtAnalysis": "GT-04 follow-up: re-attempt wrong/guessed Qs (1 h, recall slot)",
+   "buffer": true,
+   "plannedHours": 9,
+   "remarks": null,
+   "topicsShort": "Backlog: PSM, MED · else weak areas, images",
+   "blocks": []
+  },
+  {
+   "row": 32,
+   "date": "2027-02-13",
+   "weekday": "Saturday",
+   "dayNo": 29,
+   "rev": 1,
+   "cycle": "R1 – Comprehensive",
+   "dayType": "Study",
+   "subjects": "General Medicine",
+   "topics": "General Medicine: Endo II (diabetes, calcium disorders, MEN); Haem-Onc (anaemias, haematological malignancies, oncology); Neuro I (stroke, epilepsy, headache, CNS infections); Neuro II (movement disorders, demyelination, neuromuscular)\nFocus: Concepts + notes, subject MCQs, PYQs, image Qs; start error notebook",
+   "sessionPlan": "S1 08:45–11:45: MED – Endo II, Haem-Onc\nS2 14:30–17:30: MED – Neuro I, Neuro II",
+   "mcqTarget": 80,
+   "pyqTarget": 30,
+   "imageTarget": 20,
+   "gt": null,
+   "gtAnalysis": null,
+   "buffer": false,
+   "plannedHours": 10,
+   "remarks": null,
+   "topicsShort": "MED: Endo II → Neuro II",
+   "blocks": [
+    {
+     "i": 0,
+     "subject": "General Medicine",
+     "topics": "Endo II",
+     "hours": 1.5
+    },
+    {
+     "i": 1,
+     "subject": "General Medicine",
+     "topics": "Haem-Onc",
+     "hours": 1.5
+    },
+    {
+     "i": 2,
+     "subject": "General Medicine",
+     "topics": "Neuro I",
+     "hours": 1.5
+    },
+    {
+     "i": 3,
+     "subject": "General Medicine",
+     "topics": "Neuro II",
+     "hours": 1.5
+    }
+   ]
+  },
+  {
+   "row": 33,
+   "date": "2027-02-14",
+   "weekday": "Sunday",
+   "dayNo": 30,
+   "rev": 1,
+   "cycle": "R1 – Comprehensive",
+   "dayType": "Study",
+   "subjects": "General Medicine + Dermatology",
+   "topics": "General Medicine: ID & Critical (infections, HIV, tropical fevers, critical care); Rheum (rheumatology, vasculitis, immunology, genetics)\nDermatology: Papulosquamous (skin structure, lesions, psoriasis, lichen planus); Bullous & Pigment (vesiculobullous, pigmentary, hair & nail disorders); Infections & STD (bacterial, fungal, viral infections, leprosy, STDs)\nFocus: Concepts + notes, subject MCQs, PYQs, image Qs; start error notebook",
+   "sessionPlan": "S1 08:45–11:45: MED – ID & Critical, Rheum\nS2 14:30–17:30: DERM – Papulosquamous, Bullous & Pigment, Infections & STD",
+   "mcqTarget": 80,
+   "pyqTarget": 30,
+   "imageTarget": 20,
+   "gt": null,
+   "gtAnalysis": null,
+   "buffer": false,
+   "plannedHours": 10,
+   "remarks": null,
+   "topicsShort": "MED: ID & Critical, Rheum · DERM: Papulosquamous → Infections & STD",
+   "blocks": [
+    {
+     "i": 0,
+     "subject": "General Medicine",
+     "topics": "ID & Critical",
+     "hours": 1.5
+    },
+    {
+     "i": 1,
+     "subject": "General Medicine",
+     "topics": "Rheum",
+     "hours": 1.5
+    },
+    {
+     "i": 2,
+     "subject": "Dermatology",
+     "topics": "Papulosquamous, Bullous & Pigment",
+     "hours": 1.5
+    },
+    {
+     "i": 3,
+     "subject": "Dermatology",
+     "topics": "Infections & STD",
+     "hours": 1.5
+    }
+   ]
+  },
+  {
+   "row": 34,
+   "date": "2027-02-15",
+   "weekday": "Monday",
+   "dayNo": 31,
+   "rev": 1,
+   "cycle": "R1 – Comprehensive",
+   "dayType": "Study",
+   "subjects": "Dermatology + Psychiatry",
+   "topics": "Dermatology: CTD & Drugs (connective tissue diseases, genodermatoses, drug eruptions)\nPsychiatry: Psychosis (schizophrenia and other psychotic disorders); Mood & Anxiety (mood, anxiety, OCD, trauma & stress-related disorders); Substance & Child (substance use, personality, child psychiatry); Organic & Rx (organic, sleep, sexual disorders; psychopharmacology & therapy)\nFocus: Concepts + notes, subject MCQs, PYQs, image Qs; start error notebook",
+   "sessionPlan": "S1 08:45–11:45: DERM – CTD & Drugs; PSY – Psychosis, Mood & Anxiety\nS2 14:30–17:30: PSY – Substance & Child, Organic & Rx",
+   "mcqTarget": 80,
+   "pyqTarget": 30,
+   "imageTarget": 20,
+   "gt": null,
+   "gtAnalysis": null,
+   "buffer": false,
+   "plannedHours": 10,
+   "remarks": null,
+   "topicsShort": "DERM: CTD & Drugs · PSY: Psychosis → Organic & Rx",
+   "blocks": [
+    {
+     "i": 0,
+     "subject": "Dermatology",
+     "topics": "CTD & Drugs",
+     "hours": 1.5
+    },
+    {
+     "i": 1,
+     "subject": "Psychiatry",
+     "topics": "Psychosis, Mood & Anxiety",
+     "hours": 1.5
+    },
+    {
+     "i": 2,
+     "subject": "Psychiatry",
+     "topics": "Substance & Child",
+     "hours": 1.5
+    },
+    {
+     "i": 3,
+     "subject": "Psychiatry",
+     "topics": "Organic & Rx",
+     "hours": 1.5
+    }
+   ]
+  },
+  {
+   "row": 35,
+   "date": "2027-02-16",
+   "weekday": "Tuesday",
+   "dayNo": 32,
+   "rev": 1,
+   "cycle": "R1 – Comprehensive",
+   "dayType": "Study",
+   "subjects": "General Surgery",
+   "topics": "General Surgery: Gen Surg (wound healing, shock, fluids, nutrition, sutures); Trauma & Burns (ATLS, head/chest/abdominal trauma, burns); Vascular (arterial disease, varicose veins, DVT, lymphatics); H&N (oral cavity, salivary glands, neck swellings); Endocrine (thyroid, parathyroid, adrenal surgery); Breast (benign breast disease, carcinoma breast)\nFocus: Concepts + notes, subject MCQs, PYQs, image Qs; start error notebook",
+   "sessionPlan": "S1 08:45–11:45: SURG – Gen Surg, Trauma & Burns, Vascular, H&N\nS2 14:30–17:30: SURG – Endocrine, Breast",
+   "mcqTarget": 80,
+   "pyqTarget": 30,
+   "imageTarget": 20,
+   "gt": null,
+   "gtAnalysis": null,
+   "buffer": false,
+   "plannedHours": 10,
+   "remarks": null,
+   "topicsShort": "SURG: Gen Surg → Breast",
+   "blocks": [
+    {
+     "i": 0,
+     "subject": "General Surgery",
+     "topics": "Gen Surg, Trauma & Burns",
+     "hours": 1.5
+    },
+    {
+     "i": 1,
+     "subject": "General Surgery",
+     "topics": "Vascular, H&N",
+     "hours": 1.5
+    },
+    {
+     "i": 2,
+     "subject": "General Surgery",
+     "topics": "Endocrine",
+     "hours": 1.5
+    },
+    {
+     "i": 3,
+     "subject": "General Surgery",
+     "topics": "Breast",
+     "hours": 1.5
+    }
+   ]
+  },
+  {
+   "row": 36,
+   "date": "2027-02-17",
+   "weekday": "Wednesday",
+   "dayNo": 33,
+   "rev": 1,
+   "cycle": "R1 – Comprehensive",
+   "dayType": "Study",
+   "subjects": "General Surgery",
+   "topics": "General Surgery: Upper GI (oesophagus, stomach, duodenum); HPB (liver, biliary tract, pancreas, spleen); Lower GI (small & large intestine, appendix, obstruction); Anorectal & Hernia (rectum, anal canal, hernia, abdominal wall)\nFocus: Concepts + notes, subject MCQs, PYQs, image Qs; start error notebook",
+   "sessionPlan": "S1 08:45–11:45: SURG – Upper GI, HPB\nS2 14:30–17:30: SURG – Lower GI, Anorectal & Hernia",
+   "mcqTarget": 80,
+   "pyqTarget": 30,
+   "imageTarget": 20,
+   "gt": null,
+   "gtAnalysis": null,
+   "buffer": false,
+   "plannedHours": 10,
+   "remarks": null,
+   "topicsShort": "SURG: Upper GI → Anorectal & Hernia",
+   "blocks": [
+    {
+     "i": 0,
+     "subject": "General Surgery",
+     "topics": "Upper GI",
+     "hours": 1.5
+    },
+    {
+     "i": 1,
+     "subject": "General Surgery",
+     "topics": "HPB",
+     "hours": 1.5
+    },
+    {
+     "i": 2,
+     "subject": "General Surgery",
+     "topics": "Lower GI",
+     "hours": 1.5
+    },
+    {
+     "i": 3,
+     "subject": "General Surgery",
+     "topics": "Anorectal & Hernia",
+     "hours": 1.5
+    }
+   ]
+  },
+  {
+   "row": 37,
+   "date": "2027-02-18",
+   "weekday": "Thursday",
+   "dayNo": 34,
+   "rev": 1,
+   "cycle": "R1 – Comprehensive",
+   "dayType": "Grand Test",
+   "subjects": "Grand Test GT-05 (all 19 subjects)",
+   "topics": "Full-length 200-Q test (3.5 h) → same-day detailed analysis (3.5 h) → error notebook entries & action points (1.5 h). No new subject today.",
+   "sessionPlan": "09:00–12:30 GT | 14:00–17:30 Analysis | 18:30–20:00 Error notebook",
+   "mcqTarget": 0,
+   "pyqTarget": 0,
+   "imageTarget": 0,
+   "gt": "GT-05",
+   "gtAnalysis": "GT-05: same day 14:00–17:30 + error log",
+   "buffer": false,
+   "plannedHours": 8.5,
+   "remarks": null,
+   "topicsShort": "200 Q test + same-day analysis + error log",
+   "blocks": []
+  },
+  {
+   "row": 38,
+   "date": "2027-02-19",
+   "weekday": "Friday",
+   "dayNo": 35,
+   "rev": 1,
+   "cycle": "R1 – Comprehensive",
+   "dayType": "Buffer",
+   "subjects": "Buffer / Backlog day",
+   "topics": "1) Finish backlog: pending topics, MCQs, PYQs and GT-analysis items. Catch-up pool: MED, PSY, DERM, SURG.\n2) No backlog? Weak subjects from the last GT, extra image Qs, volatile topics.",
+   "sessionPlan": "S1 08:45–11:45 backlog | S2 14:30–17:30 weak areas / GT backlog",
+   "mcqTarget": 60,
+   "pyqTarget": 20,
+   "imageTarget": 20,
+   "gt": null,
+   "gtAnalysis": "GT-05 follow-up: re-attempt wrong/guessed Qs (1 h, recall slot)",
+   "buffer": true,
+   "plannedHours": 9,
+   "remarks": null,
+   "topicsShort": "Backlog: MED, PSY, DERM, SURG · else weak areas, images",
+   "blocks": []
+  },
+  {
+   "row": 39,
+   "date": "2027-02-20",
+   "weekday": "Saturday",
+   "dayNo": 36,
+   "rev": 1,
+   "cycle": "R1 – Comprehensive",
+   "dayType": "Study",
+   "subjects": "General Surgery",
+   "topics": "General Surgery: Uro I (kidney, ureter, bladder); Uro II (prostate, urethra, testis, penis); Peds & Neuro (paediatric surgery, neurosurgery, cardiothoracic); Plastics & Misc (plastic surgery, transplant, oncology principles, instruments)\nFocus: Concepts + notes, subject MCQs, PYQs, image Qs; start error notebook",
+   "sessionPlan": "S1 08:45–11:45: SURG – Uro I, Uro II\nS2 14:30–17:30: SURG – Peds & Neuro, Plastics & Misc",
+   "mcqTarget": 80,
+   "pyqTarget": 30,
+   "imageTarget": 20,
+   "gt": null,
+   "gtAnalysis": null,
+   "buffer": false,
+   "plannedHours": 10,
+   "remarks": null,
+   "topicsShort": "SURG: Uro I → Plastics & Misc",
+   "blocks": [
+    {
+     "i": 0,
+     "subject": "General Surgery",
+     "topics": "Uro I",
+     "hours": 1.5
+    },
+    {
+     "i": 1,
+     "subject": "General Surgery",
+     "topics": "Uro II",
+     "hours": 1.5
+    },
+    {
+     "i": 2,
+     "subject": "General Surgery",
+     "topics": "Peds & Neuro",
+     "hours": 1.5
+    },
+    {
+     "i": 3,
+     "subject": "General Surgery",
+     "topics": "Plastics & Misc",
+     "hours": 1.5
+    }
+   ]
+  },
+  {
+   "row": 40,
+   "date": "2027-02-21",
+   "weekday": "Sunday",
+   "dayNo": 37,
+   "rev": 1,
+   "cycle": "R1 – Comprehensive",
+   "dayType": "Study",
+   "subjects": "Orthopaedics",
+   "topics": "Orthopaedics: Fractures UL (fracture principles, upper limb fractures & dislocations); Fractures LL (lower limb, spine & pelvic injuries); Infection & Arthritis (osteomyelitis, bone & joint TB, arthritis); Tumours & Misc (bone tumours, metabolic bone, paediatric ortho, nerve & sports injuries)\nFocus: Concepts + notes, subject MCQs, PYQs, image Qs; start error notebook",
+   "sessionPlan": "S1 08:45–11:45: ORTH – Fractures UL, Fractures LL\nS2 14:30–17:30: ORTH – Infection & Arthritis, Tumours & Misc",
+   "mcqTarget": 80,
+   "pyqTarget": 30,
+   "imageTarget": 20,
+   "gt": null,
+   "gtAnalysis": null,
+   "buffer": false,
+   "plannedHours": 10,
+   "remarks": null,
+   "topicsShort": "ORTH: Fractures UL → Tumours & Misc",
+   "blocks": [
+    {
+     "i": 0,
+     "subject": "Orthopaedics",
+     "topics": "Fractures UL",
+     "hours": 1.5
+    },
+    {
+     "i": 1,
+     "subject": "Orthopaedics",
+     "topics": "Fractures LL",
+     "hours": 1.5
+    },
+    {
+     "i": 2,
+     "subject": "Orthopaedics",
+     "topics": "Infection & Arthritis",
+     "hours": 1.5
+    },
+    {
+     "i": 3,
+     "subject": "Orthopaedics",
+     "topics": "Tumours & Misc",
+     "hours": 1.5
+    }
+   ]
+  },
+  {
+   "row": 41,
+   "date": "2027-02-22",
+   "weekday": "Monday",
+   "dayNo": 38,
+   "rev": 1,
+   "cycle": "R1 – Comprehensive",
+   "dayType": "Study",
+   "subjects": "Anaesthesia + Radiology",
+   "topics": "Anaesthesia: Pre-op & Airway (pre-op assessment, airway, equipment, circuits); Drugs (inhalational & IV agents, muscle relaxants); Regional & CPR (regional/local anaesthesia, monitoring, CPR, complications)\nRadiology: Physics (radiation physics, protection, contrast, modalities)\nFocus: Concepts + notes, subject MCQs, PYQs, image Qs; start error notebook",
+   "sessionPlan": "S1 08:45–11:45: ANES – Pre-op & Airway, Drugs\nS2 14:30–17:30: ANES – Regional & CPR; RADIO – Physics",
+   "mcqTarget": 80,
+   "pyqTarget": 30,
+   "imageTarget": 20,
+   "gt": null,
+   "gtAnalysis": null,
+   "buffer": false,
+   "plannedHours": 10,
+   "remarks": null,
+   "topicsShort": "ANES: Pre-op & Airway → Regional & CPR · RADIO: Physics",
+   "blocks": [
+    {
+     "i": 0,
+     "subject": "Anaesthesia",
+     "topics": "Pre-op & Airway",
+     "hours": 1.5
+    },
+    {
+     "i": 1,
+     "subject": "Anaesthesia",
+     "topics": "Drugs",
+     "hours": 1.5
+    },
+    {
+     "i": 2,
+     "subject": "Anaesthesia",
+     "topics": "Regional & CPR",
+     "hours": 1.5
+    },
+    {
+     "i": 3,
+     "subject": "Radiology",
+     "topics": "Physics",
+     "hours": 1.5
+    }
+   ]
+  },
+  {
+   "row": 42,
+   "date": "2027-02-23",
+   "weekday": "Tuesday",
+   "dayNo": 39,
+   "rev": 1,
+   "cycle": "R1 – Comprehensive",
+   "dayType": "Study",
+   "subjects": "Radiology + Obstetrics & Gynaecology (OBG)",
+   "topics": "Radiology: Chest & Neuro (chest, CVS & neuro imaging signs); Abd/MSK & NM (GIT, GU, MSK imaging; nuclear medicine, radiotherapy)\nObstetrics & Gynaecology (OBG): Preg Physiology (anatomy, physiology of pregnancy, placenta, fetal development); ANC (antenatal care, prenatal diagnosis, fetal monitoring)\nFocus: Concepts + notes, subject MCQs, PYQs, image Qs; start error notebook",
+   "sessionPlan": "S1 08:45–11:45: RADIO – Chest & Neuro, Abd/MSK & NM\nS2 14:30–17:30: OBG – Preg Physiology, ANC",
+   "mcqTarget": 80,
+   "pyqTarget": 30,
+   "imageTarget": 20,
+   "gt": null,
+   "gtAnalysis": null,
+   "buffer": false,
+   "plannedHours": 10,
+   "remarks": null,
+   "topicsShort": "RADIO: Chest & Neuro, Abd/MSK & NM · OBG: Preg Physiology, ANC",
+   "blocks": [
+    {
+     "i": 0,
+     "subject": "Radiology",
+     "topics": "Chest & Neuro",
+     "hours": 1.5
+    },
+    {
+     "i": 1,
+     "subject": "Radiology",
+     "topics": "Abd/MSK & NM",
+     "hours": 1.5
+    },
+    {
+     "i": 2,
+     "subject": "Obstetrics & Gynaecology (OBG)",
+     "topics": "Preg Physiology",
+     "hours": 1.5
+    },
+    {
+     "i": 3,
+     "subject": "Obstetrics & Gynaecology (OBG)",
+     "topics": "ANC",
+     "hours": 1.5
+    }
+   ]
+  },
+  {
+   "row": 43,
+   "date": "2027-02-24",
+   "weekday": "Wednesday",
+   "dayNo": 40,
+   "rev": 1,
+   "cycle": "R1 – Comprehensive",
+   "dayType": "Study",
+   "subjects": "Obstetrics & Gynaecology (OBG)",
+   "topics": "Obstetrics & Gynaecology (OBG): Labour (normal labour, puerperium, lactation); Abnormal Labour (malpresentations, abnormal labour, operative obstetrics); Haemorrhage (abortion, ectopic, APH, PPH); Medical Disorders (hypertension, diabetes, anaemia, heart disease in pregnancy)\nFocus: Concepts + notes, subject MCQs, PYQs, image Qs; start error notebook",
+   "sessionPlan": "S1 08:45–11:45: OBG – Labour, Abnormal Labour\nS2 14:30–17:30: OBG – Haemorrhage, Medical Disorders",
+   "mcqTarget": 80,
+   "pyqTarget": 30,
+   "imageTarget": 20,
+   "gt": null,
+   "gtAnalysis": null,
+   "buffer": false,
+   "plannedHours": 10,
+   "remarks": null,
+   "topicsShort": "OBG: Labour → Medical Disorders",
+   "blocks": [
+    {
+     "i": 0,
+     "subject": "Obstetrics & Gynaecology (OBG)",
+     "topics": "Labour",
+     "hours": 1.5
+    },
+    {
+     "i": 1,
+     "subject": "Obstetrics & Gynaecology (OBG)",
+     "topics": "Abnormal Labour",
+     "hours": 1.5
+    },
+    {
+     "i": 2,
+     "subject": "Obstetrics & Gynaecology (OBG)",
+     "topics": "Haemorrhage",
+     "hours": 1.5
+    },
+    {
+     "i": 3,
+     "subject": "Obstetrics & Gynaecology (OBG)",
+     "topics": "Medical Disorders",
+     "hours": 1.5
+    }
+   ]
+  },
+  {
+   "row": 44,
+   "date": "2027-02-25",
+   "weekday": "Thursday",
+   "dayNo": 41,
+   "rev": 1,
+   "cycle": "R1 – Comprehensive",
+   "dayType": "Grand Test",
+   "subjects": "Grand Test GT-06 (all 19 subjects)",
+   "topics": "Full-length 200-Q test (3.5 h) → same-day detailed analysis (3.5 h) → error notebook entries & action points (1.5 h). No new subject today.",
+   "sessionPlan": "09:00–12:30 GT | 14:00–17:30 Analysis | 18:30–20:00 Error notebook",
+   "mcqTarget": 0,
+   "pyqTarget": 0,
+   "imageTarget": 0,
+   "gt": "GT-06",
+   "gtAnalysis": "GT-06: same day 14:00–17:30 + error log",
+   "buffer": false,
+   "plannedHours": 8.5,
+   "remarks": null,
+   "topicsShort": "200 Q test + same-day analysis + error log",
+   "blocks": []
+  },
+  {
+   "row": 45,
+   "date": "2027-02-26",
+   "weekday": "Friday",
+   "dayNo": 42,
+   "rev": 1,
+   "cycle": "R1 – Comprehensive",
+   "dayType": "Buffer",
+   "subjects": "Buffer / Backlog day",
+   "topics": "1) Finish backlog: pending topics, MCQs, PYQs and GT-analysis items. Catch-up pool: SURG, ORTH, ANES, RADIO, OBG.\n2) No backlog? Weak subjects from the last GT, extra image Qs, volatile topics.",
+   "sessionPlan": "S1 08:45–11:45 backlog | S2 14:30–17:30 weak areas / GT backlog",
+   "mcqTarget": 60,
+   "pyqTarget": 20,
+   "imageTarget": 20,
+   "gt": null,
+   "gtAnalysis": "GT-06 follow-up: re-attempt wrong/guessed Qs (1 h, recall slot)",
+   "buffer": true,
+   "plannedHours": 9,
+   "remarks": null,
+   "topicsShort": "Backlog: SURG, ORTH, ANES, RADIO, OBG · else weak areas, images",
+   "blocks": []
+  },
+  {
+   "row": 46,
+   "date": "2027-02-27",
+   "weekday": "Saturday",
+   "dayNo": 43,
+   "rev": 1,
+   "cycle": "R1 – Comprehensive",
+   "dayType": "Study",
+   "subjects": "Obstetrics & Gynaecology (OBG)",
+   "topics": "Obstetrics & Gynaecology (OBG): High-risk (multiple pregnancy, FGR, Rh isoimmunisation, preterm & post-term); Gynae I (menstrual physiology, amenorrhoea, AUB); Gynae II (infertility, PCOS, endometriosis); Gynae III (genital infections, prolapse, fibroids)\nFocus: Concepts + notes, subject MCQs, PYQs, image Qs; start error notebook",
+   "sessionPlan": "S1 08:45–11:45: OBG – High-risk, Gynae I\nS2 14:30–17:30: OBG – Gynae II, Gynae III",
+   "mcqTarget": 80,
+   "pyqTarget": 30,
+   "imageTarget": 20,
+   "gt": null,
+   "gtAnalysis": null,
+   "buffer": false,
+   "plannedHours": 10,
+   "remarks": null,
+   "topicsShort": "OBG: High-risk → Gynae III",
+   "blocks": [
+    {
+     "i": 0,
+     "subject": "Obstetrics & Gynaecology (OBG)",
+     "topics": "High-risk",
+     "hours": 1.5
+    },
+    {
+     "i": 1,
+     "subject": "Obstetrics & Gynaecology (OBG)",
+     "topics": "Gynae I",
+     "hours": 1.5
+    },
+    {
+     "i": 2,
+     "subject": "Obstetrics & Gynaecology (OBG)",
+     "topics": "Gynae II",
+     "hours": 1.5
+    },
+    {
+     "i": 3,
+     "subject": "Obstetrics & Gynaecology (OBG)",
+     "topics": "Gynae III",
+     "hours": 1.5
+    }
+   ]
+  },
+  {
+   "row": 47,
+   "date": "2027-02-28",
+   "weekday": "Sunday",
+   "dayNo": 44,
+   "rev": 1,
+   "cycle": "R1 – Comprehensive",
+   "dayType": "Study",
+   "subjects": "Obstetrics & Gynaecology (OBG) + Paediatrics",
+   "topics": "Obstetrics & Gynaecology (OBG): Gynae Onc (cervix, ovary, endometrium cancers, GTD); Contraception & Misc (contraception, menopause, drugs, instruments)\nPaediatrics: Growth (growth & development, milestones); Neonatology (neonatal resuscitation, jaundice, NRDS, sepsis)\nFocus: Concepts + notes, subject MCQs, PYQs, image Qs; start error notebook",
+   "sessionPlan": "S1 08:45–11:45: OBG – Gynae Onc, Contraception & Misc\nS2 14:30–17:30: PED – Growth, Neonatology",
+   "mcqTarget": 80,
+   "pyqTarget": 30,
+   "imageTarget": 20,
+   "gt": null,
+   "gtAnalysis": null,
+   "buffer": false,
+   "plannedHours": 10,
+   "remarks": null,
+   "topicsShort": "OBG: Gynae Onc, Contraception & Misc · PED: Growth, Neonatology",
+   "blocks": [
+    {
+     "i": 0,
+     "subject": "Obstetrics & Gynaecology (OBG)",
+     "topics": "Gynae Onc",
+     "hours": 1.5
+    },
+    {
+     "i": 1,
+     "subject": "Obstetrics & Gynaecology (OBG)",
+     "topics": "Contraception & Misc",
+     "hours": 1.5
+    },
+    {
+     "i": 2,
+     "subject": "Paediatrics",
+     "topics": "Growth",
+     "hours": 1.5
+    },
+    {
+     "i": 3,
+     "subject": "Paediatrics",
+     "topics": "Neonatology",
+     "hours": 1.5
+    }
+   ]
+  },
+  {
+   "row": 48,
+   "date": "2027-03-01",
+   "weekday": "Monday",
+   "dayNo": 45,
+   "rev": 1,
+   "cycle": "R1 – Comprehensive",
+   "dayType": "Study",
+   "subjects": "Paediatrics",
+   "topics": "Paediatrics: Nutrition & Imm (nutrition, malnutrition, immunisation); Genetics & IEM (genetic syndromes, congenital disorders, IEM); Infections & Systems (paeds infections, respiratory, CVS, renal, GIT); Neuro & Haem-Onc (paeds neurology, haemato-oncology, endocrine, emergencies)\nFocus: Concepts + notes, subject MCQs, PYQs, image Qs; start error notebook",
+   "sessionPlan": "S1 08:45–11:45: PED – Nutrition & Imm, Genetics & IEM\nS2 14:30–17:30: PED – Infections & Systems, Neuro & Haem-Onc",
+   "mcqTarget": 80,
+   "pyqTarget": 30,
+   "imageTarget": 20,
+   "gt": null,
+   "gtAnalysis": null,
+   "buffer": false,
+   "plannedHours": 10,
+   "remarks": null,
+   "topicsShort": "PED: Nutrition & Imm → Neuro & Haem-Onc",
+   "blocks": [
+    {
+     "i": 0,
+     "subject": "Paediatrics",
+     "topics": "Nutrition & Imm",
+     "hours": 1.5
+    },
+    {
+     "i": 1,
+     "subject": "Paediatrics",
+     "topics": "Genetics & IEM",
+     "hours": 1.5
+    },
+    {
+     "i": 2,
+     "subject": "Paediatrics",
+     "topics": "Infections & Systems",
+     "hours": 1.5
+    },
+    {
+     "i": 3,
+     "subject": "Paediatrics",
+     "topics": "Neuro & Haem-Onc",
+     "hours": 1.5
+    }
+   ]
+  },
+  {
+   "row": 49,
+   "date": "2027-03-02",
+   "weekday": "Tuesday",
+   "dayNo": 46,
+   "rev": 1,
+   "cycle": "R1 – Comprehensive",
+   "dayType": "Study",
+   "subjects": "ENT",
+   "topics": "ENT: Ear Basics (ear anatomy, physiology, hearing tests); Ear Diseases (CSOM, otosclerosis, facial nerve, vertigo, deafness); Nose & PNS (nose, sinuses, epistaxis, nasal tumours); Throat & Neck (pharynx, larynx, tonsils, head & neck tumours)\nFocus: Concepts + notes, subject MCQs, PYQs, image Qs; start error notebook",
+   "sessionPlan": "S1 08:45–11:45: ENT – Ear Basics, Ear Diseases\nS2 14:30–17:30: ENT – Nose & PNS, Throat & Neck",
+   "mcqTarget": 80,
+   "pyqTarget": 30,
+   "imageTarget": 20,
+   "gt": null,
+   "gtAnalysis": null,
+   "buffer": false,
+   "plannedHours": 10,
+   "remarks": null,
+   "topicsShort": "ENT: Ear Basics → Throat & Neck",
+   "blocks": [
+    {
+     "i": 0,
+     "subject": "ENT",
+     "topics": "Ear Basics",
+     "hours": 1.5
+    },
+    {
+     "i": 1,
+     "subject": "ENT",
+     "topics": "Ear Diseases",
+     "hours": 1.5
+    },
+    {
+     "i": 2,
+     "subject": "ENT",
+     "topics": "Nose & PNS",
+     "hours": 1.5
+    },
+    {
+     "i": 3,
+     "subject": "ENT",
+     "topics": "Throat & Neck",
+     "hours": 1.5
+    }
+   ]
+  },
+  {
+   "row": 50,
+   "date": "2027-03-03",
+   "weekday": "Wednesday",
+   "dayNo": 47,
+   "rev": 1,
+   "cycle": "R1 – Comprehensive",
+   "dayType": "Study",
+   "subjects": "Ophthalmology",
+   "topics": "Ophthalmology: Optics (anatomy, optics, refraction); Ant Segment (conjunctiva, cornea, sclera, uvea); Lens/Glaucoma/Retina (lens, glaucoma, retina); Neuro & Community (neuro-ophthalmology, strabismus, orbit, community ophthalmology)\nFocus: Concepts + notes, subject MCQs, PYQs, image Qs; start error notebook",
+   "sessionPlan": "S1 08:45–11:45: OPH – Optics, Ant Segment\nS2 14:30–17:30: OPH – Lens/Glaucoma/Retina, Neuro & Community",
+   "mcqTarget": 80,
+   "pyqTarget": 30,
+   "imageTarget": 20,
+   "gt": null,
+   "gtAnalysis": null,
+   "buffer": false,
+   "plannedHours": 10,
+   "remarks": "Last study day of R1 – mark all 19 subjects in Subject Revision Tracker",
+   "topicsShort": "OPH: Optics → Neuro & Community",
+   "blocks": [
+    {
+     "i": 0,
+     "subject": "Ophthalmology",
+     "topics": "Optics",
+     "hours": 1.5
+    },
+    {
+     "i": 1,
+     "subject": "Ophthalmology",
+     "topics": "Ant Segment",
+     "hours": 1.5
+    },
+    {
+     "i": 2,
+     "subject": "Ophthalmology",
+     "topics": "Lens/Glaucoma/Retina",
+     "hours": 1.5
+    },
+    {
+     "i": 3,
+     "subject": "Ophthalmology",
+     "topics": "Neuro & Community",
+     "hours": 1.5
+    }
+   ]
+  },
+  {
+   "row": 51,
+   "date": "2027-03-04",
+   "weekday": "Thursday",
+   "dayNo": 48,
+   "rev": 1,
+   "cycle": "R1 – Comprehensive",
+   "dayType": "Grand Test",
+   "subjects": "Grand Test GT-07 (all 19 subjects)",
+   "topics": "Full-length 200-Q test (3.5 h) → same-day detailed analysis (3.5 h) → error notebook entries & action points (1.5 h). No new subject today.",
+   "sessionPlan": "09:00–12:30 GT | 14:00–17:30 Analysis | 18:30–20:00 Error notebook",
+   "mcqTarget": 0,
+   "pyqTarget": 0,
+   "imageTarget": 0,
+   "gt": "GT-07",
+   "gtAnalysis": "GT-07: same day 14:00–17:30 + error log",
+   "buffer": false,
+   "plannedHours": 8.5,
+   "remarks": null,
+   "topicsShort": "200 Q test + same-day analysis + error log",
+   "blocks": []
+  },
+  {
+   "row": 52,
+   "date": "2027-03-05",
+   "weekday": "Friday",
+   "dayNo": 49,
+   "rev": 1,
+   "cycle": "R1 – Comprehensive",
+   "dayType": "Buffer",
+   "subjects": "Buffer / Backlog day",
+   "topics": "1) Finish backlog: pending topics, MCQs, PYQs and GT-analysis items. Catch-up pool: OBG, PED, ENT, OPH.\n2) No backlog? Weak subjects from the last GT, extra image Qs, volatile topics.",
+   "sessionPlan": "S1 08:45–11:45 backlog | S2 14:30–17:30 weak areas / GT backlog",
+   "mcqTarget": 60,
+   "pyqTarget": 20,
+   "imageTarget": 20,
+   "gt": null,
+   "gtAnalysis": "GT-07 follow-up: re-attempt wrong/guessed Qs (1 h, recall slot)",
+   "buffer": true,
+   "plannedHours": 9,
+   "remarks": null,
+   "topicsShort": "Backlog: OBG, PED, ENT, OPH · else weak areas, images",
+   "blocks": []
+  },
+  {
+   "row": 53,
+   "date": "2027-03-06",
+   "weekday": "Saturday",
+   "dayNo": 50,
+   "rev": 2,
+   "cycle": "R2 – Consolidation",
+   "dayType": "Study",
+   "subjects": "Anatomy",
+   "topics": "Anatomy: Gen Anat & Histo (general anatomy, histology – epithelia, connective tissue, cartilage); Embryology (general & systemic embryology, pharyngeal arches, congenital anomalies); Upper Limb (brachial plexus, nerve injuries, axilla, arm/forearm/hand, joints); Lower Limb (lumbosacral plexus, femoral triangle, popliteal fossa, gait, joints); Thorax (mediastinum, heart & coronary supply, lungs, pleura, diaphragm); Abdomen (peritoneum, stomach, gut blood supply, liver, kidney, posterior wall); Pelvis & Perineum (pelvic viscera, perineal pouches, pudendal canal, lymphatics); H&N I (scalp, face, neck triangles, parotid, submandibular, thyroid)\nFocus: High-yield & volatile facts, clinical concepts, previously wrong MCQs, PYQs",
+   "sessionPlan": "S1 08:45–11:45: ANAT – Gen Anat & Histo, Embryology, Upper Limb, Lower Limb\nS2 14:30–17:30: ANAT – Thorax, Abdomen, Pelvis & Perineum, H&N I",
+   "mcqTarget": 90,
+   "pyqTarget": 30,
+   "imageTarget": 30,
+   "gt": null,
+   "gtAnalysis": null,
+   "buffer": false,
+   "plannedHours": 10,
+   "remarks": "R2 – Consolidation begins",
+   "topicsShort": "ANAT: Gen Anat & Histo → H&N I",
+   "blocks": [
+    {
+     "i": 0,
+     "subject": "Anatomy",
+     "topics": "Gen Anat & Histo, Embryology",
+     "hours": 1.5
+    },
+    {
+     "i": 1,
+     "subject": "Anatomy",
+     "topics": "Upper Limb, Lower Limb",
+     "hours": 1.5
+    },
+    {
+     "i": 2,
+     "subject": "Anatomy",
+     "topics": "Thorax, Abdomen",
+     "hours": 1.5
+    },
+    {
+     "i": 3,
+     "subject": "Anatomy",
+     "topics": "Pelvis & Perineum, H&N I",
+     "hours": 1.5
+    }
+   ]
+  },
+  {
+   "row": 54,
+   "date": "2027-03-07",
+   "weekday": "Sunday",
+   "dayNo": 51,
+   "rev": 2,
+   "cycle": "R2 – Consolidation",
+   "dayType": "Study",
+   "subjects": "Anatomy + Physiology",
+   "topics": "Anatomy: H&N II (cranial cavity, orbit, pharynx, larynx, nose, ear, TMJ); Neuro I (spinal cord, ascending/descending tracts, brainstem lesions); Neuro II (cerebrum, basal ganglia, thalamus, ventricles, cerebral blood supply); Back & CN (back, joints, cranial nerves – nuclei, course & lesions)\nPhysiology: Gen & Fluids (general physiology, transport, body fluids, membrane potentials); Nerve-Muscle (nerve fibres, NMJ, skeletal/smooth/cardiac muscle); Blood (RBC, WBC, haemostasis, blood groups, immunity basics); CVS I (cardiac cycle, heart sounds, ECG, cardiac output); CVS II (haemodynamics, BP regulation, regional circulation, shock); Respiratory (mechanics, PFT, gas transport, regulation, hypoxia)\nFocus: High-yield & volatile facts, clinical concepts, previously wrong MCQs, PYQs",
+   "sessionPlan": "S1 08:45–11:45: ANAT – H&N II, Neuro I, Neuro II, Back & CN\nS2 14:30–17:30: PHYS – Gen & Fluids, Nerve-Muscle, Blood, CVS I, CVS II, Respiratory",
+   "mcqTarget": 90,
+   "pyqTarget": 30,
+   "imageTarget": 30,
+   "gt": null,
+   "gtAnalysis": null,
+   "buffer": false,
+   "plannedHours": 10,
+   "remarks": null,
+   "topicsShort": "ANAT: H&N II → Back & CN · PHYS: Gen & Fluids → Respiratory",
+   "blocks": [
+    {
+     "i": 0,
+     "subject": "Anatomy",
+     "topics": "H&N II, Neuro I",
+     "hours": 1.5
+    },
+    {
+     "i": 1,
+     "subject": "Anatomy",
+     "topics": "Neuro II, Back & CN",
+     "hours": 1.5
+    },
+    {
+     "i": 2,
+     "subject": "Physiology",
+     "topics": "Gen & Fluids, Nerve-Muscle, Blood",
+     "hours": 1.5
+    },
+    {
+     "i": 3,
+     "subject": "Physiology",
+     "topics": "CVS I, CVS II, Respiratory",
+     "hours": 1.5
+    }
+   ]
+  },
+  {
+   "row": 55,
+   "date": "2027-03-08",
+   "weekday": "Monday",
+   "dayNo": 52,
+   "rev": 2,
+   "cycle": "R2 – Consolidation",
+   "dayType": "Grand Test",
+   "subjects": "Grand Test GT-08 (all 19 subjects)",
+   "topics": "Full-length 200-Q test (3.5 h) → same-day detailed analysis (3.5 h) → error notebook entries & action points (1.5 h). No new subject today.",
+   "sessionPlan": "09:00–12:30 GT | 14:00–17:30 Analysis | 18:30–20:00 Error notebook",
+   "mcqTarget": 0,
+   "pyqTarget": 0,
+   "imageTarget": 0,
+   "gt": "GT-08",
+   "gtAnalysis": "GT-08: same day 14:00–17:30 + error log",
+   "buffer": false,
+   "plannedHours": 8.5,
+   "remarks": null,
+   "topicsShort": "200 Q test + same-day analysis + error log",
+   "blocks": []
+  },
+  {
+   "row": 56,
+   "date": "2027-03-09",
+   "weekday": "Tuesday",
+   "dayNo": 53,
+   "rev": 2,
+   "cycle": "R2 – Consolidation",
+   "dayType": "Study",
+   "subjects": "Physiology + Biochemistry",
+   "topics": "Physiology: Renal (GFR, tubular function, concentration, acid–base); GIT (GI hormones, secretions, motility, digestion & absorption); Endocrine (pituitary, thyroid, adrenal, pancreas, calcium, reproduction); CNS I (receptors, sensory pathways, pain, reflexes, spinal cord); CNS II (motor control, cerebellum, basal ganglia, sleep, EEG, memory); Special Senses (vision, hearing, taste, smell, environmental physiology)\nBiochemistry: Carbs (carbohydrate chemistry & metabolism, glycogen storage disorders); Lipids (lipid chemistry, β-oxidation, lipoproteins, ketone bodies); Proteins & Urea (amino acids, protein structure, urea cycle, aminoacidurias)\nFocus: High-yield & volatile facts, clinical concepts, previously wrong MCQs, PYQs",
+   "sessionPlan": "S1 08:45–11:45: PHYS – Renal, GIT, Endocrine, CNS I\nS2 14:30–17:30: PHYS – CNS II, Special Senses; BIOC – Carbs, Lipids, Proteins & Urea",
+   "mcqTarget": 90,
+   "pyqTarget": 30,
+   "imageTarget": 30,
+   "gt": null,
+   "gtAnalysis": "GT-08 follow-up: re-attempt wrong/guessed Qs (1 h, recall slot)",
+   "buffer": false,
+   "plannedHours": 10,
+   "remarks": null,
+   "topicsShort": "PHYS: Renal → Special Senses · BIOC: Carbs → Proteins & Urea",
+   "blocks": [
+    {
+     "i": 0,
+     "subject": "Physiology",
+     "topics": "Renal, GIT",
+     "hours": 1.5
+    },
+    {
+     "i": 1,
+     "subject": "Physiology",
+     "topics": "Endocrine, CNS I",
+     "hours": 1.5
+    },
+    {
+     "i": 2,
+     "subject": "Physiology",
+     "topics": "CNS II, Special Senses",
+     "hours": 1.5
+    },
+    {
+     "i": 3,
+     "subject": "Biochemistry",
+     "topics": "Carbs, Lipids, Proteins & Urea",
+     "hours": 1.5
+    }
+   ]
+  },
+  {
+   "row": 57,
+   "date": "2027-03-10",
+   "weekday": "Wednesday",
+   "dayNo": 54,
+   "rev": 2,
+   "cycle": "R2 – Consolidation",
+   "dayType": "Study",
+   "subjects": "Biochemistry + Pathology",
+   "topics": "Biochemistry: Enzymes & ETC (enzyme kinetics, inhibition, bioenergetics, ETC); Vitamins (fat- & water-soluble vitamins, minerals, deficiency states); Mol Bio (DNA replication, transcription, translation, mutations); Mol Techniques (PCR, blotting, microarray, CRISPR, genetics); Heme & Nutrition (heme synthesis, porphyrias, bilirubin, nutrition); IEM & LSD (inborn errors, lysosomal storage, mucopolysaccharidoses); Clinical Biochem (hormone action, LFT/KFT, acid–base, free radicals)\nPathology: Cell Injury (cell injury, adaptations, necrosis, apoptosis, calcification); Inflammation (acute/chronic inflammation, mediators, repair & healing)\nFocus: High-yield & volatile facts, clinical concepts, previously wrong MCQs, PYQs",
+   "sessionPlan": "S1 08:45–11:45: BIOC – Enzymes & ETC, Vitamins, Mol Bio, Mol Techniques, Heme & Nutrition\nS2 14:30–17:30: BIOC – IEM & LSD, Clinical Biochem; PATH – Cell Injury, Inflammation",
+   "mcqTarget": 90,
+   "pyqTarget": 30,
+   "imageTarget": 30,
+   "gt": null,
+   "gtAnalysis": null,
+   "buffer": false,
+   "plannedHours": 10,
+   "remarks": null,
+   "topicsShort": "BIOC: Enzymes & ETC → Clinical Biochem · PATH: Cell Injury, Inflammation",
+   "blocks": [
+    {
+     "i": 0,
+     "subject": "Biochemistry",
+     "topics": "Enzymes & ETC, Vitamins, Mol Bio",
+     "hours": 1.5
+    },
+    {
+     "i": 1,
+     "subject": "Biochemistry",
+     "topics": "Mol Techniques, Heme & Nutrition",
+     "hours": 1.5
+    },
+    {
+     "i": 2,
+     "subject": "Biochemistry",
+     "topics": "IEM & LSD, Clinical Biochem",
+     "hours": 1.5
+    },
+    {
+     "i": 3,
+     "subject": "Pathology",
+     "topics": "Cell Injury, Inflammation",
+     "hours": 1.5
+    }
+   ]
+  },
+  {
+   "row": 58,
+   "date": "2027-03-11",
+   "weekday": "Thursday",
+   "dayNo": 55,
+   "rev": 2,
+   "cycle": "R2 – Consolidation",
+   "dayType": "Study",
+   "subjects": "Pathology",
+   "topics": "Pathology: Haemodynamics (oedema, thrombosis, embolism, infarction, shock); Immunity (hypersensitivity, transplant, autoimmunity, amyloidosis); Neoplasia (oncogenes, tumour suppressors, carcinogenesis, markers); Genetics (cytogenetic & single-gene disorders, paediatric tumours); Haem I (RBC disorders – anaemias, haemolysis, thalassaemia); Haem II (WBC disorders – leukaemias, lymphomas, myeloma); Haem III (platelets, coagulation disorders, transfusion); Sys I (CVS & respiratory pathology)\nFocus: High-yield & volatile facts, clinical concepts, previously wrong MCQs, PYQs",
+   "sessionPlan": "S1 08:45–11:45: PATH – Haemodynamics, Immunity, Neoplasia, Genetics\nS2 14:30–17:30: PATH – Haem I, Haem II, Haem III, Sys I",
+   "mcqTarget": 90,
+   "pyqTarget": 30,
+   "imageTarget": 30,
+   "gt": null,
+   "gtAnalysis": null,
+   "buffer": false,
+   "plannedHours": 10,
+   "remarks": null,
+   "topicsShort": "PATH: Haemodynamics → Sys I",
+   "blocks": [
+    {
+     "i": 0,
+     "subject": "Pathology",
+     "topics": "Haemodynamics, Immunity",
+     "hours": 1.5
+    },
+    {
+     "i": 1,
+     "subject": "Pathology",
+     "topics": "Neoplasia, Genetics",
+     "hours": 1.5
+    },
+    {
+     "i": 2,
+     "subject": "Pathology",
+     "topics": "Haem I, Haem II",
+     "hours": 1.5
+    },
+    {
+     "i": 3,
+     "subject": "Pathology",
+     "topics": "Haem III, Sys I",
+     "hours": 1.5
+    }
+   ]
+  },
+  {
+   "row": 59,
+   "date": "2027-03-12",
+   "weekday": "Friday",
+   "dayNo": 56,
+   "rev": 2,
+   "cycle": "R2 – Consolidation",
+   "dayType": "Grand Test",
+   "subjects": "Grand Test GT-09 (all 19 subjects)",
+   "topics": "Full-length 200-Q test (3.5 h) → same-day detailed analysis (3.5 h) → error notebook entries & action points (1.5 h). No new subject today.",
+   "sessionPlan": "09:00–12:30 GT | 14:00–17:30 Analysis | 18:30–20:00 Error notebook",
+   "mcqTarget": 0,
+   "pyqTarget": 0,
+   "imageTarget": 0,
+   "gt": "GT-09",
+   "gtAnalysis": "GT-09: same day 14:00–17:30 + error log",
+   "buffer": false,
+   "plannedHours": 8.5,
+   "remarks": null,
+   "topicsShort": "200 Q test + same-day analysis + error log",
+   "blocks": []
+  },
+  {
+   "row": 60,
+   "date": "2027-03-13",
+   "weekday": "Saturday",
+   "dayNo": 57,
+   "rev": 2,
+   "cycle": "R2 – Consolidation",
+   "dayType": "Study",
+   "subjects": "Pathology + Pharmacology",
+   "topics": "Pathology: Sys II (GIT, liver, gall bladder & pancreas pathology); Sys III (kidney, male & female genital tract, breast); Sys IV (CNS, bone, endocrine & skin pathology)\nPharmacology: Gen Pharm (pharmacokinetics, pharmacodynamics, drug interactions); ANS I (cholinergic & anticholinergic drugs, NM blockers)\nFocus: High-yield & volatile facts, clinical concepts, previously wrong MCQs, PYQs",
+   "sessionPlan": "S1 08:45–11:45: PATH – Sys II, Sys III\nS2 14:30–17:30: PATH – Sys IV; PHAR – Gen Pharm, ANS I",
+   "mcqTarget": 90,
+   "pyqTarget": 30,
+   "imageTarget": 30,
+   "gt": null,
+   "gtAnalysis": "GT-09 follow-up: re-attempt wrong/guessed Qs (1 h, recall slot)",
+   "buffer": false,
+   "plannedHours": 10,
+   "remarks": null,
+   "topicsShort": "PATH: Sys II → Sys IV · PHAR: Gen Pharm, ANS I",
+   "blocks": [
+    {
+     "i": 0,
+     "subject": "Pathology",
+     "topics": "Sys II",
+     "hours": 1.5
+    },
+    {
+     "i": 1,
+     "subject": "Pathology",
+     "topics": "Sys III",
+     "hours": 1.5
+    },
+    {
+     "i": 2,
+     "subject": "Pathology",
+     "topics": "Sys IV",
+     "hours": 1.5
+    },
+    {
+     "i": 3,
+     "subject": "Pharmacology",
+     "topics": "Gen Pharm, ANS I",
+     "hours": 1.5
+    }
+   ]
+  },
+  {
+   "row": 61,
+   "date": "2027-03-14",
+   "weekday": "Sunday",
+   "dayNo": 58,
+   "rev": 2,
+   "cycle": "R2 – Consolidation",
+   "dayType": "Study",
+   "subjects": "Pharmacology",
+   "topics": "Pharmacology: ANS II (adrenergic agonists & blockers, glaucoma drugs); Autacoids & Resp (NSAIDs, histamine, serotonin, asthma & cough drugs); CVS (antihypertensives, antianginals, heart failure, antiarrhythmics); Kidney & Blood (diuretics, anticoagulants, antiplatelets, haematinics, lipid drugs); CNS I (sedatives, antiepileptics, general & local anaesthetics); CNS II (antipsychotics, antidepressants, opioids, antiparkinson drugs); Endocrine (insulin & OHAs, thyroid, steroids, sex hormones, bone); AMA I (β-lactams, aminoglycosides, macrolides, quinolones)\nFocus: High-yield & volatile facts, clinical concepts, previously wrong MCQs, PYQs",
+   "sessionPlan": "S1 08:45–11:45: PHAR – ANS II, Autacoids & Resp, CVS, Kidney & Blood\nS2 14:30–17:30: PHAR – CNS I, CNS II, Endocrine, AMA I",
+   "mcqTarget": 90,
+   "pyqTarget": 30,
+   "imageTarget": 30,
+   "gt": null,
+   "gtAnalysis": null,
+   "buffer": false,
+   "plannedHours": 10,
+   "remarks": null,
+   "topicsShort": "PHAR: ANS II → AMA I",
+   "blocks": [
+    {
+     "i": 0,
+     "subject": "Pharmacology",
+     "topics": "ANS II, Autacoids & Resp",
+     "hours": 1.5
+    },
+    {
+     "i": 1,
+     "subject": "Pharmacology",
+     "topics": "CVS, Kidney & Blood",
+     "hours": 1.5
+    },
+    {
+     "i": 2,
+     "subject": "Pharmacology",
+     "topics": "CNS I, CNS II",
+     "hours": 1.5
+    },
+    {
+     "i": 3,
+     "subject": "Pharmacology",
+     "topics": "Endocrine, AMA I",
+     "hours": 1.5
+    }
+   ]
+  },
+  {
+   "row": 62,
+   "date": "2027-03-15",
+   "weekday": "Monday",
+   "dayNo": 59,
+   "rev": 2,
+   "cycle": "R2 – Consolidation",
+   "dayType": "Buffer",
+   "subjects": "Buffer / Backlog day",
+   "topics": "1) Finish backlog: pending topics, MCQs, PYQs and GT-analysis items. Catch-up pool: ANAT, PHYS, BIOC, PATH, PHAR.\n2) No backlog? Weak subjects from the last GT, extra image Qs, volatile topics.",
+   "sessionPlan": "S1 08:45–11:45 backlog | S2 14:30–17:30 weak areas / GT backlog",
+   "mcqTarget": 60,
+   "pyqTarget": 20,
+   "imageTarget": 20,
+   "gt": null,
+   "gtAnalysis": null,
+   "buffer": true,
+   "plannedHours": 9,
+   "remarks": null,
+   "topicsShort": "Backlog: ANAT, PHYS, BIOC, PATH, PHAR · else weak areas, images",
+   "blocks": []
+  },
+  {
+   "row": 63,
+   "date": "2027-03-16",
+   "weekday": "Tuesday",
+   "dayNo": 60,
+   "rev": 2,
+   "cycle": "R2 – Consolidation",
+   "dayType": "Grand Test",
+   "subjects": "Grand Test GT-10 (all 19 subjects)",
+   "topics": "Full-length 200-Q test (3.5 h) → same-day detailed analysis (3.5 h) → error notebook entries & action points (1.5 h). No new subject today.",
+   "sessionPlan": "09:00–12:30 GT | 14:00–17:30 Analysis | 18:30–20:00 Error notebook",
+   "mcqTarget": 0,
+   "pyqTarget": 0,
+   "imageTarget": 0,
+   "gt": "GT-10",
+   "gtAnalysis": "GT-10: same day 14:00–17:30 + error log",
+   "buffer": false,
+   "plannedHours": 8.5,
+   "remarks": null,
+   "topicsShort": "200 Q test + same-day analysis + error log",
+   "blocks": []
+  },
+  {
+   "row": 64,
+   "date": "2027-03-17",
+   "weekday": "Wednesday",
+   "dayNo": 61,
+   "rev": 2,
+   "cycle": "R2 – Consolidation",
+   "dayType": "Study",
+   "subjects": "Pharmacology + Microbiology",
+   "topics": "Pharmacology: AMA II (anti-TB, leprosy, antifungal, antiviral, antimalarial); Cancer & Misc (anticancer, immunomodulators, GIT drugs, toxicology, new drugs)\nMicrobiology: Gen Micro (bacterial structure, genetics, sterilisation, culture media); Immunology (antigen–antibody, complement, hypersensitivity, immunodeficiency); Bact I (Staph, Strep, Pneumococcus, Corynebacterium, Bacillus, Clostridia); Bact II (Neisseria, Enterobacteriaceae, Vibrio, Pseudomonas, H. influenzae); Bact III (Mycobacteria, spirochetes, Rickettsia, Chlamydia, Mycoplasma); Virology I (general virology, DNA viruses, herpes viruses); Virology II (RNA viruses, HIV, hepatitis viruses, arboviruses)\nFocus: High-yield & volatile facts, clinical concepts, previously wrong MCQs, PYQs",
+   "sessionPlan": "S1 08:45–11:45: PHAR – AMA II, Cancer & Misc; MICR – Gen Micro, Immunology, Bact I\nS2 14:30–17:30: MICR – Bact II, Bact III, Virology I, Virology II",
+   "mcqTarget": 90,
+   "pyqTarget": 30,
+   "imageTarget": 30,
+   "gt": null,
+   "gtAnalysis": "GT-10 follow-up: re-attempt wrong/guessed Qs (1 h, recall slot)",
+   "buffer": false,
+   "plannedHours": 10,
+   "remarks": null,
+   "topicsShort": "PHAR: AMA II, Cancer & Misc · MICR: Gen Micro → Virology II",
+   "blocks": [
+    {
+     "i": 0,
+     "subject": "Pharmacology",
+     "topics": "AMA II, Cancer & Misc",
+     "hours": 1.5
+    },
+    {
+     "i": 1,
+     "subject": "Microbiology",
+     "topics": "Gen Micro, Immunology, Bact I",
+     "hours": 1.5
+    },
+    {
+     "i": 2,
+     "subject": "Microbiology",
+     "topics": "Bact II, Bact III",
+     "hours": 1.5
+    },
+    {
+     "i": 3,
+     "subject": "Microbiology",
+     "topics": "Virology I, Virology II",
+     "hours": 1.5
+    }
+   ]
+  },
+  {
+   "row": 65,
+   "date": "2027-03-18",
+   "weekday": "Thursday",
+   "dayNo": 62,
+   "rev": 2,
+   "cycle": "R2 – Consolidation",
+   "dayType": "Study",
+   "subjects": "Microbiology + Forensic Medicine (FMT)",
+   "topics": "Microbiology: Mycology (superficial, subcutaneous, systemic & opportunistic fungi); Parasit I (protozoa – Plasmodium, Entamoeba, Giardia, Leishmania); Parasit II (helminths – cestodes, trematodes, nematodes); Applied (HAI, biomedical waste, specimen collection, lab diagnosis)\nForensic Medicine (FMT): Jurisprudence (legal procedures, courts, consent, ethics, IPC/BNS sections); Thanatology (identification, death, postmortem changes, autopsy); Injuries (mechanical, firearm, thermal injuries, asphyxial deaths); Sexual & Psych (sexual offences, infanticide, forensic psychiatry)\nFocus: High-yield & volatile facts, clinical concepts, previously wrong MCQs, PYQs",
+   "sessionPlan": "S1 08:45–11:45: MICR – Mycology, Parasit I, Parasit II, Applied\nS2 14:30–17:30: FMT – Jurisprudence, Thanatology, Injuries, Sexual & Psych",
+   "mcqTarget": 90,
+   "pyqTarget": 30,
+   "imageTarget": 30,
+   "gt": null,
+   "gtAnalysis": null,
+   "buffer": false,
+   "plannedHours": 10,
+   "remarks": null,
+   "topicsShort": "MICR: Mycology → Applied · FMT: Jurisprudence → Sexual & Psych",
+   "blocks": [
+    {
+     "i": 0,
+     "subject": "Microbiology",
+     "topics": "Mycology, Parasit I",
+     "hours": 1.5
+    },
+    {
+     "i": 1,
+     "subject": "Microbiology",
+     "topics": "Parasit II, Applied",
+     "hours": 1.5
+    },
+    {
+     "i": 2,
+     "subject": "Forensic Medicine (FMT)",
+     "topics": "Jurisprudence, Thanatology",
+     "hours": 1.5
+    },
+    {
+     "i": 3,
+     "subject": "Forensic Medicine (FMT)",
+     "topics": "Injuries, Sexual & Psych",
+     "hours": 1.5
+    }
+   ]
+  },
+  {
+   "row": 66,
+   "date": "2027-03-19",
+   "weekday": "Friday",
+   "dayNo": 63,
+   "rev": 2,
+   "cycle": "R2 – Consolidation",
+   "dayType": "Study",
+   "subjects": "Forensic Medicine (FMT) + Community Medicine (PSM)",
+   "topics": "Forensic Medicine (FMT): Tox I (general toxicology, corrosives, metals, insecticides); Tox II (plant poisons, snake bite, drugs of abuse, irritants)\nCommunity Medicine (PSM): Health Concepts (concept of health & disease, indicators, levels of prevention); Epi I (measurements, study designs, bias, association & causation); Epi II (screening, infectious disease epidemiology, outbreaks); Biostatistics (data, sampling, measures, tests of significance); Vaccines (immunisation schedule, cold chain, AEFI); CD I (respiratory & vaccine-preventable infections)\nFocus: High-yield & volatile facts, clinical concepts, previously wrong MCQs, PYQs",
+   "sessionPlan": "S1 08:45–11:45: FMT – Tox I, Tox II; PSM – Health Concepts, Epi I\nS2 14:30–17:30: PSM – Epi II, Biostatistics, Vaccines, CD I",
+   "mcqTarget": 90,
+   "pyqTarget": 30,
+   "imageTarget": 30,
+   "gt": null,
+   "gtAnalysis": null,
+   "buffer": false,
+   "plannedHours": 10,
+   "remarks": null,
+   "topicsShort": "FMT: Tox I, Tox II · PSM: Health Concepts → CD I",
+   "blocks": [
+    {
+     "i": 0,
+     "subject": "Forensic Medicine (FMT)",
+     "topics": "Tox I, Tox II",
+     "hours": 1.5
+    },
+    {
+     "i": 1,
+     "subject": "Community Medicine (PSM)",
+     "topics": "Health Concepts, Epi I",
+     "hours": 1.5
+    },
+    {
+     "i": 2,
+     "subject": "Community Medicine (PSM)",
+     "topics": "Epi II, Biostatistics",
+     "hours": 1.5
+    },
+    {
+     "i": 3,
+     "subject": "Community Medicine (PSM)",
+     "topics": "Vaccines, CD I",
+     "hours": 1.5
+    }
+   ]
+  },
+  {
+   "row": 67,
+   "date": "2027-03-20",
+   "weekday": "Saturday",
+   "dayNo": 64,
+   "rev": 2,
+   "cycle": "R2 – Consolidation",
+   "dayType": "Grand Test",
+   "subjects": "Grand Test GT-11 (all 19 subjects)",
+   "topics": "Full-length 200-Q test (3.5 h) → same-day detailed analysis (3.5 h) → error notebook entries & action points (1.5 h). No new subject today.",
+   "sessionPlan": "09:00–12:30 GT | 14:00–17:30 Analysis | 18:30–20:00 Error notebook",
+   "mcqTarget": 0,
+   "pyqTarget": 0,
+   "imageTarget": 0,
+   "gt": "GT-11",
+   "gtAnalysis": "GT-11: same day 14:00–17:30 + error log",
+   "buffer": false,
+   "plannedHours": 8.5,
+   "remarks": null,
+   "topicsShort": "200 Q test + same-day analysis + error log",
+   "blocks": []
+  },
+  {
+   "row": 68,
+   "date": "2027-03-21",
+   "weekday": "Sunday",
+   "dayNo": 65,
+   "rev": 2,
+   "cycle": "R2 – Consolidation",
+   "dayType": "Study",
+   "subjects": "Community Medicine (PSM)",
+   "topics": "Community Medicine (PSM): CD II (vector-borne, zoonoses, TB, leprosy, HIV, STI); NCD & Programmes (NCDs and national health programmes); Nutrition (nutrients, deficiencies, nutrition programmes, food safety); MCH & Demography (MCH indicators, demography, family planning); Env & Occ (water, air, housing, entomology, occupational health); Health System (health care delivery, planning, management, BMW)\nFocus: High-yield & volatile facts, clinical concepts, previously wrong MCQs, PYQs",
+   "sessionPlan": "S1 08:45–11:45: PSM – CD II, NCD & Programmes, Nutrition, MCH & Demography\nS2 14:30–17:30: PSM – Env & Occ, Health System",
+   "mcqTarget": 90,
+   "pyqTarget": 30,
+   "imageTarget": 30,
+   "gt": null,
+   "gtAnalysis": "GT-11 follow-up: re-attempt wrong/guessed Qs (1 h, recall slot)",
+   "buffer": false,
+   "plannedHours": 10,
+   "remarks": null,
+   "topicsShort": "PSM: CD II → Health System",
+   "blocks": [
+    {
+     "i": 0,
+     "subject": "Community Medicine (PSM)",
+     "topics": "CD II, NCD & Programmes",
+     "hours": 1.5
+    },
+    {
+     "i": 1,
+     "subject": "Community Medicine (PSM)",
+     "topics": "Nutrition, MCH & Demography",
+     "hours": 1.5
+    },
+    {
+     "i": 2,
+     "subject": "Community Medicine (PSM)",
+     "topics": "Env & Occ",
+     "hours": 1.5
+    },
+    {
+     "i": 3,
+     "subject": "Community Medicine (PSM)",
+     "topics": "Health System",
+     "hours": 1.5
+    }
+   ]
+  },
+  {
+   "row": 69,
+   "date": "2027-03-22",
+   "weekday": "Monday",
+   "dayNo": 66,
+   "rev": 2,
+   "cycle": "R2 – Consolidation",
+   "dayType": "Study",
+   "subjects": "Community Medicine (PSM) + General Medicine",
+   "topics": "Community Medicine (PSM): Misc (genetics, mental health, health education, international health)\nGeneral Medicine: Cardio I (IHD, ACS, heart failure); Cardio II (valvular disease, arrhythmias, ECG interpretation); Cardio III (cardiomyopathies, pericardium, hypertension, congenital); Resp I (asthma, COPD, PFT interpretation, bronchiectasis); Resp II (ILD, pneumonia, pleural disease, lung cancer, sleep apnoea); Neph I (AKI, CKD, glomerular diseases)\nFocus: High-yield & volatile facts, clinical concepts, previously wrong MCQs, PYQs",
+   "sessionPlan": "S1 08:45–11:45: PSM – Misc; MED – Cardio I, Cardio II\nS2 14:30–17:30: MED – Cardio III, Resp I, Resp II, Neph I",
+   "mcqTarget": 90,
+   "pyqTarget": 30,
+   "imageTarget": 30,
+   "gt": null,
+   "gtAnalysis": null,
+   "buffer": false,
+   "plannedHours": 10,
+   "remarks": null,
+   "topicsShort": "PSM: Misc · MED: Cardio I → Neph I",
+   "blocks": [
+    {
+     "i": 0,
+     "subject": "Community Medicine (PSM)",
+     "topics": "Misc",
+     "hours": 1.5
+    },
+    {
+     "i": 1,
+     "subject": "General Medicine",
+     "topics": "Cardio I, Cardio II",
+     "hours": 1.5
+    },
+    {
+     "i": 2,
+     "subject": "General Medicine",
+     "topics": "Cardio III, Resp I",
+     "hours": 1.5
+    },
+    {
+     "i": 3,
+     "subject": "General Medicine",
+     "topics": "Resp II, Neph I",
+     "hours": 1.5
+    }
+   ]
+  },
+  {
+   "row": 70,
+   "date": "2027-03-23",
+   "weekday": "Tuesday",
+   "dayNo": 67,
+   "rev": 2,
+   "cycle": "R2 – Consolidation",
+   "dayType": "Buffer",
+   "subjects": "Buffer / Backlog day",
+   "topics": "1) Finish backlog: pending topics, MCQs, PYQs and GT-analysis items. Catch-up pool: PHAR, MICR, FMT, MED, PSM.\n2) No backlog? Weak subjects from the last GT, extra image Qs, volatile topics.",
+   "sessionPlan": "S1 08:45–11:45 backlog | S2 14:30–17:30 weak areas / GT backlog",
+   "mcqTarget": 60,
+   "pyqTarget": 20,
+   "imageTarget": 20,
+   "gt": null,
+   "gtAnalysis": null,
+   "buffer": true,
+   "plannedHours": 9,
+   "remarks": null,
+   "topicsShort": "Backlog: PHAR, MICR, FMT, MED, PSM · else weak areas, images",
+   "blocks": []
+  },
+  {
+   "row": 71,
+   "date": "2027-03-24",
+   "weekday": "Wednesday",
+   "dayNo": 68,
+   "rev": 2,
+   "cycle": "R2 – Consolidation",
+   "dayType": "Grand Test",
+   "subjects": "Grand Test GT-12 (all 19 subjects)",
+   "topics": "Full-length 200-Q test (3.5 h) → same-day detailed analysis (3.5 h) → error notebook entries & action points (1.5 h). No new subject today.",
+   "sessionPlan": "09:00–12:30 GT | 14:00–17:30 Analysis | 18:30–20:00 Error notebook",
+   "mcqTarget": 0,
+   "pyqTarget": 0,
+   "imageTarget": 0,
+   "gt": "GT-12",
+   "gtAnalysis": "GT-12: same day 14:00–17:30 + error log",
+   "buffer": false,
+   "plannedHours": 8.5,
+   "remarks": null,
+   "topicsShort": "200 Q test + same-day analysis + error log",
+   "blocks": []
+  },
+  {
+   "row": 72,
+   "date": "2027-03-25",
+   "weekday": "Thursday",
+   "dayNo": 69,
+   "rev": 2,
+   "cycle": "R2 – Consolidation",
+   "dayType": "Study",
+   "subjects": "General Medicine",
+   "topics": "General Medicine: Neph II (electrolytes, acid–base, tubular disorders); GI (oesophagus, PUD, IBD, malabsorption); Liver (hepatitis, cirrhosis, pancreatitis); Endo I (pituitary, thyroid, adrenal); Endo II (diabetes, calcium disorders, MEN); Haem-Onc (anaemias, haematological malignancies, oncology); Neuro I (stroke, epilepsy, headache, CNS infections); Neuro II (movement disorders, demyelination, neuromuscular)\nFocus: High-yield & volatile facts, clinical concepts, previously wrong MCQs, PYQs",
+   "sessionPlan": "S1 08:45–11:45: MED – Neph II, GI, Liver, Endo I\nS2 14:30–17:30: MED – Endo II, Haem-Onc, Neuro I, Neuro II",
+   "mcqTarget": 90,
+   "pyqTarget": 30,
+   "imageTarget": 30,
+   "gt": null,
+   "gtAnalysis": "GT-12 follow-up: re-attempt wrong/guessed Qs (1 h, recall slot)",
+   "buffer": false,
+   "plannedHours": 10,
+   "remarks": null,
+   "topicsShort": "MED: Neph II → Neuro II",
+   "blocks": [
+    {
+     "i": 0,
+     "subject": "General Medicine",
+     "topics": "Neph II, GI",
+     "hours": 1.5
+    },
+    {
+     "i": 1,
+     "subject": "General Medicine",
+     "topics": "Liver, Endo I",
+     "hours": 1.5
+    },
+    {
+     "i": 2,
+     "subject": "General Medicine",
+     "topics": "Endo II, Haem-Onc",
+     "hours": 1.5
+    },
+    {
+     "i": 3,
+     "subject": "General Medicine",
+     "topics": "Neuro I, Neuro II",
+     "hours": 1.5
+    }
+   ]
+  },
+  {
+   "row": 73,
+   "date": "2027-03-26",
+   "weekday": "Friday",
+   "dayNo": 70,
+   "rev": 2,
+   "cycle": "R2 – Consolidation",
+   "dayType": "Study",
+   "subjects": "General Medicine + Dermatology",
+   "topics": "General Medicine: ID & Critical (infections, HIV, tropical fevers, critical care); Rheum (rheumatology, vasculitis, immunology, genetics)\nDermatology: Papulosquamous (skin structure, lesions, psoriasis, lichen planus); Bullous & Pigment (vesiculobullous, pigmentary, hair & nail disorders); Infections & STD (bacterial, fungal, viral infections, leprosy, STDs); CTD & Drugs (connective tissue diseases, genodermatoses, drug eruptions)\nFocus: High-yield & volatile facts, clinical concepts, previously wrong MCQs, PYQs",
+   "sessionPlan": "S1 08:45–11:45: MED – ID & Critical, Rheum\nS2 14:30–17:30: DERM – Papulosquamous, Bullous & Pigment, Infections & STD, CTD & Drugs",
+   "mcqTarget": 90,
+   "pyqTarget": 30,
+   "imageTarget": 30,
+   "gt": null,
+   "gtAnalysis": null,
+   "buffer": false,
+   "plannedHours": 10,
+   "remarks": null,
+   "topicsShort": "MED: ID & Critical, Rheum · DERM: Papulosquamous → CTD & Drugs",
+   "blocks": [
+    {
+     "i": 0,
+     "subject": "General Medicine",
+     "topics": "ID & Critical",
+     "hours": 1.5
+    },
+    {
+     "i": 1,
+     "subject": "General Medicine",
+     "topics": "Rheum",
+     "hours": 1.5
+    },
+    {
+     "i": 2,
+     "subject": "Dermatology",
+     "topics": "Papulosquamous, Bullous & Pigment",
+     "hours": 1.5
+    },
+    {
+     "i": 3,
+     "subject": "Dermatology",
+     "topics": "Infections & STD, CTD & Drugs",
+     "hours": 1.5
+    }
+   ]
+  },
+  {
+   "row": 74,
+   "date": "2027-03-27",
+   "weekday": "Saturday",
+   "dayNo": 71,
+   "rev": 2,
+   "cycle": "R2 – Consolidation",
+   "dayType": "Study",
+   "subjects": "Psychiatry + General Surgery",
+   "topics": "Psychiatry: Psychosis (schizophrenia and other psychotic disorders); Mood & Anxiety (mood, anxiety, OCD, trauma & stress-related disorders); Substance & Child (substance use, personality, child psychiatry); Organic & Rx (organic, sleep, sexual disorders; psychopharmacology & therapy)\nGeneral Surgery: Gen Surg (wound healing, shock, fluids, nutrition, sutures); Trauma & Burns (ATLS, head/chest/abdominal trauma, burns); Vascular (arterial disease, varicose veins, DVT, lymphatics); H&N (oral cavity, salivary glands, neck swellings)\nFocus: High-yield & volatile facts, clinical concepts, previously wrong MCQs, PYQs",
+   "sessionPlan": "S1 08:45–11:45: PSY – Psychosis, Mood & Anxiety, Substance & Child, Organic & Rx\nS2 14:30–17:30: SURG – Gen Surg, Trauma & Burns, Vascular, H&N",
+   "mcqTarget": 90,
+   "pyqTarget": 30,
+   "imageTarget": 30,
+   "gt": null,
+   "gtAnalysis": null,
+   "buffer": false,
+   "plannedHours": 10,
+   "remarks": null,
+   "topicsShort": "PSY: Psychosis → Organic & Rx · SURG: Gen Surg → H&N",
+   "blocks": [
+    {
+     "i": 0,
+     "subject": "Psychiatry",
+     "topics": "Psychosis, Mood & Anxiety",
+     "hours": 1.5
+    },
+    {
+     "i": 1,
+     "subject": "Psychiatry",
+     "topics": "Substance & Child, Organic & Rx",
+     "hours": 1.5
+    },
+    {
+     "i": 2,
+     "subject": "General Surgery",
+     "topics": "Gen Surg, Trauma & Burns",
+     "hours": 1.5
+    },
+    {
+     "i": 3,
+     "subject": "General Surgery",
+     "topics": "Vascular, H&N",
+     "hours": 1.5
+    }
+   ]
+  },
+  {
+   "row": 75,
+   "date": "2027-03-28",
+   "weekday": "Sunday",
+   "dayNo": 72,
+   "rev": 2,
+   "cycle": "R2 – Consolidation",
+   "dayType": "Grand Test",
+   "subjects": "Grand Test GT-13 (all 19 subjects)",
+   "topics": "Full-length 200-Q test (3.5 h) → same-day detailed analysis (3.5 h) → error notebook entries & action points (1.5 h). No new subject today.",
+   "sessionPlan": "09:00–12:30 GT | 14:00–17:30 Analysis | 18:30–20:00 Error notebook",
+   "mcqTarget": 0,
+   "pyqTarget": 0,
+   "imageTarget": 0,
+   "gt": "GT-13",
+   "gtAnalysis": "GT-13: same day 14:00–17:30 + error log",
+   "buffer": false,
+   "plannedHours": 8.5,
+   "remarks": null,
+   "topicsShort": "200 Q test + same-day analysis + error log",
+   "blocks": []
+  },
+  {
+   "row": 76,
+   "date": "2027-03-29",
+   "weekday": "Monday",
+   "dayNo": 73,
+   "rev": 2,
+   "cycle": "R2 – Consolidation",
+   "dayType": "Study",
+   "subjects": "General Surgery",
+   "topics": "General Surgery: Endocrine (thyroid, parathyroid, adrenal surgery); Breast (benign breast disease, carcinoma breast); Upper GI (oesophagus, stomach, duodenum); HPB (liver, biliary tract, pancreas, spleen); Lower GI (small & large intestine, appendix, obstruction); Anorectal & Hernia (rectum, anal canal, hernia, abdominal wall); Uro I (kidney, ureter, bladder); Uro II (prostate, urethra, testis, penis)\nFocus: High-yield & volatile facts, clinical concepts, previously wrong MCQs, PYQs",
+   "sessionPlan": "S1 08:45–11:45: SURG – Endocrine, Breast, Upper GI, HPB\nS2 14:30–17:30: SURG – Lower GI, Anorectal & Hernia, Uro I, Uro II",
+   "mcqTarget": 90,
+   "pyqTarget": 30,
+   "imageTarget": 30,
+   "gt": null,
+   "gtAnalysis": "GT-13 follow-up: re-attempt wrong/guessed Qs (1 h, recall slot)",
+   "buffer": false,
+   "plannedHours": 10,
+   "remarks": null,
+   "topicsShort": "SURG: Endocrine → Uro II",
+   "blocks": [
+    {
+     "i": 0,
+     "subject": "General Surgery",
+     "topics": "Endocrine, Breast",
+     "hours": 1.5
+    },
+    {
+     "i": 1,
+     "subject": "General Surgery",
+     "topics": "Upper GI, HPB",
+     "hours": 1.5
+    },
+    {
+     "i": 2,
+     "subject": "General Surgery",
+     "topics": "Lower GI, Anorectal & Hernia",
+     "hours": 1.5
+    },
+    {
+     "i": 3,
+     "subject": "General Surgery",
+     "topics": "Uro I, Uro II",
+     "hours": 1.5
+    }
+   ]
+  },
+  {
+   "row": 77,
+   "date": "2027-03-30",
+   "weekday": "Tuesday",
+   "dayNo": 74,
+   "rev": 2,
+   "cycle": "R2 – Consolidation",
+   "dayType": "Study",
+   "subjects": "General Surgery + Orthopaedics + Anaesthesia",
+   "topics": "General Surgery: Peds & Neuro (paediatric surgery, neurosurgery, cardiothoracic); Plastics & Misc (plastic surgery, transplant, oncology principles, instruments)\nOrthopaedics: Fractures UL (fracture principles, upper limb fractures & dislocations); Fractures LL (lower limb, spine & pelvic injuries); Infection & Arthritis (osteomyelitis, bone & joint TB, arthritis); Tumours & Misc (bone tumours, metabolic bone, paediatric ortho, nerve & sports injuries)\nAnaesthesia: Pre-op & Airway (pre-op assessment, airway, equipment, circuits); Drugs (inhalational & IV agents, muscle relaxants)\nFocus: High-yield & volatile facts, clinical concepts, previously wrong MCQs, PYQs",
+   "sessionPlan": "S1 08:45–11:45: SURG – Peds & Neuro, Plastics & Misc; ORTH – Fractures UL, Fractures LL\nS2 14:30–17:30: ORTH – Infection & Arthritis, Tumours & Misc; ANES – Pre-op & Airway, Drugs",
+   "mcqTarget": 90,
+   "pyqTarget": 30,
+   "imageTarget": 30,
+   "gt": null,
+   "gtAnalysis": null,
+   "buffer": false,
+   "plannedHours": 10,
+   "remarks": null,
+   "topicsShort": "SURG: Peds & Neuro, Plastics & Misc · ORTH: Fractures UL → Tumours & Misc · ANES: Pre-op & Airway, Drugs",
+   "blocks": [
+    {
+     "i": 0,
+     "subject": "General Surgery",
+     "topics": "Peds & Neuro, Plastics & Misc",
+     "hours": 1.5
+    },
+    {
+     "i": 1,
+     "subject": "Orthopaedics",
+     "topics": "Fractures UL, Fractures LL",
+     "hours": 1.5
+    },
+    {
+     "i": 2,
+     "subject": "Orthopaedics",
+     "topics": "Infection & Arthritis, Tumours & Misc",
+     "hours": 1.5
+    },
+    {
+     "i": 3,
+     "subject": "Anaesthesia",
+     "topics": "Pre-op & Airway, Drugs",
+     "hours": 1.5
+    }
+   ]
+  },
+  {
+   "row": 78,
+   "date": "2027-03-31",
+   "weekday": "Wednesday",
+   "dayNo": 75,
+   "rev": 2,
+   "cycle": "R2 – Consolidation",
+   "dayType": "Buffer",
+   "subjects": "Buffer / Backlog day",
+   "topics": "1) Finish backlog: pending topics, MCQs, PYQs and GT-analysis items. Catch-up pool: DERM, MED, PSY, ANES, ORTH, SURG.\n2) No backlog? Weak subjects from the last GT, extra image Qs, volatile topics.",
+   "sessionPlan": "S1 08:45–11:45 backlog | S2 14:30–17:30 weak areas / GT backlog",
+   "mcqTarget": 60,
+   "pyqTarget": 20,
+   "imageTarget": 20,
+   "gt": null,
+   "gtAnalysis": null,
+   "buffer": true,
+   "plannedHours": 9,
+   "remarks": null,
+   "topicsShort": "Backlog: DERM, MED, PSY, ANES, ORTH, SURG · else weak areas, images",
+   "blocks": []
+  },
+  {
+   "row": 79,
+   "date": "2027-04-01",
+   "weekday": "Thursday",
+   "dayNo": 76,
+   "rev": 2,
+   "cycle": "R2 – Consolidation",
+   "dayType": "Grand Test",
+   "subjects": "Grand Test GT-14 (all 19 subjects)",
+   "topics": "Full-length 200-Q test (3.5 h) → same-day detailed analysis (3.5 h) → error notebook entries & action points (1.5 h). No new subject today.",
+   "sessionPlan": "09:00–12:30 GT | 14:00–17:30 Analysis | 18:30–20:00 Error notebook",
+   "mcqTarget": 0,
+   "pyqTarget": 0,
+   "imageTarget": 0,
+   "gt": "GT-14",
+   "gtAnalysis": "GT-14: same day 14:00–17:30 + error log",
+   "buffer": false,
+   "plannedHours": 8.5,
+   "remarks": null,
+   "topicsShort": "200 Q test + same-day analysis + error log",
+   "blocks": []
+  },
+  {
+   "row": 80,
+   "date": "2027-04-02",
+   "weekday": "Friday",
+   "dayNo": 77,
+   "rev": 2,
+   "cycle": "R2 – Consolidation",
+   "dayType": "Study",
+   "subjects": "Anaesthesia + Radiology + Obstetrics & Gynaecology (OBG)",
+   "topics": "Anaesthesia: Regional & CPR (regional/local anaesthesia, monitoring, CPR, complications)\nRadiology: Physics (radiation physics, protection, contrast, modalities); Chest & Neuro (chest, CVS & neuro imaging signs); Abd/MSK & NM (GIT, GU, MSK imaging; nuclear medicine, radiotherapy)\nObstetrics & Gynaecology (OBG): Preg Physiology (anatomy, physiology of pregnancy, placenta, fetal development); ANC (antenatal care, prenatal diagnosis, fetal monitoring)\nFocus: High-yield & volatile facts, clinical concepts, previously wrong MCQs, PYQs",
+   "sessionPlan": "S1 08:45–11:45: ANES – Regional & CPR; RADIO – Physics, Chest & Neuro\nS2 14:30–17:30: RADIO – Abd/MSK & NM; OBG – Preg Physiology, ANC",
+   "mcqTarget": 90,
+   "pyqTarget": 30,
+   "imageTarget": 30,
+   "gt": null,
+   "gtAnalysis": "GT-14 follow-up: re-attempt wrong/guessed Qs (1 h, recall slot)",
+   "buffer": false,
+   "plannedHours": 10,
+   "remarks": null,
+   "topicsShort": "ANES: Regional & CPR · RADIO: Physics → Abd/MSK & NM · OBG: Preg Physiology, ANC",
+   "blocks": [
+    {
+     "i": 0,
+     "subject": "Anaesthesia",
+     "topics": "Regional & CPR",
+     "hours": 1.5
+    },
+    {
+     "i": 1,
+     "subject": "Radiology",
+     "topics": "Physics, Chest & Neuro",
+     "hours": 1.5
+    },
+    {
+     "i": 2,
+     "subject": "Radiology",
+     "topics": "Abd/MSK & NM",
+     "hours": 1.5
+    },
+    {
+     "i": 3,
+     "subject": "Obstetrics & Gynaecology (OBG)",
+     "topics": "Preg Physiology, ANC",
+     "hours": 1.5
+    }
+   ]
+  },
+  {
+   "row": 81,
+   "date": "2027-04-03",
+   "weekday": "Saturday",
+   "dayNo": 78,
+   "rev": 2,
+   "cycle": "R2 – Consolidation",
+   "dayType": "Study",
+   "subjects": "Obstetrics & Gynaecology (OBG)",
+   "topics": "Obstetrics & Gynaecology (OBG): Labour (normal labour, puerperium, lactation); Abnormal Labour (malpresentations, abnormal labour, operative obstetrics); Haemorrhage (abortion, ectopic, APH, PPH); Medical Disorders (hypertension, diabetes, anaemia, heart disease in pregnancy); High-risk (multiple pregnancy, FGR, Rh isoimmunisation, preterm & post-term); Gynae I (menstrual physiology, amenorrhoea, AUB); Gynae II (infertility, PCOS, endometriosis)\nFocus: High-yield & volatile facts, clinical concepts, previously wrong MCQs, PYQs",
+   "sessionPlan": "S1 08:45–11:45: OBG – Labour, Abnormal Labour, Haemorrhage, Medical Disorders\nS2 14:30–17:30: OBG – High-risk, Gynae I, Gynae II",
+   "mcqTarget": 90,
+   "pyqTarget": 30,
+   "imageTarget": 30,
+   "gt": null,
+   "gtAnalysis": null,
+   "buffer": false,
+   "plannedHours": 10,
+   "remarks": null,
+   "topicsShort": "OBG: Labour → Gynae II",
+   "blocks": [
+    {
+     "i": 0,
+     "subject": "Obstetrics & Gynaecology (OBG)",
+     "topics": "Labour, Abnormal Labour",
+     "hours": 1.5
+    },
+    {
+     "i": 1,
+     "subject": "Obstetrics & Gynaecology (OBG)",
+     "topics": "Haemorrhage, Medical Disorders",
+     "hours": 1.5
+    },
+    {
+     "i": 2,
+     "subject": "Obstetrics & Gynaecology (OBG)",
+     "topics": "High-risk, Gynae I",
+     "hours": 1.5
+    },
+    {
+     "i": 3,
+     "subject": "Obstetrics & Gynaecology (OBG)",
+     "topics": "Gynae II",
+     "hours": 1.5
+    }
+   ]
+  },
+  {
+   "row": 82,
+   "date": "2027-04-04",
+   "weekday": "Sunday",
+   "dayNo": 79,
+   "rev": 2,
+   "cycle": "R2 – Consolidation",
+   "dayType": "Study",
+   "subjects": "Obstetrics & Gynaecology (OBG) + Paediatrics",
+   "topics": "Obstetrics & Gynaecology (OBG): Gynae III (genital infections, prolapse, fibroids); Gynae Onc (cervix, ovary, endometrium cancers, GTD); Contraception & Misc (contraception, menopause, drugs, instruments)\nPaediatrics: Growth (growth & development, milestones); Neonatology (neonatal resuscitation, jaundice, NRDS, sepsis)\nFocus: High-yield & volatile facts, clinical concepts, previously wrong MCQs, PYQs",
+   "sessionPlan": "S1 08:45–11:45: OBG – Gynae III, Gynae Onc\nS2 14:30–17:30: OBG – Contraception & Misc; PED – Growth, Neonatology",
+   "mcqTarget": 90,
+   "pyqTarget": 30,
+   "imageTarget": 30,
+   "gt": null,
+   "gtAnalysis": null,
+   "buffer": false,
+   "plannedHours": 10,
+   "remarks": null,
+   "topicsShort": "OBG: Gynae III → Contraception & Misc · PED: Growth, Neonatology",
+   "blocks": [
+    {
+     "i": 0,
+     "subject": "Obstetrics & Gynaecology (OBG)",
+     "topics": "Gynae III",
+     "hours": 1.5
+    },
+    {
+     "i": 1,
+     "subject": "Obstetrics & Gynaecology (OBG)",
+     "topics": "Gynae Onc",
+     "hours": 1.5
+    },
+    {
+     "i": 2,
+     "subject": "Obstetrics & Gynaecology (OBG)",
+     "topics": "Contraception & Misc",
+     "hours": 1.5
+    },
+    {
+     "i": 3,
+     "subject": "Paediatrics",
+     "topics": "Growth, Neonatology",
+     "hours": 1.5
+    }
+   ]
+  },
+  {
+   "row": 83,
+   "date": "2027-04-05",
+   "weekday": "Monday",
+   "dayNo": 80,
+   "rev": 2,
+   "cycle": "R2 – Consolidation",
+   "dayType": "Grand Test",
+   "subjects": "Grand Test GT-15 (all 19 subjects)",
+   "topics": "Full-length 200-Q test (3.5 h) → same-day detailed analysis (3.5 h) → error notebook entries & action points (1.5 h). No new subject today.",
+   "sessionPlan": "09:00–12:30 GT | 14:00–17:30 Analysis | 18:30–20:00 Error notebook",
+   "mcqTarget": 0,
+   "pyqTarget": 0,
+   "imageTarget": 0,
+   "gt": "GT-15",
+   "gtAnalysis": "GT-15: same day 14:00–17:30 + error log",
+   "buffer": false,
+   "plannedHours": 8.5,
+   "remarks": null,
+   "topicsShort": "200 Q test + same-day analysis + error log",
+   "blocks": []
+  },
+  {
+   "row": 84,
+   "date": "2027-04-06",
+   "weekday": "Tuesday",
+   "dayNo": 81,
+   "rev": 2,
+   "cycle": "R2 – Consolidation",
+   "dayType": "Study",
+   "subjects": "Paediatrics + ENT",
+   "topics": "Paediatrics: Nutrition & Imm (nutrition, malnutrition, immunisation); Genetics & IEM (genetic syndromes, congenital disorders, IEM); Infections & Systems (paeds infections, respiratory, CVS, renal, GIT); Neuro & Haem-Onc (paeds neurology, haemato-oncology, endocrine, emergencies)\nENT: Ear Basics (ear anatomy, physiology, hearing tests); Ear Diseases (CSOM, otosclerosis, facial nerve, vertigo, deafness); Nose & PNS (nose, sinuses, epistaxis, nasal tumours)\nFocus: High-yield & volatile facts, clinical concepts, previously wrong MCQs, PYQs",
+   "sessionPlan": "S1 08:45–11:45: PED – Nutrition & Imm, Genetics & IEM, Infections & Systems, Neuro & Haem-Onc\nS2 14:30–17:30: ENT – Ear Basics, Ear Diseases, Nose & PNS",
+   "mcqTarget": 90,
+   "pyqTarget": 30,
+   "imageTarget": 30,
+   "gt": null,
+   "gtAnalysis": "GT-15 follow-up: re-attempt wrong/guessed Qs (1 h, recall slot)",
+   "buffer": false,
+   "plannedHours": 10,
+   "remarks": null,
+   "topicsShort": "PED: Nutrition & Imm → Neuro & Haem-Onc · ENT: Ear Basics → Nose & PNS",
+   "blocks": [
+    {
+     "i": 0,
+     "subject": "Paediatrics",
+     "topics": "Nutrition & Imm, Genetics & IEM",
+     "hours": 1.5
+    },
+    {
+     "i": 1,
+     "subject": "Paediatrics",
+     "topics": "Infections & Systems, Neuro & Haem-Onc",
+     "hours": 1.5
+    },
+    {
+     "i": 2,
+     "subject": "ENT",
+     "topics": "Ear Basics, Ear Diseases",
+     "hours": 1.5
+    },
+    {
+     "i": 3,
+     "subject": "ENT",
+     "topics": "Nose & PNS",
+     "hours": 1.5
+    }
+   ]
+  },
+  {
+   "row": 85,
+   "date": "2027-04-07",
+   "weekday": "Wednesday",
+   "dayNo": 82,
+   "rev": 2,
+   "cycle": "R2 – Consolidation",
+   "dayType": "Study",
+   "subjects": "ENT + Ophthalmology",
+   "topics": "ENT: Throat & Neck (pharynx, larynx, tonsils, head & neck tumours)\nOphthalmology: Optics (anatomy, optics, refraction); Ant Segment (conjunctiva, cornea, sclera, uvea); Lens/Glaucoma/Retina (lens, glaucoma, retina); Neuro & Community (neuro-ophthalmology, strabismus, orbit, community ophthalmology)\nFocus: High-yield & volatile facts, clinical concepts, previously wrong MCQs, PYQs",
+   "sessionPlan": "S1 08:45–11:45: ENT – Throat & Neck; OPH – Optics, Ant Segment\nS2 14:30–17:30: OPH – Lens/Glaucoma/Retina, Neuro & Community",
+   "mcqTarget": 90,
+   "pyqTarget": 30,
+   "imageTarget": 30,
+   "gt": null,
+   "gtAnalysis": null,
+   "buffer": false,
+   "plannedHours": 10,
+   "remarks": "Last study day of R2 – mark all 19 subjects in Subject Revision Tracker",
+   "topicsShort": "ENT: Throat & Neck · OPH: Optics → Neuro & Community",
+   "blocks": [
+    {
+     "i": 0,
+     "subject": "ENT",
+     "topics": "Throat & Neck",
+     "hours": 1.5
+    },
+    {
+     "i": 1,
+     "subject": "Ophthalmology",
+     "topics": "Optics, Ant Segment",
+     "hours": 1.5
+    },
+    {
+     "i": 2,
+     "subject": "Ophthalmology",
+     "topics": "Lens/Glaucoma/Retina",
+     "hours": 1.5
+    },
+    {
+     "i": 3,
+     "subject": "Ophthalmology",
+     "topics": "Neuro & Community",
+     "hours": 1.5
+    }
+   ]
+  },
+  {
+   "row": 86,
+   "date": "2027-04-08",
+   "weekday": "Thursday",
+   "dayNo": 83,
+   "rev": 2,
+   "cycle": "R2 – Consolidation",
+   "dayType": "Buffer",
+   "subjects": "Buffer / Backlog day",
+   "topics": "1) Finish backlog: pending topics, MCQs, PYQs and GT-analysis items. Catch-up pool: RADIO, ANES, OBG, PED, OPH, ENT.\n2) No backlog? Weak subjects from the last GT, extra image Qs, volatile topics.",
+   "sessionPlan": "S1 08:45–11:45 backlog | S2 14:30–17:30 weak areas / GT backlog",
+   "mcqTarget": 60,
+   "pyqTarget": 20,
+   "imageTarget": 20,
+   "gt": null,
+   "gtAnalysis": null,
+   "buffer": true,
+   "plannedHours": 9,
+   "remarks": null,
+   "topicsShort": "Backlog: RADIO, ANES, OBG, PED, OPH, ENT · else weak areas, images",
+   "blocks": []
+  },
+  {
+   "row": 87,
+   "date": "2027-04-09",
+   "weekday": "Friday",
+   "dayNo": 84,
+   "rev": 2,
+   "cycle": "R2 – Consolidation",
+   "dayType": "Grand Test",
+   "subjects": "Grand Test GT-16 (all 19 subjects)",
+   "topics": "Full-length 200-Q test (3.5 h) → same-day detailed analysis (3.5 h) → error notebook entries & action points (1.5 h). No new subject today.",
+   "sessionPlan": "09:00–12:30 GT | 14:00–17:30 Analysis | 18:30–20:00 Error notebook",
+   "mcqTarget": 0,
+   "pyqTarget": 0,
+   "imageTarget": 0,
+   "gt": "GT-16",
+   "gtAnalysis": "GT-16: same day 14:00–17:30 + error log",
+   "buffer": false,
+   "plannedHours": 8.5,
+   "remarks": null,
+   "topicsShort": "200 Q test + same-day analysis + error log",
+   "blocks": []
+  },
+  {
+   "row": 88,
+   "date": "2027-04-10",
+   "weekday": "Saturday",
+   "dayNo": 85,
+   "rev": 3,
+   "cycle": "R3 – Intensive",
+   "dayType": "Study",
+   "subjects": "Anatomy",
+   "topics": "Anatomy: Gen Anat & Histo (general anatomy, histology – epithelia, connective tissue, cartilage); Embryology (general & systemic embryology, pharyngeal arches, congenital anomalies); Upper Limb (brachial plexus, nerve injuries, axilla, arm/forearm/hand, joints); Lower Limb (lumbosacral plexus, femoral triangle, popliteal fossa, gait, joints); Thorax (mediastinum, heart & coronary supply, lungs, pleura, diaphragm); Abdomen (peritoneum, stomach, gut blood supply, liver, kidney, posterior wall); Pelvis & Perineum (pelvic viscera, perineal pouches, pudendal canal, lymphatics); H&N I (scalp, face, neck triangles, parotid, submandibular, thyroid); H&N II (cranial cavity, orbit, pharynx, larynx, nose, ear, TMJ); Neuro I (spinal cord, ascending/descending tracts, brainstem lesions); Neuro II (cerebrum, basal ganglia, thalamus, ventricles, cerebral blood supply); Back & CN (back, joints, cranial nerves – nuclei, course & lesions)\nFocus: Rapid revision: tables, images, algorithms, bookmarks, error notebook",
+   "sessionPlan": "S1 08:45–11:45: ANAT – Gen Anat & Histo, Embryology, Upper Limb, Lower Limb, Thorax, Abdomen\nS2 14:30–17:30: ANAT – Pelvis & Perineum, H&N I, H&N II, Neuro I, Neuro II, Back & CN",
+   "mcqTarget": 100,
+   "pyqTarget": 30,
+   "imageTarget": 40,
+   "gt": null,
+   "gtAnalysis": "GT-16 follow-up: re-attempt wrong/guessed Qs (1 h, recall slot)",
+   "buffer": false,
+   "plannedHours": 10,
+   "remarks": "R3 – Intensive begins",
+   "topicsShort": "ANAT: Gen Anat & Histo → Back & CN",
+   "blocks": [
+    {
+     "i": 0,
+     "subject": "Anatomy",
+     "topics": "Gen Anat & Histo, Embryology, Upper Limb",
+     "hours": 1.5
+    },
+    {
+     "i": 1,
+     "subject": "Anatomy",
+     "topics": "Lower Limb, Thorax, Abdomen",
+     "hours": 1.5
+    },
+    {
+     "i": 2,
+     "subject": "Anatomy",
+     "topics": "Pelvis & Perineum, H&N I, H&N II",
+     "hours": 1.5
+    },
+    {
+     "i": 3,
+     "subject": "Anatomy",
+     "topics": "Neuro I, Neuro II, Back & CN",
+     "hours": 1.5
+    }
+   ]
+  },
+  {
+   "row": 89,
+   "date": "2027-04-11",
+   "weekday": "Sunday",
+   "dayNo": 86,
+   "rev": 3,
+   "cycle": "R3 – Intensive",
+   "dayType": "Study",
+   "subjects": "Physiology + Biochemistry",
+   "topics": "Physiology: Gen & Fluids (general physiology, transport, body fluids, membrane potentials); Nerve-Muscle (nerve fibres, NMJ, skeletal/smooth/cardiac muscle); Blood (RBC, WBC, haemostasis, blood groups, immunity basics); CVS I (cardiac cycle, heart sounds, ECG, cardiac output); CVS II (haemodynamics, BP regulation, regional circulation, shock); Respiratory (mechanics, PFT, gas transport, regulation, hypoxia); Renal (GFR, tubular function, concentration, acid–base); GIT (GI hormones, secretions, motility, digestion & absorption); Endocrine (pituitary, thyroid, adrenal, pancreas, calcium, reproduction); CNS I (receptors, sensory pathways, pain, reflexes, spinal cord); CNS II (motor control, cerebellum, basal ganglia, sleep, EEG, memory); Special Senses (vision, hearing, taste, smell, environmental physiology)\nBiochemistry: Carbs (carbohydrate chemistry & metabolism, glycogen storage disorders); Lipids (lipid chemistry, β-oxidation, lipoproteins, ketone bodies); Proteins & Urea (amino acids, protein structure, urea cycle, aminoacidurias); Enzymes & ETC (enzyme kinetics, inhibition, bioenergetics, ETC)\nFocus: Rapid revision: tables, images, algorithms, bookmarks, error notebook",
+   "sessionPlan": "S1 08:45–11:45: PHYS – Gen & Fluids, Nerve-Muscle, Blood, CVS I, CVS II, Respiratory, Renal, GIT\nS2 14:30–17:30: PHYS – Endocrine, CNS I, CNS II, Special Senses; BIOC – Carbs, Lipids, Proteins & Urea, Enzymes & ETC",
+   "mcqTarget": 100,
+   "pyqTarget": 30,
+   "imageTarget": 40,
+   "gt": null,
+   "gtAnalysis": null,
+   "buffer": false,
+   "plannedHours": 10,
+   "remarks": null,
+   "topicsShort": "PHYS: Gen & Fluids → Special Senses · BIOC: Carbs → Enzymes & ETC",
+   "blocks": [
+    {
+     "i": 0,
+     "subject": "Physiology",
+     "topics": "Gen & Fluids, Nerve-Muscle, Blood, CVS I",
+     "hours": 1.5
+    },
+    {
+     "i": 1,
+     "subject": "Physiology",
+     "topics": "CVS II, Respiratory, Renal, GIT",
+     "hours": 1.5
+    },
+    {
+     "i": 2,
+     "subject": "Physiology",
+     "topics": "Endocrine, CNS I, CNS II, Special Senses",
+     "hours": 1.5
+    },
+    {
+     "i": 3,
+     "subject": "Biochemistry",
+     "topics": "Carbs, Lipids, Proteins & Urea, Enzymes & ETC",
+     "hours": 1.5
+    }
+   ]
+  },
+  {
+   "row": 90,
+   "date": "2027-04-12",
+   "weekday": "Monday",
+   "dayNo": 87,
+   "rev": 3,
+   "cycle": "R3 – Intensive",
+   "dayType": "Study",
+   "subjects": "Biochemistry + Pathology",
+   "topics": "Biochemistry: Vitamins (fat- & water-soluble vitamins, minerals, deficiency states); Mol Bio (DNA replication, transcription, translation, mutations); Mol Techniques (PCR, blotting, microarray, CRISPR, genetics); Heme & Nutrition (heme synthesis, porphyrias, bilirubin, nutrition); IEM & LSD (inborn errors, lysosomal storage, mucopolysaccharidoses); Clinical Biochem (hormone action, LFT/KFT, acid–base, free radicals)\nPathology: Cell Injury (cell injury, adaptations, necrosis, apoptosis, calcification); Inflammation (acute/chronic inflammation, mediators, repair & healing); Haemodynamics (oedema, thrombosis, embolism, infarction, shock); Immunity (hypersensitivity, transplant, autoimmunity, amyloidosis); Neoplasia (oncogenes, tumour suppressors, carcinogenesis, markers)\nFocus: Rapid revision: tables, images, algorithms, bookmarks, error notebook",
+   "sessionPlan": "S1 08:45–11:45: BIOC – Vitamins, Mol Bio, Mol Techniques, Heme & Nutrition, IEM & LSD, Clinical Biochem\nS2 14:30–17:30: PATH – Cell Injury, Inflammation, Haemodynamics, Immunity, Neoplasia",
+   "mcqTarget": 100,
+   "pyqTarget": 30,
+   "imageTarget": 40,
+   "gt": null,
+   "gtAnalysis": null,
+   "buffer": false,
+   "plannedHours": 10,
+   "remarks": null,
+   "topicsShort": "BIOC: Vitamins → Clinical Biochem · PATH: Cell Injury → Neoplasia",
+   "blocks": [
+    {
+     "i": 0,
+     "subject": "Biochemistry",
+     "topics": "Vitamins, Mol Bio, Mol Techniques",
+     "hours": 1.5
+    },
+    {
+     "i": 1,
+     "subject": "Biochemistry",
+     "topics": "Heme & Nutrition, IEM & LSD, Clinical Biochem",
+     "hours": 1.5
+    },
+    {
+     "i": 2,
+     "subject": "Pathology",
+     "topics": "Cell Injury, Inflammation, Haemodynamics",
+     "hours": 1.5
+    },
+    {
+     "i": 3,
+     "subject": "Pathology",
+     "topics": "Immunity, Neoplasia",
+     "hours": 1.5
+    }
+   ]
+  },
+  {
+   "row": 91,
+   "date": "2027-04-13",
+   "weekday": "Tuesday",
+   "dayNo": 88,
+   "rev": 3,
+   "cycle": "R3 – Intensive",
+   "dayType": "Grand Test",
+   "subjects": "Grand Test GT-17 (all 19 subjects)",
+   "topics": "Full-length 200-Q test (3.5 h) → same-day detailed analysis (3.5 h) → error notebook entries & action points (1.5 h). No new subject today.",
+   "sessionPlan": "09:00–12:30 GT | 14:00–17:30 Analysis | 18:30–20:00 Error notebook",
+   "mcqTarget": 0,
+   "pyqTarget": 0,
+   "imageTarget": 0,
+   "gt": "GT-17",
+   "gtAnalysis": "GT-17: same day 14:00–17:30 + error log",
+   "buffer": false,
+   "plannedHours": 8.5,
+   "remarks": null,
+   "topicsShort": "200 Q test + same-day analysis + error log",
+   "blocks": []
+  },
+  {
+   "row": 92,
+   "date": "2027-04-14",
+   "weekday": "Wednesday",
+   "dayNo": 89,
+   "rev": 3,
+   "cycle": "R3 – Intensive",
+   "dayType": "Study",
+   "subjects": "Pathology",
+   "topics": "Pathology: Genetics (cytogenetic & single-gene disorders, paediatric tumours); Haem I (RBC disorders – anaemias, haemolysis, thalassaemia); Haem II (WBC disorders – leukaemias, lymphomas, myeloma); Haem III (platelets, coagulation disorders, transfusion); Sys I (CVS & respiratory pathology); Sys II (GIT, liver, gall bladder & pancreas pathology); Sys III (kidney, male & female genital tract, breast); Sys IV (CNS, bone, endocrine & skin pathology)\nFocus: Rapid revision: tables, images, algorithms, bookmarks, error notebook",
+   "sessionPlan": "S1 08:45–11:45: PATH – Genetics, Haem I, Haem II, Haem III\nS2 14:30–17:30: PATH – Sys I, Sys II, Sys III, Sys IV",
+   "mcqTarget": 100,
+   "pyqTarget": 30,
+   "imageTarget": 40,
+   "gt": null,
+   "gtAnalysis": "GT-17 follow-up: re-attempt wrong/guessed Qs (1 h, recall slot)",
+   "buffer": false,
+   "plannedHours": 10,
+   "remarks": null,
+   "topicsShort": "PATH: Genetics → Sys IV",
+   "blocks": [
+    {
+     "i": 0,
+     "subject": "Pathology",
+     "topics": "Genetics, Haem I",
+     "hours": 1.5
+    },
+    {
+     "i": 1,
+     "subject": "Pathology",
+     "topics": "Haem II, Haem III",
+     "hours": 1.5
+    },
+    {
+     "i": 2,
+     "subject": "Pathology",
+     "topics": "Sys I, Sys II",
+     "hours": 1.5
+    },
+    {
+     "i": 3,
+     "subject": "Pathology",
+     "topics": "Sys III, Sys IV",
+     "hours": 1.5
+    }
+   ]
+  },
+  {
+   "row": 93,
+   "date": "2027-04-15",
+   "weekday": "Thursday",
+   "dayNo": 90,
+   "rev": 3,
+   "cycle": "R3 – Intensive",
+   "dayType": "Study",
+   "subjects": "Pharmacology",
+   "topics": "Pharmacology: Gen Pharm (pharmacokinetics, pharmacodynamics, drug interactions); ANS I (cholinergic & anticholinergic drugs, NM blockers); ANS II (adrenergic agonists & blockers, glaucoma drugs); Autacoids & Resp (NSAIDs, histamine, serotonin, asthma & cough drugs); CVS (antihypertensives, antianginals, heart failure, antiarrhythmics); Kidney & Blood (diuretics, anticoagulants, antiplatelets, haematinics, lipid drugs); CNS I (sedatives, antiepileptics, general & local anaesthetics); CNS II (antipsychotics, antidepressants, opioids, antiparkinson drugs); Endocrine (insulin & OHAs, thyroid, steroids, sex hormones, bone); AMA I (β-lactams, aminoglycosides, macrolides, quinolones); AMA II (anti-TB, leprosy, antifungal, antiviral, antimalarial); Cancer & Misc (anticancer, immunomodulators, GIT drugs, toxicology, new drugs)\nFocus: Rapid revision: tables, images, algorithms, bookmarks, error notebook",
+   "sessionPlan": "S1 08:45–11:45: PHAR – Gen Pharm, ANS I, ANS II, Autacoids & Resp, CVS, Kidney & Blood\nS2 14:30–17:30: PHAR – CNS I, CNS II, Endocrine, AMA I, AMA II, Cancer & Misc",
+   "mcqTarget": 100,
+   "pyqTarget": 30,
+   "imageTarget": 40,
+   "gt": null,
+   "gtAnalysis": null,
+   "buffer": false,
+   "plannedHours": 10,
+   "remarks": null,
+   "topicsShort": "PHAR: Gen Pharm → Cancer & Misc",
+   "blocks": [
+    {
+     "i": 0,
+     "subject": "Pharmacology",
+     "topics": "Gen Pharm, ANS I, ANS II",
+     "hours": 1.5
+    },
+    {
+     "i": 1,
+     "subject": "Pharmacology",
+     "topics": "Autacoids & Resp, CVS, Kidney & Blood",
+     "hours": 1.5
+    },
+    {
+     "i": 2,
+     "subject": "Pharmacology",
+     "topics": "CNS I, CNS II, Endocrine",
+     "hours": 1.5
+    },
+    {
+     "i": 3,
+     "subject": "Pharmacology",
+     "topics": "AMA I, AMA II, Cancer & Misc",
+     "hours": 1.5
+    }
+   ]
+  },
+  {
+   "row": 94,
+   "date": "2027-04-16",
+   "weekday": "Friday",
+   "dayNo": 91,
+   "rev": 3,
+   "cycle": "R3 – Intensive",
+   "dayType": "Buffer",
+   "subjects": "Buffer / Backlog day",
+   "topics": "1) Finish backlog: pending topics, MCQs, PYQs and GT-analysis items. Catch-up pool: ANAT, PHYS, BIOC, PATH, PHAR.\n2) No backlog? Weak subjects from the last GT, extra image Qs, volatile topics.",
+   "sessionPlan": "S1 08:45–11:45 backlog | S2 14:30–17:30 weak areas / GT backlog",
+   "mcqTarget": 60,
+   "pyqTarget": 20,
+   "imageTarget": 20,
+   "gt": null,
+   "gtAnalysis": null,
+   "buffer": true,
+   "plannedHours": 9,
+   "remarks": null,
+   "topicsShort": "Backlog: ANAT, PHYS, BIOC, PATH, PHAR · else weak areas, images",
+   "blocks": []
+  },
+  {
+   "row": 95,
+   "date": "2027-04-17",
+   "weekday": "Saturday",
+   "dayNo": 92,
+   "rev": 3,
+   "cycle": "R3 – Intensive",
+   "dayType": "Grand Test",
+   "subjects": "Grand Test GT-18 (all 19 subjects)",
+   "topics": "Full-length 200-Q test (3.5 h) → same-day detailed analysis (3.5 h) → error notebook entries & action points (1.5 h). No new subject today.",
+   "sessionPlan": "09:00–12:30 GT | 14:00–17:30 Analysis | 18:30–20:00 Error notebook",
+   "mcqTarget": 0,
+   "pyqTarget": 0,
+   "imageTarget": 0,
+   "gt": "GT-18",
+   "gtAnalysis": "GT-18: same day 14:00–17:30 + error log",
+   "buffer": false,
+   "plannedHours": 8.5,
+   "remarks": null,
+   "topicsShort": "200 Q test + same-day analysis + error log",
+   "blocks": []
+  },
+  {
+   "row": 96,
+   "date": "2027-04-18",
+   "weekday": "Sunday",
+   "dayNo": 93,
+   "rev": 3,
+   "cycle": "R3 – Intensive",
+   "dayType": "Study",
+   "subjects": "Microbiology",
+   "topics": "Microbiology: Gen Micro (bacterial structure, genetics, sterilisation, culture media); Immunology (antigen–antibody, complement, hypersensitivity, immunodeficiency); Bact I (Staph, Strep, Pneumococcus, Corynebacterium, Bacillus, Clostridia); Bact II (Neisseria, Enterobacteriaceae, Vibrio, Pseudomonas, H. influenzae); Bact III (Mycobacteria, spirochetes, Rickettsia, Chlamydia, Mycoplasma); Virology I (general virology, DNA viruses, herpes viruses); Virology II (RNA viruses, HIV, hepatitis viruses, arboviruses); Mycology (superficial, subcutaneous, systemic & opportunistic fungi); Parasit I (protozoa – Plasmodium, Entamoeba, Giardia, Leishmania); Parasit II (helminths – cestodes, trematodes, nematodes); Applied (HAI, biomedical waste, specimen collection, lab diagnosis)\nFocus: Rapid revision: tables, images, algorithms, bookmarks, error notebook",
+   "sessionPlan": "S1 08:45–11:45: MICR – Gen Micro, Immunology, Bact I, Bact II, Bact III, Virology I\nS2 14:30–17:30: MICR – Virology II, Mycology, Parasit I, Parasit II, Applied",
+   "mcqTarget": 100,
+   "pyqTarget": 30,
+   "imageTarget": 40,
+   "gt": null,
+   "gtAnalysis": "GT-18 follow-up: re-attempt wrong/guessed Qs (1 h, recall slot)",
+   "buffer": false,
+   "plannedHours": 10,
+   "remarks": null,
+   "topicsShort": "MICR: Gen Micro → Applied",
+   "blocks": [
+    {
+     "i": 0,
+     "subject": "Microbiology",
+     "topics": "Gen Micro, Immunology, Bact I",
+     "hours": 1.5
+    },
+    {
+     "i": 1,
+     "subject": "Microbiology",
+     "topics": "Bact II, Bact III, Virology I",
+     "hours": 1.5
+    },
+    {
+     "i": 2,
+     "subject": "Microbiology",
+     "topics": "Virology II, Mycology, Parasit I",
+     "hours": 1.5
+    },
+    {
+     "i": 3,
+     "subject": "Microbiology",
+     "topics": "Parasit II, Applied",
+     "hours": 1.5
+    }
+   ]
+  },
+  {
+   "row": 97,
+   "date": "2027-04-19",
+   "weekday": "Monday",
+   "dayNo": 94,
+   "rev": 3,
+   "cycle": "R3 – Intensive",
+   "dayType": "Study",
+   "subjects": "Forensic Medicine (FMT) + Community Medicine (PSM)",
+   "topics": "Forensic Medicine (FMT): Jurisprudence (legal procedures, courts, consent, ethics, IPC/BNS sections); Thanatology (identification, death, postmortem changes, autopsy); Injuries (mechanical, firearm, thermal injuries, asphyxial deaths); Sexual & Psych (sexual offences, infanticide, forensic psychiatry); Tox I (general toxicology, corrosives, metals, insecticides); Tox II (plant poisons, snake bite, drugs of abuse, irritants)\nCommunity Medicine (PSM): Health Concepts (concept of health & disease, indicators, levels of prevention); Epi I (measurements, study designs, bias, association & causation); Epi II (screening, infectious disease epidemiology, outbreaks); Biostatistics (data, sampling, measures, tests of significance); Vaccines (immunisation schedule, cold chain, AEFI); CD I (respiratory & vaccine-preventable infections)\nFocus: Rapid revision: tables, images, algorithms, bookmarks, error notebook",
+   "sessionPlan": "S1 08:45–11:45: FMT – Jurisprudence, Thanatology, Injuries, Sexual & Psych, Tox I, Tox II\nS2 14:30–17:30: PSM – Health Concepts, Epi I, Epi II, Biostatistics, Vaccines, CD I",
+   "mcqTarget": 100,
+   "pyqTarget": 30,
+   "imageTarget": 40,
+   "gt": null,
+   "gtAnalysis": null,
+   "buffer": false,
+   "plannedHours": 10,
+   "remarks": null,
+   "topicsShort": "FMT: Jurisprudence → Tox II · PSM: Health Concepts → CD I",
+   "blocks": [
+    {
+     "i": 0,
+     "subject": "Forensic Medicine (FMT)",
+     "topics": "Jurisprudence, Thanatology, Injuries",
+     "hours": 1.5
+    },
+    {
+     "i": 1,
+     "subject": "Forensic Medicine (FMT)",
+     "topics": "Sexual & Psych, Tox I, Tox II",
+     "hours": 1.5
+    },
+    {
+     "i": 2,
+     "subject": "Community Medicine (PSM)",
+     "topics": "Health Concepts, Epi I, Epi II",
+     "hours": 1.5
+    },
+    {
+     "i": 3,
+     "subject": "Community Medicine (PSM)",
+     "topics": "Biostatistics, Vaccines, CD I",
+     "hours": 1.5
+    }
+   ]
+  },
+  {
+   "row": 98,
+   "date": "2027-04-20",
+   "weekday": "Tuesday",
+   "dayNo": 95,
+   "rev": 3,
+   "cycle": "R3 – Intensive",
+   "dayType": "Study",
+   "subjects": "Community Medicine (PSM) + General Medicine",
+   "topics": "Community Medicine (PSM): CD II (vector-borne, zoonoses, TB, leprosy, HIV, STI); NCD & Programmes (NCDs and national health programmes); Nutrition (nutrients, deficiencies, nutrition programmes, food safety); MCH & Demography (MCH indicators, demography, family planning); Env & Occ (water, air, housing, entomology, occupational health); Health System (health care delivery, planning, management, BMW); Misc (genetics, mental health, health education, international health)\nGeneral Medicine: Cardio I (IHD, ACS, heart failure); Cardio II (valvular disease, arrhythmias, ECG interpretation); Cardio III (cardiomyopathies, pericardium, hypertension, congenital)\nFocus: Rapid revision: tables, images, algorithms, bookmarks, error notebook",
+   "sessionPlan": "S1 08:45–11:45: PSM – CD II, NCD & Programmes, Nutrition, MCH & Demography, Env & Occ\nS2 14:30–17:30: PSM – Health System, Misc; MED – Cardio I, Cardio II, Cardio III",
+   "mcqTarget": 100,
+   "pyqTarget": 30,
+   "imageTarget": 40,
+   "gt": null,
+   "gtAnalysis": null,
+   "buffer": false,
+   "plannedHours": 10,
+   "remarks": null,
+   "topicsShort": "PSM: CD II → Misc · MED: Cardio I → Cardio III",
+   "blocks": [
+    {
+     "i": 0,
+     "subject": "Community Medicine (PSM)",
+     "topics": "CD II, NCD & Programmes, Nutrition",
+     "hours": 1.5
+    },
+    {
+     "i": 1,
+     "subject": "Community Medicine (PSM)",
+     "topics": "MCH & Demography, Env & Occ",
+     "hours": 1.5
+    },
+    {
+     "i": 2,
+     "subject": "Community Medicine (PSM)",
+     "topics": "Health System, Misc",
+     "hours": 1.5
+    },
+    {
+     "i": 3,
+     "subject": "General Medicine",
+     "topics": "Cardio I, Cardio II, Cardio III",
+     "hours": 1.5
+    }
+   ]
+  },
+  {
+   "row": 99,
+   "date": "2027-04-21",
+   "weekday": "Wednesday",
+   "dayNo": 96,
+   "rev": 3,
+   "cycle": "R3 – Intensive",
+   "dayType": "Grand Test",
+   "subjects": "Grand Test GT-19 (all 19 subjects)",
+   "topics": "Full-length 200-Q test (3.5 h) → same-day detailed analysis (3.5 h) → error notebook entries & action points (1.5 h). No new subject today.",
+   "sessionPlan": "09:00–12:30 GT | 14:00–17:30 Analysis | 18:30–20:00 Error notebook",
+   "mcqTarget": 0,
+   "pyqTarget": 0,
+   "imageTarget": 0,
+   "gt": "GT-19",
+   "gtAnalysis": "GT-19: same day 14:00–17:30 + error log",
+   "buffer": false,
+   "plannedHours": 8.5,
+   "remarks": null,
+   "topicsShort": "200 Q test + same-day analysis + error log",
+   "blocks": []
+  },
+  {
+   "row": 100,
+   "date": "2027-04-22",
+   "weekday": "Thursday",
+   "dayNo": 97,
+   "rev": 3,
+   "cycle": "R3 – Intensive",
+   "dayType": "Study",
+   "subjects": "General Medicine",
+   "topics": "General Medicine: Resp I (asthma, COPD, PFT interpretation, bronchiectasis); Resp II (ILD, pneumonia, pleural disease, lung cancer, sleep apnoea); Neph I (AKI, CKD, glomerular diseases); Neph II (electrolytes, acid–base, tubular disorders); GI (oesophagus, PUD, IBD, malabsorption); Liver (hepatitis, cirrhosis, pancreatitis); Endo I (pituitary, thyroid, adrenal); Endo II (diabetes, calcium disorders, MEN); Haem-Onc (anaemias, haematological malignancies, oncology); Neuro I (stroke, epilepsy, headache, CNS infections); Neuro II (movement disorders, demyelination, neuromuscular)\nFocus: Rapid revision: tables, images, algorithms, bookmarks, error notebook",
+   "sessionPlan": "S1 08:45–11:45: MED – Resp I, Resp II, Neph I, Neph II, GI, Liver\nS2 14:30–17:30: MED – Endo I, Endo II, Haem-Onc, Neuro I, Neuro II",
+   "mcqTarget": 100,
+   "pyqTarget": 30,
+   "imageTarget": 40,
+   "gt": null,
+   "gtAnalysis": "GT-19 follow-up: re-attempt wrong/guessed Qs (1 h, recall slot)",
+   "buffer": false,
+   "plannedHours": 10,
+   "remarks": null,
+   "topicsShort": "MED: Resp I → Neuro II",
+   "blocks": [
+    {
+     "i": 0,
+     "subject": "General Medicine",
+     "topics": "Resp I, Resp II, Neph I",
+     "hours": 1.5
+    },
+    {
+     "i": 1,
+     "subject": "General Medicine",
+     "topics": "Neph II, GI, Liver",
+     "hours": 1.5
+    },
+    {
+     "i": 2,
+     "subject": "General Medicine",
+     "topics": "Endo I, Endo II, Haem-Onc",
+     "hours": 1.5
+    },
+    {
+     "i": 3,
+     "subject": "General Medicine",
+     "topics": "Neuro I, Neuro II",
+     "hours": 1.5
+    }
+   ]
+  },
+  {
+   "row": 101,
+   "date": "2027-04-23",
+   "weekday": "Friday",
+   "dayNo": 98,
+   "rev": 3,
+   "cycle": "R3 – Intensive",
+   "dayType": "Study",
+   "subjects": "General Medicine + Dermatology + Psychiatry + General Surgery",
+   "topics": "General Medicine: ID & Critical (infections, HIV, tropical fevers, critical care); Rheum (rheumatology, vasculitis, immunology, genetics)\nDermatology: Papulosquamous (skin structure, lesions, psoriasis, lichen planus); Bullous & Pigment (vesiculobullous, pigmentary, hair & nail disorders); Infections & STD (bacterial, fungal, viral infections, leprosy, STDs); CTD & Drugs (connective tissue diseases, genodermatoses, drug eruptions)\nPsychiatry: Psychosis (schizophrenia and other psychotic disorders); Mood & Anxiety (mood, anxiety, OCD, trauma & stress-related disorders); Substance & Child (substance use, personality, child psychiatry); Organic & Rx (organic, sleep, sexual disorders; psychopharmacology & therapy)\nGeneral Surgery: Gen Surg (wound healing, shock, fluids, nutrition, sutures); Trauma & Burns (ATLS, head/chest/abdominal trauma, burns); Vascular (arterial disease, varicose veins, DVT, lymphatics)\nFocus: Rapid revision: tables, images, algorithms, bookmarks, error notebook",
+   "sessionPlan": "S1 08:45–11:45: MED – ID & Critical, Rheum; DERM – Papulosquamous, Bullous & Pigment, Infections & STD, CTD & Drugs\nS2 14:30–17:30: PSY – Psychosis, Mood & Anxiety, Substance & Child, Organic & Rx; SURG – Gen Surg, Trauma & Burns, Vascular",
+   "mcqTarget": 100,
+   "pyqTarget": 30,
+   "imageTarget": 40,
+   "gt": null,
+   "gtAnalysis": null,
+   "buffer": false,
+   "plannedHours": 10,
+   "remarks": null,
+   "topicsShort": "MED: ID & Critical, Rheum · DERM: Papulosquamous → CTD & Drugs · PSY: Psychosis → Organic & Rx · SURG: Gen Surg → Vascular",
+   "blocks": [
+    {
+     "i": 0,
+     "subject": "General Medicine",
+     "topics": "ID & Critical, Rheum",
+     "hours": 1.5
+    },
+    {
+     "i": 1,
+     "subject": "Dermatology",
+     "topics": "Papulosquamous, Bullous & Pigment, Infections & STD, CTD & Drugs",
+     "hours": 1.5
+    },
+    {
+     "i": 2,
+     "subject": "Psychiatry",
+     "topics": "Psychosis, Mood & Anxiety, Substance & Child, Organic & Rx",
+     "hours": 1.5
+    },
+    {
+     "i": 3,
+     "subject": "General Surgery",
+     "topics": "Gen Surg, Trauma & Burns, Vascular",
+     "hours": 1.5
+    }
+   ]
+  },
+  {
+   "row": 102,
+   "date": "2027-04-24",
+   "weekday": "Saturday",
+   "dayNo": 99,
+   "rev": 3,
+   "cycle": "R3 – Intensive",
+   "dayType": "Buffer",
+   "subjects": "Buffer / Backlog day",
+   "topics": "1) Finish backlog: pending topics, MCQs, PYQs and GT-analysis items. Catch-up pool: MICR, FMT, PSM, SURG, PSY, DERM, MED.\n2) No backlog? Weak subjects from the last GT, extra image Qs, volatile topics.",
+   "sessionPlan": "S1 08:45–11:45 backlog | S2 14:30–17:30 weak areas / GT backlog",
+   "mcqTarget": 60,
+   "pyqTarget": 20,
+   "imageTarget": 20,
+   "gt": null,
+   "gtAnalysis": null,
+   "buffer": true,
+   "plannedHours": 9,
+   "remarks": null,
+   "topicsShort": "Backlog: MICR, FMT, PSM, SURG, PSY, DERM, MED · else weak areas, images",
+   "blocks": []
+  },
+  {
+   "row": 103,
+   "date": "2027-04-25",
+   "weekday": "Sunday",
+   "dayNo": 100,
+   "rev": 3,
+   "cycle": "R3 – Intensive",
+   "dayType": "Grand Test",
+   "subjects": "Grand Test GT-20 (all 19 subjects)",
+   "topics": "Full-length 200-Q test (3.5 h) → same-day detailed analysis (3.5 h) → error notebook entries & action points (1.5 h). No new subject today.",
+   "sessionPlan": "09:00–12:30 GT | 14:00–17:30 Analysis | 18:30–20:00 Error notebook",
+   "mcqTarget": 0,
+   "pyqTarget": 0,
+   "imageTarget": 0,
+   "gt": "GT-20",
+   "gtAnalysis": "GT-20: same day 14:00–17:30 + error log",
+   "buffer": false,
+   "plannedHours": 8.5,
+   "remarks": null,
+   "topicsShort": "200 Q test + same-day analysis + error log",
+   "blocks": []
+  },
+  {
+   "row": 104,
+   "date": "2027-04-26",
+   "weekday": "Monday",
+   "dayNo": 101,
+   "rev": 3,
+   "cycle": "R3 – Intensive",
+   "dayType": "Study",
+   "subjects": "General Surgery",
+   "topics": "General Surgery: H&N (oral cavity, salivary glands, neck swellings); Endocrine (thyroid, parathyroid, adrenal surgery); Breast (benign breast disease, carcinoma breast); Upper GI (oesophagus, stomach, duodenum); HPB (liver, biliary tract, pancreas, spleen); Lower GI (small & large intestine, appendix, obstruction); Anorectal & Hernia (rectum, anal canal, hernia, abdominal wall); Uro I (kidney, ureter, bladder); Uro II (prostate, urethra, testis, penis); Peds & Neuro (paediatric surgery, neurosurgery, cardiothoracic); Plastics & Misc (plastic surgery, transplant, oncology principles, instruments)\nFocus: Rapid revision: tables, images, algorithms, bookmarks, error notebook",
+   "sessionPlan": "S1 08:45–11:45: SURG – H&N, Endocrine, Breast, Upper GI, HPB, Lower GI\nS2 14:30–17:30: SURG – Anorectal & Hernia, Uro I, Uro II, Peds & Neuro, Plastics & Misc",
+   "mcqTarget": 100,
+   "pyqTarget": 30,
+   "imageTarget": 40,
+   "gt": null,
+   "gtAnalysis": "GT-20 follow-up: re-attempt wrong/guessed Qs (1 h, recall slot)",
+   "buffer": false,
+   "plannedHours": 10,
+   "remarks": null,
+   "topicsShort": "SURG: H&N → Plastics & Misc",
+   "blocks": [
+    {
+     "i": 0,
+     "subject": "General Surgery",
+     "topics": "H&N, Endocrine, Breast",
+     "hours": 1.5
+    },
+    {
+     "i": 1,
+     "subject": "General Surgery",
+     "topics": "Upper GI, HPB, Lower GI",
+     "hours": 1.5
+    },
+    {
+     "i": 2,
+     "subject": "General Surgery",
+     "topics": "Anorectal & Hernia, Uro I, Uro II",
+     "hours": 1.5
+    },
+    {
+     "i": 3,
+     "subject": "General Surgery",
+     "topics": "Peds & Neuro, Plastics & Misc",
+     "hours": 1.5
+    }
+   ]
+  },
+  {
+   "row": 105,
+   "date": "2027-04-27",
+   "weekday": "Tuesday",
+   "dayNo": 102,
+   "rev": 3,
+   "cycle": "R3 – Intensive",
+   "dayType": "Study",
+   "subjects": "Orthopaedics + Anaesthesia + Radiology",
+   "topics": "Orthopaedics: Fractures UL (fracture principles, upper limb fractures & dislocations); Fractures LL (lower limb, spine & pelvic injuries); Infection & Arthritis (osteomyelitis, bone & joint TB, arthritis); Tumours & Misc (bone tumours, metabolic bone, paediatric ortho, nerve & sports injuries)\nAnaesthesia: Pre-op & Airway (pre-op assessment, airway, equipment, circuits); Drugs (inhalational & IV agents, muscle relaxants); Regional & CPR (regional/local anaesthesia, monitoring, CPR, complications)\nRadiology: Physics (radiation physics, protection, contrast, modalities); Chest & Neuro (chest, CVS & neuro imaging signs); Abd/MSK & NM (GIT, GU, MSK imaging; nuclear medicine, radiotherapy)\nFocus: Rapid revision: tables, images, algorithms, bookmarks, error notebook",
+   "sessionPlan": "S1 08:45–11:45: ORTH – Fractures UL, Fractures LL, Infection & Arthritis, Tumours & Misc\nS2 14:30–17:30: ANES – Pre-op & Airway, Drugs, Regional & CPR; RADIO – Physics, Chest & Neuro, Abd/MSK & NM",
+   "mcqTarget": 100,
+   "pyqTarget": 30,
+   "imageTarget": 40,
+   "gt": null,
+   "gtAnalysis": null,
+   "buffer": false,
+   "plannedHours": 10,
+   "remarks": null,
+   "topicsShort": "ORTH: Fractures UL → Tumours & Misc · ANES: Pre-op & Airway → Regional & CPR · RADIO: Physics → Abd/MSK & NM",
+   "blocks": [
+    {
+     "i": 0,
+     "subject": "Orthopaedics",
+     "topics": "Fractures UL, Fractures LL",
+     "hours": 1.5
+    },
+    {
+     "i": 1,
+     "subject": "Orthopaedics",
+     "topics": "Infection & Arthritis, Tumours & Misc",
+     "hours": 1.5
+    },
+    {
+     "i": 2,
+     "subject": "Anaesthesia",
+     "topics": "Pre-op & Airway, Drugs, Regional & CPR",
+     "hours": 1.5
+    },
+    {
+     "i": 3,
+     "subject": "Radiology",
+     "topics": "Physics, Chest & Neuro, Abd/MSK & NM",
+     "hours": 1.5
+    }
+   ]
+  },
+  {
+   "row": 106,
+   "date": "2027-04-28",
+   "weekday": "Wednesday",
+   "dayNo": 103,
+   "rev": 3,
+   "cycle": "R3 – Intensive",
+   "dayType": "Study",
+   "subjects": "Obstetrics & Gynaecology (OBG)",
+   "topics": "Obstetrics & Gynaecology (OBG): Preg Physiology (anatomy, physiology of pregnancy, placenta, fetal development); ANC (antenatal care, prenatal diagnosis, fetal monitoring); Labour (normal labour, puerperium, lactation); Abnormal Labour (malpresentations, abnormal labour, operative obstetrics); Haemorrhage (abortion, ectopic, APH, PPH); Medical Disorders (hypertension, diabetes, anaemia, heart disease in pregnancy); High-risk (multiple pregnancy, FGR, Rh isoimmunisation, preterm & post-term); Gynae I (menstrual physiology, amenorrhoea, AUB); Gynae II (infertility, PCOS, endometriosis); Gynae III (genital infections, prolapse, fibroids)\nFocus: Rapid revision: tables, images, algorithms, bookmarks, error notebook",
+   "sessionPlan": "S1 08:45–11:45: OBG – Preg Physiology, ANC, Labour, Abnormal Labour, Haemorrhage, Medical Disorders\nS2 14:30–17:30: OBG – High-risk, Gynae I, Gynae II, Gynae III",
+   "mcqTarget": 100,
+   "pyqTarget": 30,
+   "imageTarget": 40,
+   "gt": null,
+   "gtAnalysis": null,
+   "buffer": false,
+   "plannedHours": 10,
+   "remarks": null,
+   "topicsShort": "OBG: Preg Physiology → Gynae III",
+   "blocks": [
+    {
+     "i": 0,
+     "subject": "Obstetrics & Gynaecology (OBG)",
+     "topics": "Preg Physiology, ANC, Labour",
+     "hours": 1.5
+    },
+    {
+     "i": 1,
+     "subject": "Obstetrics & Gynaecology (OBG)",
+     "topics": "Abnormal Labour, Haemorrhage, Medical Disorders",
+     "hours": 1.5
+    },
+    {
+     "i": 2,
+     "subject": "Obstetrics & Gynaecology (OBG)",
+     "topics": "High-risk, Gynae I",
+     "hours": 1.5
+    },
+    {
+     "i": 3,
+     "subject": "Obstetrics & Gynaecology (OBG)",
+     "topics": "Gynae II, Gynae III",
+     "hours": 1.5
+    }
+   ]
+  },
+  {
+   "row": 107,
+   "date": "2027-04-29",
+   "weekday": "Thursday",
+   "dayNo": 104,
+   "rev": 3,
+   "cycle": "R3 – Intensive",
+   "dayType": "Grand Test",
+   "subjects": "Grand Test GT-21 (all 19 subjects)",
+   "topics": "Full-length 200-Q test (3.5 h) → same-day detailed analysis (3.5 h) → error notebook entries & action points (1.5 h). No new subject today.",
+   "sessionPlan": "09:00–12:30 GT | 14:00–17:30 Analysis | 18:30–20:00 Error notebook",
+   "mcqTarget": 0,
+   "pyqTarget": 0,
+   "imageTarget": 0,
+   "gt": "GT-21",
+   "gtAnalysis": "GT-21: same day 14:00–17:30 + error log",
+   "buffer": false,
+   "plannedHours": 8.5,
+   "remarks": null,
+   "topicsShort": "200 Q test + same-day analysis + error log",
+   "blocks": []
+  },
+  {
+   "row": 108,
+   "date": "2027-04-30",
+   "weekday": "Friday",
+   "dayNo": 105,
+   "rev": 3,
+   "cycle": "R3 – Intensive",
+   "dayType": "Study",
+   "subjects": "Obstetrics & Gynaecology (OBG) + Paediatrics",
+   "topics": "Obstetrics & Gynaecology (OBG): Gynae Onc (cervix, ovary, endometrium cancers, GTD); Contraception & Misc (contraception, menopause, drugs, instruments)\nPaediatrics: Growth (growth & development, milestones); Neonatology (neonatal resuscitation, jaundice, NRDS, sepsis); Nutrition & Imm (nutrition, malnutrition, immunisation); Genetics & IEM (genetic syndromes, congenital disorders, IEM); Infections & Systems (paeds infections, respiratory, CVS, renal, GIT); Neuro & Haem-Onc (paeds neurology, haemato-oncology, endocrine, emergencies)\nFocus: Rapid revision: tables, images, algorithms, bookmarks, error notebook",
+   "sessionPlan": "S1 08:45–11:45: OBG – Gynae Onc, Contraception & Misc; PED – Growth, Neonatology\nS2 14:30–17:30: PED – Nutrition & Imm, Genetics & IEM, Infections & Systems, Neuro & Haem-Onc",
+   "mcqTarget": 100,
+   "pyqTarget": 30,
+   "imageTarget": 40,
+   "gt": null,
+   "gtAnalysis": "GT-21 follow-up: re-attempt wrong/guessed Qs (1 h, recall slot)",
+   "buffer": false,
+   "plannedHours": 10,
+   "remarks": null,
+   "topicsShort": "OBG: Gynae Onc, Contraception & Misc · PED: Growth → Neuro & Haem-Onc",
+   "blocks": [
+    {
+     "i": 0,
+     "subject": "Obstetrics & Gynaecology (OBG)",
+     "topics": "Gynae Onc, Contraception & Misc",
+     "hours": 1.5
+    },
+    {
+     "i": 1,
+     "subject": "Paediatrics",
+     "topics": "Growth, Neonatology",
+     "hours": 1.5
+    },
+    {
+     "i": 2,
+     "subject": "Paediatrics",
+     "topics": "Nutrition & Imm, Genetics & IEM",
+     "hours": 1.5
+    },
+    {
+     "i": 3,
+     "subject": "Paediatrics",
+     "topics": "Infections & Systems, Neuro & Haem-Onc",
+     "hours": 1.5
+    }
+   ]
+  },
+  {
+   "row": 109,
+   "date": "2027-05-01",
+   "weekday": "Saturday",
+   "dayNo": 106,
+   "rev": 3,
+   "cycle": "R3 – Intensive",
+   "dayType": "Study",
+   "subjects": "ENT + Ophthalmology",
+   "topics": "ENT: Ear Basics (ear anatomy, physiology, hearing tests); Ear Diseases (CSOM, otosclerosis, facial nerve, vertigo, deafness); Nose & PNS (nose, sinuses, epistaxis, nasal tumours); Throat & Neck (pharynx, larynx, tonsils, head & neck tumours)\nOphthalmology: Optics (anatomy, optics, refraction); Ant Segment (conjunctiva, cornea, sclera, uvea); Lens/Glaucoma/Retina (lens, glaucoma, retina); Neuro & Community (neuro-ophthalmology, strabismus, orbit, community ophthalmology)\nFocus: Rapid revision: tables, images, algorithms, bookmarks, error notebook",
+   "sessionPlan": "S1 08:45–11:45: ENT – Ear Basics, Ear Diseases, Nose & PNS, Throat & Neck\nS2 14:30–17:30: OPH – Optics, Ant Segment, Lens/Glaucoma/Retina, Neuro & Community",
+   "mcqTarget": 100,
+   "pyqTarget": 30,
+   "imageTarget": 40,
+   "gt": null,
+   "gtAnalysis": null,
+   "buffer": false,
+   "plannedHours": 10,
+   "remarks": "Last study day of R3 – mark all 19 subjects in Subject Revision Tracker",
+   "topicsShort": "ENT: Ear Basics → Throat & Neck · OPH: Optics → Neuro & Community",
+   "blocks": [
+    {
+     "i": 0,
+     "subject": "ENT",
+     "topics": "Ear Basics, Ear Diseases",
+     "hours": 1.5
+    },
+    {
+     "i": 1,
+     "subject": "ENT",
+     "topics": "Nose & PNS, Throat & Neck",
+     "hours": 1.5
+    },
+    {
+     "i": 2,
+     "subject": "Ophthalmology",
+     "topics": "Optics, Ant Segment",
+     "hours": 1.5
+    },
+    {
+     "i": 3,
+     "subject": "Ophthalmology",
+     "topics": "Lens/Glaucoma/Retina, Neuro & Community",
+     "hours": 1.5
+    }
+   ]
+  },
+  {
+   "row": 110,
+   "date": "2027-05-02",
+   "weekday": "Sunday",
+   "dayNo": 107,
+   "rev": 3,
+   "cycle": "R3 – Intensive",
+   "dayType": "Buffer",
+   "subjects": "Buffer / Backlog day",
+   "topics": "1) Finish backlog: pending topics, MCQs, PYQs and GT-analysis items. Catch-up pool: SURG, RADIO, ANES, ORTH, PED, OBG, OPH, ENT.\n2) No backlog? Weak subjects from the last GT, extra image Qs, volatile topics.",
+   "sessionPlan": "S1 08:45–11:45 backlog | S2 14:30–17:30 weak areas / GT backlog",
+   "mcqTarget": 60,
+   "pyqTarget": 20,
+   "imageTarget": 20,
+   "gt": null,
+   "gtAnalysis": null,
+   "buffer": true,
+   "plannedHours": 9,
+   "remarks": null,
+   "topicsShort": "Backlog: SURG, RADIO, ANES, ORTH, PED, OBG, OPH, ENT · else weak areas, images",
+   "blocks": []
+  },
+  {
+   "row": 111,
+   "date": "2027-05-03",
+   "weekday": "Monday",
+   "dayNo": 108,
+   "rev": 3,
+   "cycle": "R3 – Intensive",
+   "dayType": "Grand Test",
+   "subjects": "Grand Test GT-22 (all 19 subjects)",
+   "topics": "Full-length 200-Q test (3.5 h) → same-day detailed analysis (3.5 h) → error notebook entries & action points (1.5 h). No new subject today.",
+   "sessionPlan": "09:00–12:30 GT | 14:00–17:30 Analysis | 18:30–20:00 Error notebook",
+   "mcqTarget": 0,
+   "pyqTarget": 0,
+   "imageTarget": 0,
+   "gt": "GT-22",
+   "gtAnalysis": "GT-22: same day 14:00–17:30 + error log",
+   "buffer": false,
+   "plannedHours": 8.5,
+   "remarks": null,
+   "topicsShort": "200 Q test + same-day analysis + error log",
+   "blocks": []
+  },
+  {
+   "row": 112,
+   "date": "2027-05-04",
+   "weekday": "Tuesday",
+   "dayNo": 109,
+   "rev": 4,
+   "cycle": "R4 – Final Revision",
+   "dayType": "Study",
+   "subjects": "Anatomy + Physiology",
+   "topics": "Anatomy: Gen Anat & Histo (general anatomy, histology – epithelia, connective tissue, cartilage); Embryology (general & systemic embryology, pharyngeal arches, congenital anomalies); Upper Limb (brachial plexus, nerve injuries, axilla, arm/forearm/hand, joints); Lower Limb (lumbosacral plexus, femoral triangle, popliteal fossa, gait, joints); Thorax (mediastinum, heart & coronary supply, lungs, pleura, diaphragm); Abdomen (peritoneum, stomach, gut blood supply, liver, kidney, posterior wall); Pelvis & Perineum (pelvic viscera, perineal pouches, pudendal canal, lymphatics); H&N I (scalp, face, neck triangles, parotid, submandibular, thyroid); H&N II (cranial cavity, orbit, pharynx, larynx, nose, ear, TMJ); Neuro I (spinal cord, ascending/descending tracts, brainstem lesions); Neuro II (cerebrum, basal ganglia, thalamus, ventricles, cerebral blood supply); Back & CN (back, joints, cranial nerves – nuclei, course & lesions)\nPhysiology: Gen & Fluids (general physiology, transport, body fluids, membrane potentials); Nerve-Muscle (nerve fibres, NMJ, skeletal/smooth/cardiac muscle); Blood (RBC, WBC, haemostasis, blood groups, immunity basics); CVS I (cardiac cycle, heart sounds, ECG, cardiac output); CVS II (haemodynamics, BP regulation, regional circulation, shock); Respiratory (mechanics, PFT, gas transport, regulation, hypoxia)\nFocus: Active recall: volatile lists, bookmarks, PYQs, images, error notebook",
+   "sessionPlan": "S1 08:45–11:45: ANAT – Gen Anat & Histo, Embryology, Upper Limb, Lower Limb, Thorax, Abdomen, Pelvis & Perineum, H&N I\nS2 14:30–17:30: ANAT – H&N II, Neuro I, Neuro II, Back & CN; PHYS – Gen & Fluids, Nerve-Muscle, Blood, CVS I, CVS II, Respiratory",
+   "mcqTarget": 100,
+   "pyqTarget": 40,
+   "imageTarget": 40,
+   "gt": null,
+   "gtAnalysis": "GT-22 follow-up: re-attempt wrong/guessed Qs (1 h, recall slot)",
+   "buffer": false,
+   "plannedHours": 10,
+   "remarks": "R4 – Final Revision begins",
+   "topicsShort": "ANAT: Gen Anat & Histo → Back & CN · PHYS: Gen & Fluids → Respiratory",
+   "blocks": [
+    {
+     "i": 0,
+     "subject": "Anatomy",
+     "topics": "Gen Anat & Histo, Embryology, Upper Limb, Lower Limb",
+     "hours": 1.5
+    },
+    {
+     "i": 1,
+     "subject": "Anatomy",
+     "topics": "Thorax, Abdomen, Pelvis & Perineum, H&N I",
+     "hours": 1.5
+    },
+    {
+     "i": 2,
+     "subject": "Anatomy",
+     "topics": "H&N II, Neuro I, Neuro II, Back & CN",
+     "hours": 1.5
+    },
+    {
+     "i": 3,
+     "subject": "Physiology",
+     "topics": "Gen & Fluids, Nerve-Muscle, Blood, CVS I, CVS II, Respiratory",
+     "hours": 1.5
+    }
+   ]
+  },
+  {
+   "row": 113,
+   "date": "2027-05-05",
+   "weekday": "Wednesday",
+   "dayNo": 110,
+   "rev": 4,
+   "cycle": "R4 – Final Revision",
+   "dayType": "Study",
+   "subjects": "Physiology + Biochemistry + Pathology",
+   "topics": "Physiology: Renal (GFR, tubular function, concentration, acid–base); GIT (GI hormones, secretions, motility, digestion & absorption); Endocrine (pituitary, thyroid, adrenal, pancreas, calcium, reproduction); CNS I (receptors, sensory pathways, pain, reflexes, spinal cord); CNS II (motor control, cerebellum, basal ganglia, sleep, EEG, memory); Special Senses (vision, hearing, taste, smell, environmental physiology)\nBiochemistry: Carbs (carbohydrate chemistry & metabolism, glycogen storage disorders); Lipids (lipid chemistry, β-oxidation, lipoproteins, ketone bodies); Proteins & Urea (amino acids, protein structure, urea cycle, aminoacidurias); Enzymes & ETC (enzyme kinetics, inhibition, bioenergetics, ETC); Vitamins (fat- & water-soluble vitamins, minerals, deficiency states); Mol Bio (DNA replication, transcription, translation, mutations); Mol Techniques (PCR, blotting, microarray, CRISPR, genetics); Heme & Nutrition (heme synthesis, porphyrias, bilirubin, nutrition); IEM & LSD (inborn errors, lysosomal storage, mucopolysaccharidoses); Clinical Biochem (hormone action, LFT/KFT, acid–base, free radicals)\nPathology: Cell Injury (cell injury, adaptations, necrosis, apoptosis, calcification); Inflammation (acute/chronic inflammation, mediators, repair & healing); Haemodynamics (oedema, thrombosis, embolism, infarction, shock); Immunity (hypersensitivity, transplant, autoimmunity, amyloidosis)\nFocus: Active recall: volatile lists, bookmarks, PYQs, images, error notebook",
+   "sessionPlan": "S1 08:45–11:45: PHYS – Renal, GIT, Endocrine, CNS I, CNS II, Special Senses; BIOC – Carbs, Lipids, Proteins & Urea, Enzymes & ETC, Vitamins\nS2 14:30–17:30: BIOC – Mol Bio, Mol Techniques, Heme & Nutrition, IEM & LSD, Clinical Biochem; PATH – Cell Injury, Inflammation, Haemodynamics, Immunity",
+   "mcqTarget": 100,
+   "pyqTarget": 40,
+   "imageTarget": 40,
+   "gt": null,
+   "gtAnalysis": null,
+   "buffer": false,
+   "plannedHours": 10,
+   "remarks": null,
+   "topicsShort": "PHYS: Renal → Special Senses · BIOC: Carbs → Clinical Biochem · PATH: Cell Injury → Immunity",
+   "blocks": [
+    {
+     "i": 0,
+     "subject": "Physiology",
+     "topics": "Renal, GIT, Endocrine, CNS I, CNS II, Special Senses",
+     "hours": 1.5
+    },
+    {
+     "i": 1,
+     "subject": "Biochemistry",
+     "topics": "Carbs, Lipids, Proteins & Urea, Enzymes & ETC, Vitamins",
+     "hours": 1.5
+    },
+    {
+     "i": 2,
+     "subject": "Biochemistry",
+     "topics": "Mol Bio, Mol Techniques, Heme & Nutrition, IEM & LSD, Clinical Biochem",
+     "hours": 1.5
+    },
+    {
+     "i": 3,
+     "subject": "Pathology",
+     "topics": "Cell Injury, Inflammation, Haemodynamics, Immunity",
+     "hours": 1.5
+    }
+   ]
+  },
+  {
+   "row": 114,
+   "date": "2027-05-06",
+   "weekday": "Thursday",
+   "dayNo": 111,
+   "rev": 4,
+   "cycle": "R4 – Final Revision",
+   "dayType": "Study",
+   "subjects": "Pathology + Pharmacology",
+   "topics": "Pathology: Neoplasia (oncogenes, tumour suppressors, carcinogenesis, markers); Genetics (cytogenetic & single-gene disorders, paediatric tumours); Haem I (RBC disorders – anaemias, haemolysis, thalassaemia); Haem II (WBC disorders – leukaemias, lymphomas, myeloma); Haem III (platelets, coagulation disorders, transfusion); Sys I (CVS & respiratory pathology); Sys II (GIT, liver, gall bladder & pancreas pathology); Sys III (kidney, male & female genital tract, breast); Sys IV (CNS, bone, endocrine & skin pathology)\nPharmacology: Gen Pharm (pharmacokinetics, pharmacodynamics, drug interactions); ANS I (cholinergic & anticholinergic drugs, NM blockers); ANS II (adrenergic agonists & blockers, glaucoma drugs); Autacoids & Resp (NSAIDs, histamine, serotonin, asthma & cough drugs)\nFocus: Active recall: volatile lists, bookmarks, PYQs, images, error notebook",
+   "sessionPlan": "S1 08:45–11:45: PATH – Neoplasia, Genetics, Haem I, Haem II, Haem III, Sys I\nS2 14:30–17:30: PATH – Sys II, Sys III, Sys IV; PHAR – Gen Pharm, ANS I, ANS II, Autacoids & Resp",
+   "mcqTarget": 100,
+   "pyqTarget": 40,
+   "imageTarget": 40,
+   "gt": null,
+   "gtAnalysis": null,
+   "buffer": false,
+   "plannedHours": 10,
+   "remarks": null,
+   "topicsShort": "PATH: Neoplasia → Sys IV · PHAR: Gen Pharm → Autacoids & Resp",
+   "blocks": [
+    {
+     "i": 0,
+     "subject": "Pathology",
+     "topics": "Neoplasia, Genetics, Haem I",
+     "hours": 1.5
+    },
+    {
+     "i": 1,
+     "subject": "Pathology",
+     "topics": "Haem II, Haem III, Sys I",
+     "hours": 1.5
+    },
+    {
+     "i": 2,
+     "subject": "Pathology",
+     "topics": "Sys II, Sys III, Sys IV",
+     "hours": 1.5
+    },
+    {
+     "i": 3,
+     "subject": "Pharmacology",
+     "topics": "Gen Pharm, ANS I, ANS II, Autacoids & Resp",
+     "hours": 1.5
+    }
+   ]
+  },
+  {
+   "row": 115,
+   "date": "2027-05-07",
+   "weekday": "Friday",
+   "dayNo": 112,
+   "rev": 4,
+   "cycle": "R4 – Final Revision",
+   "dayType": "Grand Test",
+   "subjects": "Grand Test GT-23 (all 19 subjects)",
+   "topics": "Full-length 200-Q test (3.5 h) → same-day detailed analysis (3.5 h) → error notebook entries & action points (1.5 h). No new subject today.",
+   "sessionPlan": "09:00–12:30 GT | 14:00–17:30 Analysis | 18:30–20:00 Error notebook",
+   "mcqTarget": 0,
+   "pyqTarget": 0,
+   "imageTarget": 0,
+   "gt": "GT-23",
+   "gtAnalysis": "GT-23: same day 14:00–17:30 + error log",
+   "buffer": false,
+   "plannedHours": 8.5,
+   "remarks": null,
+   "topicsShort": "200 Q test + same-day analysis + error log",
+   "blocks": []
+  },
+  {
+   "row": 116,
+   "date": "2027-05-08",
+   "weekday": "Saturday",
+   "dayNo": 113,
+   "rev": 4,
+   "cycle": "R4 – Final Revision",
+   "dayType": "Study",
+   "subjects": "Pharmacology + Microbiology",
+   "topics": "Pharmacology: CVS (antihypertensives, antianginals, heart failure, antiarrhythmics); Kidney & Blood (diuretics, anticoagulants, antiplatelets, haematinics, lipid drugs); CNS I (sedatives, antiepileptics, general & local anaesthetics); CNS II (antipsychotics, antidepressants, opioids, antiparkinson drugs); Endocrine (insulin & OHAs, thyroid, steroids, sex hormones, bone); AMA I (β-lactams, aminoglycosides, macrolides, quinolones); AMA II (anti-TB, leprosy, antifungal, antiviral, antimalarial); Cancer & Misc (anticancer, immunomodulators, GIT drugs, toxicology, new drugs)\nMicrobiology: Gen Micro (bacterial structure, genetics, sterilisation, culture media); Immunology (antigen–antibody, complement, hypersensitivity, immunodeficiency); Bact I (Staph, Strep, Pneumococcus, Corynebacterium, Bacillus, Clostridia); Bact II (Neisseria, Enterobacteriaceae, Vibrio, Pseudomonas, H. influenzae); Bact III (Mycobacteria, spirochetes, Rickettsia, Chlamydia, Mycoplasma); Virology I (general virology, DNA viruses, herpes viruses); Virology II (RNA viruses, HIV, hepatitis viruses, arboviruses); Mycology (superficial, subcutaneous, systemic & opportunistic fungi)\nFocus: Active recall: volatile lists, bookmarks, PYQs, images, error notebook",
+   "sessionPlan": "S1 08:45–11:45: PHAR – CVS, Kidney & Blood, CNS I, CNS II, Endocrine, AMA I, AMA II, Cancer & Misc\nS2 14:30–17:30: MICR – Gen Micro, Immunology, Bact I, Bact II, Bact III, Virology I, Virology II, Mycology",
+   "mcqTarget": 100,
+   "pyqTarget": 40,
+   "imageTarget": 40,
+   "gt": null,
+   "gtAnalysis": "GT-23 follow-up: re-attempt wrong/guessed Qs (1 h, recall slot)",
+   "buffer": false,
+   "plannedHours": 10,
+   "remarks": null,
+   "topicsShort": "PHAR: CVS → Cancer & Misc · MICR: Gen Micro → Mycology",
+   "blocks": [
+    {
+     "i": 0,
+     "subject": "Pharmacology",
+     "topics": "CVS, Kidney & Blood, CNS I, CNS II",
+     "hours": 1.5
+    },
+    {
+     "i": 1,
+     "subject": "Pharmacology",
+     "topics": "Endocrine, AMA I, AMA II, Cancer & Misc",
+     "hours": 1.5
+    },
+    {
+     "i": 2,
+     "subject": "Microbiology",
+     "topics": "Gen Micro, Immunology, Bact I, Bact II",
+     "hours": 1.5
+    },
+    {
+     "i": 3,
+     "subject": "Microbiology",
+     "topics": "Bact III, Virology I, Virology II, Mycology",
+     "hours": 1.5
+    }
+   ]
+  },
+  {
+   "row": 117,
+   "date": "2027-05-09",
+   "weekday": "Sunday",
+   "dayNo": 114,
+   "rev": 4,
+   "cycle": "R4 – Final Revision",
+   "dayType": "Study",
+   "subjects": "Microbiology + Forensic Medicine (FMT) + Community Medicine (PSM)",
+   "topics": "Microbiology: Parasit I (protozoa – Plasmodium, Entamoeba, Giardia, Leishmania); Parasit II (helminths – cestodes, trematodes, nematodes); Applied (HAI, biomedical waste, specimen collection, lab diagnosis)\nForensic Medicine (FMT): Jurisprudence (legal procedures, courts, consent, ethics, IPC/BNS sections); Thanatology (identification, death, postmortem changes, autopsy); Injuries (mechanical, firearm, thermal injuries, asphyxial deaths); Sexual & Psych (sexual offences, infanticide, forensic psychiatry); Tox I (general toxicology, corrosives, metals, insecticides); Tox II (plant poisons, snake bite, drugs of abuse, irritants)\nCommunity Medicine (PSM): Health Concepts (concept of health & disease, indicators, levels of prevention); Epi I (measurements, study designs, bias, association & causation); Epi II (screening, infectious disease epidemiology, outbreaks); Biostatistics (data, sampling, measures, tests of significance)\nFocus: Active recall: volatile lists, bookmarks, PYQs, images, error notebook",
+   "sessionPlan": "S1 08:45–11:45: MICR – Parasit I, Parasit II, Applied; FMT – Jurisprudence, Thanatology, Injuries\nS2 14:30–17:30: FMT – Sexual & Psych, Tox I, Tox II; PSM – Health Concepts, Epi I, Epi II, Biostatistics",
+   "mcqTarget": 100,
+   "pyqTarget": 40,
+   "imageTarget": 40,
+   "gt": null,
+   "gtAnalysis": null,
+   "buffer": false,
+   "plannedHours": 10,
+   "remarks": null,
+   "topicsShort": "MICR: Parasit I → Applied · FMT: Jurisprudence → Tox II · PSM: Health Concepts → Biostatistics",
+   "blocks": [
+    {
+     "i": 0,
+     "subject": "Microbiology",
+     "topics": "Parasit I, Parasit II, Applied",
+     "hours": 1.5
+    },
+    {
+     "i": 1,
+     "subject": "Forensic Medicine (FMT)",
+     "topics": "Jurisprudence, Thanatology, Injuries",
+     "hours": 1.5
+    },
+    {
+     "i": 2,
+     "subject": "Forensic Medicine (FMT)",
+     "topics": "Sexual & Psych, Tox I, Tox II",
+     "hours": 1.5
+    },
+    {
+     "i": 3,
+     "subject": "Community Medicine (PSM)",
+     "topics": "Health Concepts, Epi I, Epi II, Biostatistics",
+     "hours": 1.5
+    }
+   ]
+  },
+  {
+   "row": 118,
+   "date": "2027-05-10",
+   "weekday": "Monday",
+   "dayNo": 115,
+   "rev": 4,
+   "cycle": "R4 – Final Revision",
+   "dayType": "Buffer",
+   "subjects": "Buffer / Backlog day",
+   "topics": "1) Finish backlog: pending topics, MCQs, PYQs and GT-analysis items. Catch-up pool: ANAT, BIOC, PHYS, PATH, PHAR, PSM, FMT, MICR.\n2) No backlog? Weak subjects from the last GT, extra image Qs, volatile topics.",
+   "sessionPlan": "S1 08:45–11:45 backlog | S2 14:30–17:30 weak areas / GT backlog",
+   "mcqTarget": 60,
+   "pyqTarget": 20,
+   "imageTarget": 20,
+   "gt": null,
+   "gtAnalysis": null,
+   "buffer": true,
+   "plannedHours": 9,
+   "remarks": null,
+   "topicsShort": "Backlog: ANAT, BIOC, PHYS, PATH, PHAR, PSM, FMT, MICR · else weak areas, images",
+   "blocks": []
+  },
+  {
+   "row": 119,
+   "date": "2027-05-11",
+   "weekday": "Tuesday",
+   "dayNo": 116,
+   "rev": 4,
+   "cycle": "R4 – Final Revision",
+   "dayType": "Grand Test",
+   "subjects": "Grand Test GT-24 (all 19 subjects)",
+   "topics": "Full-length 200-Q test (3.5 h) → same-day detailed analysis (3.5 h) → error notebook entries & action points (1.5 h). No new subject today.",
+   "sessionPlan": "09:00–12:30 GT | 14:00–17:30 Analysis | 18:30–20:00 Error notebook",
+   "mcqTarget": 0,
+   "pyqTarget": 0,
+   "imageTarget": 0,
+   "gt": "GT-24",
+   "gtAnalysis": "GT-24: same day 14:00–17:30 + error log",
+   "buffer": false,
+   "plannedHours": 8.5,
+   "remarks": null,
+   "topicsShort": "200 Q test + same-day analysis + error log",
+   "blocks": []
+  },
+  {
+   "row": 120,
+   "date": "2027-05-12",
+   "weekday": "Wednesday",
+   "dayNo": 117,
+   "rev": 4,
+   "cycle": "R4 – Final Revision",
+   "dayType": "Study",
+   "subjects": "Community Medicine (PSM) + General Medicine",
+   "topics": "Community Medicine (PSM): Vaccines (immunisation schedule, cold chain, AEFI); CD I (respiratory & vaccine-preventable infections); CD II (vector-borne, zoonoses, TB, leprosy, HIV, STI); NCD & Programmes (NCDs and national health programmes); Nutrition (nutrients, deficiencies, nutrition programmes, food safety); MCH & Demography (MCH indicators, demography, family planning); Env & Occ (water, air, housing, entomology, occupational health); Health System (health care delivery, planning, management, BMW); Misc (genetics, mental health, health education, international health)\nGeneral Medicine: Cardio I (IHD, ACS, heart failure); Cardio II (valvular disease, arrhythmias, ECG interpretation); Cardio III (cardiomyopathies, pericardium, hypertension, congenital); Resp I (asthma, COPD, PFT interpretation, bronchiectasis)\nFocus: Active recall: volatile lists, bookmarks, PYQs, images, error notebook",
+   "sessionPlan": "S1 08:45–11:45: PSM – Vaccines, CD I, CD II, NCD & Programmes, Nutrition, MCH & Demography\nS2 14:30–17:30: PSM – Env & Occ, Health System, Misc; MED – Cardio I, Cardio II, Cardio III, Resp I",
+   "mcqTarget": 100,
+   "pyqTarget": 40,
+   "imageTarget": 40,
+   "gt": null,
+   "gtAnalysis": "GT-24 follow-up: re-attempt wrong/guessed Qs (1 h, recall slot)",
+   "buffer": false,
+   "plannedHours": 10,
+   "remarks": null,
+   "topicsShort": "PSM: Vaccines → Misc · MED: Cardio I → Resp I",
+   "blocks": [
+    {
+     "i": 0,
+     "subject": "Community Medicine (PSM)",
+     "topics": "Vaccines, CD I, CD II",
+     "hours": 1.5
+    },
+    {
+     "i": 1,
+     "subject": "Community Medicine (PSM)",
+     "topics": "NCD & Programmes, Nutrition, MCH & Demography",
+     "hours": 1.5
+    },
+    {
+     "i": 2,
+     "subject": "Community Medicine (PSM)",
+     "topics": "Env & Occ, Health System, Misc",
+     "hours": 1.5
+    },
+    {
+     "i": 3,
+     "subject": "General Medicine",
+     "topics": "Cardio I, Cardio II, Cardio III, Resp I",
+     "hours": 1.5
+    }
+   ]
+  },
+  {
+   "row": 121,
+   "date": "2027-05-13",
+   "weekday": "Thursday",
+   "dayNo": 118,
+   "rev": 4,
+   "cycle": "R4 – Final Revision",
+   "dayType": "Study",
+   "subjects": "General Medicine",
+   "topics": "General Medicine: Resp II (ILD, pneumonia, pleural disease, lung cancer, sleep apnoea); Neph I (AKI, CKD, glomerular diseases); Neph II (electrolytes, acid–base, tubular disorders); GI (oesophagus, PUD, IBD, malabsorption); Liver (hepatitis, cirrhosis, pancreatitis); Endo I (pituitary, thyroid, adrenal); Endo II (diabetes, calcium disorders, MEN); Haem-Onc (anaemias, haematological malignancies, oncology); Neuro I (stroke, epilepsy, headache, CNS infections); Neuro II (movement disorders, demyelination, neuromuscular); ID & Critical (infections, HIV, tropical fevers, critical care); Rheum (rheumatology, vasculitis, immunology, genetics)\nFocus: Active recall: volatile lists, bookmarks, PYQs, images, error notebook",
+   "sessionPlan": "S1 08:45–11:45: MED – Resp II, Neph I, Neph II, GI, Liver, Endo I\nS2 14:30–17:30: MED – Endo II, Haem-Onc, Neuro I, Neuro II, ID & Critical, Rheum",
+   "mcqTarget": 100,
+   "pyqTarget": 40,
+   "imageTarget": 40,
+   "gt": null,
+   "gtAnalysis": null,
+   "buffer": false,
+   "plannedHours": 10,
+   "remarks": null,
+   "topicsShort": "MED: Resp II → Rheum",
+   "blocks": [
+    {
+     "i": 0,
+     "subject": "General Medicine",
+     "topics": "Resp II, Neph I, Neph II",
+     "hours": 1.5
+    },
+    {
+     "i": 1,
+     "subject": "General Medicine",
+     "topics": "GI, Liver, Endo I",
+     "hours": 1.5
+    },
+    {
+     "i": 2,
+     "subject": "General Medicine",
+     "topics": "Endo II, Haem-Onc, Neuro I",
+     "hours": 1.5
+    },
+    {
+     "i": 3,
+     "subject": "General Medicine",
+     "topics": "Neuro II, ID & Critical, Rheum",
+     "hours": 1.5
+    }
+   ]
+  },
+  {
+   "row": 122,
+   "date": "2027-05-14",
+   "weekday": "Friday",
+   "dayNo": 119,
+   "rev": 4,
+   "cycle": "R4 – Final Revision",
+   "dayType": "Study",
+   "subjects": "Dermatology + Psychiatry + General Surgery",
+   "topics": "Dermatology: Papulosquamous (skin structure, lesions, psoriasis, lichen planus); Bullous & Pigment (vesiculobullous, pigmentary, hair & nail disorders); Infections & STD (bacterial, fungal, viral infections, leprosy, STDs); CTD & Drugs (connective tissue diseases, genodermatoses, drug eruptions)\nPsychiatry: Psychosis (schizophrenia and other psychotic disorders); Mood & Anxiety (mood, anxiety, OCD, trauma & stress-related disorders); Substance & Child (substance use, personality, child psychiatry); Organic & Rx (organic, sleep, sexual disorders; psychopharmacology & therapy)\nGeneral Surgery: Gen Surg (wound healing, shock, fluids, nutrition, sutures); Trauma & Burns (ATLS, head/chest/abdominal trauma, burns); Vascular (arterial disease, varicose veins, DVT, lymphatics); H&N (oral cavity, salivary glands, neck swellings); Endocrine (thyroid, parathyroid, adrenal surgery); Breast (benign breast disease, carcinoma breast); Upper GI (oesophagus, stomach, duodenum); HPB (liver, biliary tract, pancreas, spleen); Lower GI (small & large intestine, appendix, obstruction); Anorectal & Hernia (rectum, anal canal, hernia, abdominal wall)\nFocus: Active recall: volatile lists, bookmarks, PYQs, images, error notebook",
+   "sessionPlan": "S1 08:45–11:45: DERM – Papulosquamous, Bullous & Pigment, Infections & STD, CTD & Drugs; PSY – Psychosis, Mood & Anxiety, Substance & Child, Organic & Rx\nS2 14:30–17:30: SURG – Gen Surg, Trauma & Burns, Vascular, H&N, Endocrine, Breast, Upper GI, HPB, Lower GI, Anorectal & Hernia",
+   "mcqTarget": 100,
+   "pyqTarget": 40,
+   "imageTarget": 40,
+   "gt": null,
+   "gtAnalysis": null,
+   "buffer": false,
+   "plannedHours": 10,
+   "remarks": null,
+   "topicsShort": "DERM: Papulosquamous → CTD & Drugs · PSY: Psychosis → Organic & Rx · SURG: Gen Surg → Anorectal & Hernia",
+   "blocks": [
+    {
+     "i": 0,
+     "subject": "Dermatology",
+     "topics": "Papulosquamous, Bullous & Pigment, Infections & STD, CTD & Drugs",
+     "hours": 1.5
+    },
+    {
+     "i": 1,
+     "subject": "Psychiatry",
+     "topics": "Psychosis, Mood & Anxiety, Substance & Child, Organic & Rx",
+     "hours": 1.5
+    },
+    {
+     "i": 2,
+     "subject": "General Surgery",
+     "topics": "Gen Surg, Trauma & Burns, Vascular, H&N, Endocrine",
+     "hours": 1.5
+    },
+    {
+     "i": 3,
+     "subject": "General Surgery",
+     "topics": "Breast, Upper GI, HPB, Lower GI, Anorectal & Hernia",
+     "hours": 1.5
+    }
+   ]
+  },
+  {
+   "row": 123,
+   "date": "2027-05-15",
+   "weekday": "Saturday",
+   "dayNo": 120,
+   "rev": 4,
+   "cycle": "R4 – Final Revision",
+   "dayType": "Grand Test",
+   "subjects": "Grand Test GT-25 (all 19 subjects)",
+   "topics": "Full-length 200-Q test (3.5 h) → same-day detailed analysis (3.5 h) → error notebook entries & action points (1.5 h). No new subject today.",
+   "sessionPlan": "09:00–12:30 GT | 14:00–17:30 Analysis | 18:30–20:00 Error notebook",
+   "mcqTarget": 0,
+   "pyqTarget": 0,
+   "imageTarget": 0,
+   "gt": "GT-25",
+   "gtAnalysis": "GT-25: same day 14:00–17:30 + error log",
+   "buffer": false,
+   "plannedHours": 8.5,
+   "remarks": null,
+   "topicsShort": "200 Q test + same-day analysis + error log",
+   "blocks": []
+  },
+  {
+   "row": 124,
+   "date": "2027-05-16",
+   "weekday": "Sunday",
+   "dayNo": 121,
+   "rev": 4,
+   "cycle": "R4 – Final Revision",
+   "dayType": "Study",
+   "subjects": "General Surgery + Orthopaedics + Anaesthesia + Radiology",
+   "topics": "General Surgery: Uro I (kidney, ureter, bladder); Uro II (prostate, urethra, testis, penis); Peds & Neuro (paediatric surgery, neurosurgery, cardiothoracic); Plastics & Misc (plastic surgery, transplant, oncology principles, instruments)\nOrthopaedics: Fractures UL (fracture principles, upper limb fractures & dislocations); Fractures LL (lower limb, spine & pelvic injuries); Infection & Arthritis (osteomyelitis, bone & joint TB, arthritis); Tumours & Misc (bone tumours, metabolic bone, paediatric ortho, nerve & sports injuries)\nAnaesthesia: Pre-op & Airway (pre-op assessment, airway, equipment, circuits); Drugs (inhalational & IV agents, muscle relaxants); Regional & CPR (regional/local anaesthesia, monitoring, CPR, complications)\nRadiology: Physics (radiation physics, protection, contrast, modalities); Chest & Neuro (chest, CVS & neuro imaging signs); Abd/MSK & NM (GIT, GU, MSK imaging; nuclear medicine, radiotherapy)\nFocus: Active recall: volatile lists, bookmarks, PYQs, images, error notebook",
+   "sessionPlan": "S1 08:45–11:45: SURG – Uro I, Uro II, Peds & Neuro, Plastics & Misc; ORTH – Fractures UL, Fractures LL, Infection & Arthritis, Tumours & Misc\nS2 14:30–17:30: ANES – Pre-op & Airway, Drugs, Regional & CPR; RADIO – Physics, Chest & Neuro, Abd/MSK & NM",
+   "mcqTarget": 100,
+   "pyqTarget": 40,
+   "imageTarget": 40,
+   "gt": null,
+   "gtAnalysis": "GT-25 follow-up: re-attempt wrong/guessed Qs (1 h, recall slot)",
+   "buffer": false,
+   "plannedHours": 10,
+   "remarks": null,
+   "topicsShort": "SURG: Uro I → Plastics & Misc · ORTH: Fractures UL → Tumours & Misc · ANES: Pre-op & Airway → Regional & CPR · RADIO: Physics → Abd/MSK & NM",
+   "blocks": [
+    {
+     "i": 0,
+     "subject": "General Surgery",
+     "topics": "Uro I, Uro II, Peds & Neuro, Plastics & Misc",
+     "hours": 1.5
+    },
+    {
+     "i": 1,
+     "subject": "Orthopaedics",
+     "topics": "Fractures UL, Fractures LL, Infection & Arthritis, Tumours & Misc",
+     "hours": 1.5
+    },
+    {
+     "i": 2,
+     "subject": "Anaesthesia",
+     "topics": "Pre-op & Airway, Drugs, Regional & CPR",
+     "hours": 1.5
+    },
+    {
+     "i": 3,
+     "subject": "Radiology",
+     "topics": "Physics, Chest & Neuro, Abd/MSK & NM",
+     "hours": 1.5
+    }
+   ]
+  },
+  {
+   "row": 125,
+   "date": "2027-05-17",
+   "weekday": "Monday",
+   "dayNo": 122,
+   "rev": 4,
+   "cycle": "R4 – Final Revision",
+   "dayType": "Study",
+   "subjects": "Obstetrics & Gynaecology (OBG)",
+   "topics": "Obstetrics & Gynaecology (OBG): Preg Physiology (anatomy, physiology of pregnancy, placenta, fetal development); ANC (antenatal care, prenatal diagnosis, fetal monitoring); Labour (normal labour, puerperium, lactation); Abnormal Labour (malpresentations, abnormal labour, operative obstetrics); Haemorrhage (abortion, ectopic, APH, PPH); Medical Disorders (hypertension, diabetes, anaemia, heart disease in pregnancy); High-risk (multiple pregnancy, FGR, Rh isoimmunisation, preterm & post-term); Gynae I (menstrual physiology, amenorrhoea, AUB); Gynae II (infertility, PCOS, endometriosis); Gynae III (genital infections, prolapse, fibroids); Gynae Onc (cervix, ovary, endometrium cancers, GTD); Contraception & Misc (contraception, menopause, drugs, instruments)\nFocus: Active recall: volatile lists, bookmarks, PYQs, images, error notebook",
+   "sessionPlan": "S1 08:45–11:45: OBG – Preg Physiology, ANC, Labour, Abnormal Labour, Haemorrhage, Medical Disorders\nS2 14:30–17:30: OBG – High-risk, Gynae I, Gynae II, Gynae III, Gynae Onc, Contraception & Misc",
+   "mcqTarget": 100,
+   "pyqTarget": 40,
+   "imageTarget": 40,
+   "gt": null,
+   "gtAnalysis": null,
+   "buffer": false,
+   "plannedHours": 10,
+   "remarks": null,
+   "topicsShort": "OBG: Preg Physiology → Contraception & Misc",
+   "blocks": [
+    {
+     "i": 0,
+     "subject": "Obstetrics & Gynaecology (OBG)",
+     "topics": "Preg Physiology, ANC, Labour",
+     "hours": 1.5
+    },
+    {
+     "i": 1,
+     "subject": "Obstetrics & Gynaecology (OBG)",
+     "topics": "Abnormal Labour, Haemorrhage, Medical Disorders",
+     "hours": 1.5
+    },
+    {
+     "i": 2,
+     "subject": "Obstetrics & Gynaecology (OBG)",
+     "topics": "High-risk, Gynae I, Gynae II",
+     "hours": 1.5
+    },
+    {
+     "i": 3,
+     "subject": "Obstetrics & Gynaecology (OBG)",
+     "topics": "Gynae III, Gynae Onc, Contraception & Misc",
+     "hours": 1.5
+    }
+   ]
+  },
+  {
+   "row": 126,
+   "date": "2027-05-18",
+   "weekday": "Tuesday",
+   "dayNo": 123,
+   "rev": 4,
+   "cycle": "R4 – Final Revision",
+   "dayType": "Study",
+   "subjects": "Paediatrics + ENT + Ophthalmology",
+   "topics": "Paediatrics: Growth (growth & development, milestones); Neonatology (neonatal resuscitation, jaundice, NRDS, sepsis); Nutrition & Imm (nutrition, malnutrition, immunisation); Genetics & IEM (genetic syndromes, congenital disorders, IEM); Infections & Systems (paeds infections, respiratory, CVS, renal, GIT); Neuro & Haem-Onc (paeds neurology, haemato-oncology, endocrine, emergencies)\nENT: Ear Basics (ear anatomy, physiology, hearing tests); Ear Diseases (CSOM, otosclerosis, facial nerve, vertigo, deafness); Nose & PNS (nose, sinuses, epistaxis, nasal tumours); Throat & Neck (pharynx, larynx, tonsils, head & neck tumours)\nOphthalmology: Optics (anatomy, optics, refraction); Ant Segment (conjunctiva, cornea, sclera, uvea); Lens/Glaucoma/Retina (lens, glaucoma, retina); Neuro & Community (neuro-ophthalmology, strabismus, orbit, community ophthalmology)\nFocus: Active recall: volatile lists, bookmarks, PYQs, images, error notebook",
+   "sessionPlan": "S1 08:45–11:45: PED – Growth, Neonatology, Nutrition & Imm, Genetics & IEM, Infections & Systems, Neuro & Haem-Onc\nS2 14:30–17:30: ENT – Ear Basics, Ear Diseases, Nose & PNS, Throat & Neck; OPH – Optics, Ant Segment, Lens/Glaucoma/Retina, Neuro & Community",
+   "mcqTarget": 100,
+   "pyqTarget": 40,
+   "imageTarget": 40,
+   "gt": null,
+   "gtAnalysis": null,
+   "buffer": false,
+   "plannedHours": 10,
+   "remarks": "Last study day of R4 – mark all 19 subjects in Subject Revision Tracker",
+   "topicsShort": "PED: Growth → Neuro & Haem-Onc · ENT: Ear Basics → Throat & Neck · OPH: Optics → Neuro & Community",
+   "blocks": [
+    {
+     "i": 0,
+     "subject": "Paediatrics",
+     "topics": "Growth, Neonatology, Nutrition & Imm",
+     "hours": 1.5
+    },
+    {
+     "i": 1,
+     "subject": "Paediatrics",
+     "topics": "Genetics & IEM, Infections & Systems, Neuro & Haem-Onc",
+     "hours": 1.5
+    },
+    {
+     "i": 2,
+     "subject": "ENT",
+     "topics": "Ear Basics, Ear Diseases, Nose & PNS, Throat & Neck",
+     "hours": 1.5
+    },
+    {
+     "i": 3,
+     "subject": "Ophthalmology",
+     "topics": "Optics, Ant Segment, Lens/Glaucoma/Retina, Neuro & Community",
+     "hours": 1.5
+    }
+   ]
+  },
+  {
+   "row": 127,
+   "date": "2027-05-19",
+   "weekday": "Wednesday",
+   "dayNo": 124,
+   "rev": 4,
+   "cycle": "R4 – Final Revision",
+   "dayType": "Grand Test",
+   "subjects": "Grand Test GT-26 (all 19 subjects)",
+   "topics": "Full-length 200-Q test (3.5 h) → same-day detailed analysis (3.5 h) → error notebook entries & action points (1.5 h). No new subject today.",
+   "sessionPlan": "09:00–12:30 GT | 14:00–17:30 Analysis | 18:30–20:00 Error notebook",
+   "mcqTarget": 0,
+   "pyqTarget": 0,
+   "imageTarget": 0,
+   "gt": "GT-26",
+   "gtAnalysis": "GT-26: same day 14:00–17:30 + error log",
+   "buffer": false,
+   "plannedHours": 8.5,
+   "remarks": null,
+   "topicsShort": "200 Q test + same-day analysis + error log",
+   "blocks": []
+  },
+  {
+   "row": 128,
+   "date": "2027-05-20",
+   "weekday": "Thursday",
+   "dayNo": 125,
+   "rev": 4,
+   "cycle": "R4 – Final Revision",
+   "dayType": "Buffer (final)",
+   "subjects": "Final consolidation (buffer)",
+   "topics": "Error-notebook final pass, volatile lists (all subjects), GT-26 analysis wrap-up, light recall only – rest early.",
+   "sessionPlan": "S1 08:45–11:45 backlog | S2 14:30–17:30 weak areas / GT backlog",
+   "mcqTarget": 40,
+   "pyqTarget": 20,
+   "imageTarget": 30,
+   "gt": null,
+   "gtAnalysis": "GT-26 follow-up: re-attempt wrong/guessed Qs (1 h, recall slot)",
+   "buffer": true,
+   "plannedHours": 8,
+   "remarks": "Plan ends – 4 revisions complete",
+   "topicsShort": "Error notebook, volatile lists, GT-26 wrap-up",
+   "blocks": []
+  }
+ ],
+ "gts": [
+  {
+   "row": 10,
+   "no": "GT-01",
+   "date": "2027-01-21",
+   "weekday": "Thursday",
+   "cycle": "R1 – Comprehensive"
+  },
+  {
+   "row": 11,
+   "no": "GT-02",
+   "date": "2027-01-28",
+   "weekday": "Thursday",
+   "cycle": "R1 – Comprehensive"
+  },
+  {
+   "row": 12,
+   "no": "GT-03",
+   "date": "2027-02-04",
+   "weekday": "Thursday",
+   "cycle": "R1 – Comprehensive"
+  },
+  {
+   "row": 13,
+   "no": "GT-04",
+   "date": "2027-02-11",
+   "weekday": "Thursday",
+   "cycle": "R1 – Comprehensive"
+  },
+  {
+   "row": 14,
+   "no": "GT-05",
+   "date": "2027-02-18",
+   "weekday": "Thursday",
+   "cycle": "R1 – Comprehensive"
+  },
+  {
+   "row": 15,
+   "no": "GT-06",
+   "date": "2027-02-25",
+   "weekday": "Thursday",
+   "cycle": "R1 – Comprehensive"
+  },
+  {
+   "row": 16,
+   "no": "GT-07",
+   "date": "2027-03-04",
+   "weekday": "Thursday",
+   "cycle": "R1 – Comprehensive"
+  },
+  {
+   "row": 17,
+   "no": "GT-08",
+   "date": "2027-03-08",
+   "weekday": "Monday",
+   "cycle": "R2 – Consolidation"
+  },
+  {
+   "row": 18,
+   "no": "GT-09",
+   "date": "2027-03-12",
+   "weekday": "Friday",
+   "cycle": "R2 – Consolidation"
+  },
+  {
+   "row": 19,
+   "no": "GT-10",
+   "date": "2027-03-16",
+   "weekday": "Tuesday",
+   "cycle": "R2 – Consolidation"
+  },
+  {
+   "row": 20,
+   "no": "GT-11",
+   "date": "2027-03-20",
+   "weekday": "Saturday",
+   "cycle": "R2 – Consolidation"
+  },
+  {
+   "row": 21,
+   "no": "GT-12",
+   "date": "2027-03-24",
+   "weekday": "Wednesday",
+   "cycle": "R2 – Consolidation"
+  },
+  {
+   "row": 22,
+   "no": "GT-13",
+   "date": "2027-03-28",
+   "weekday": "Sunday",
+   "cycle": "R2 – Consolidation"
+  },
+  {
+   "row": 23,
+   "no": "GT-14",
+   "date": "2027-04-01",
+   "weekday": "Thursday",
+   "cycle": "R2 – Consolidation"
+  },
+  {
+   "row": 24,
+   "no": "GT-15",
+   "date": "2027-04-05",
+   "weekday": "Monday",
+   "cycle": "R2 – Consolidation"
+  },
+  {
+   "row": 25,
+   "no": "GT-16",
+   "date": "2027-04-09",
+   "weekday": "Friday",
+   "cycle": "R2 – Consolidation"
+  },
+  {
+   "row": 26,
+   "no": "GT-17",
+   "date": "2027-04-13",
+   "weekday": "Tuesday",
+   "cycle": "R3 – Intensive"
+  },
+  {
+   "row": 27,
+   "no": "GT-18",
+   "date": "2027-04-17",
+   "weekday": "Saturday",
+   "cycle": "R3 – Intensive"
+  },
+  {
+   "row": 28,
+   "no": "GT-19",
+   "date": "2027-04-21",
+   "weekday": "Wednesday",
+   "cycle": "R3 – Intensive"
+  },
+  {
+   "row": 29,
+   "no": "GT-20",
+   "date": "2027-04-25",
+   "weekday": "Sunday",
+   "cycle": "R3 – Intensive"
+  },
+  {
+   "row": 30,
+   "no": "GT-21",
+   "date": "2027-04-29",
+   "weekday": "Thursday",
+   "cycle": "R3 – Intensive"
+  },
+  {
+   "row": 31,
+   "no": "GT-22",
+   "date": "2027-05-03",
+   "weekday": "Monday",
+   "cycle": "R3 – Intensive"
+  },
+  {
+   "row": 32,
+   "no": "GT-23",
+   "date": "2027-05-07",
+   "weekday": "Friday",
+   "cycle": "R4 – Final Revision"
+  },
+  {
+   "row": 33,
+   "no": "GT-24",
+   "date": "2027-05-11",
+   "weekday": "Tuesday",
+   "cycle": "R4 – Final Revision"
+  },
+  {
+   "row": 34,
+   "no": "GT-25",
+   "date": "2027-05-15",
+   "weekday": "Saturday",
+   "cycle": "R4 – Final Revision"
+  },
+  {
+   "row": 35,
+   "no": "GT-26",
+   "date": "2027-05-19",
+   "weekday": "Wednesday",
+   "cycle": "R4 – Final Revision"
+  }
+ ],
+ "subjects": [
+  {
+   "row": 5,
+   "no": 1,
+   "name": "Anatomy",
+   "group": "Pre-clinical",
+   "windows": [
+    "16 Jan – 18 Jan",
+    "06 Mar – 07 Mar",
+    "10 Apr",
+    "04 May"
+   ]
+  },
+  {
+   "row": 6,
+   "no": 2,
+   "name": "Physiology",
+   "group": "Pre-clinical",
+   "windows": [
+    "18 Jan – 20 Jan",
+    "07 Mar – 09 Mar",
+    "11 Apr",
+    "04 May – 05 May"
+   ]
+  },
+  {
+   "row": 7,
+   "no": 3,
+   "name": "Biochemistry",
+   "group": "Pre-clinical",
+   "windows": [
+    "20 Jan – 23 Jan",
+    "09 Mar – 10 Mar",
+    "11 Apr – 12 Apr",
+    "05 May"
+   ]
+  },
+  {
+   "row": 8,
+   "no": 4,
+   "name": "Pathology",
+   "group": "Para-clinical",
+   "windows": [
+    "24 Jan – 26 Jan",
+    "10 Mar – 13 Mar",
+    "12 Apr – 14 Apr",
+    "05 May – 06 May"
+   ]
+  },
+  {
+   "row": 9,
+   "no": 5,
+   "name": "Pharmacology",
+   "group": "Para-clinical",
+   "windows": [
+    "27 Jan – 31 Jan",
+    "13 Mar – 17 Mar",
+    "15 Apr",
+    "06 May – 08 May"
+   ]
+  },
+  {
+   "row": 10,
+   "no": 6,
+   "name": "Microbiology",
+   "group": "Para-clinical",
+   "windows": [
+    "31 Jan – 02 Feb",
+    "17 Mar – 18 Mar",
+    "18 Apr",
+    "08 May – 09 May"
+   ]
+  },
+  {
+   "row": 11,
+   "no": 7,
+   "name": "Forensic Medicine (FMT)",
+   "group": "Para-clinical",
+   "windows": [
+    "02 Feb – 03 Feb",
+    "18 Mar – 19 Mar",
+    "19 Apr",
+    "09 May"
+   ]
+  },
+  {
+   "row": 12,
+   "no": 8,
+   "name": "Community Medicine (PSM)",
+   "group": "Para-clinical",
+   "windows": [
+    "03 Feb – 08 Feb",
+    "19 Mar – 22 Mar",
+    "19 Apr – 20 Apr",
+    "09 May – 12 May"
+   ]
+  },
+  {
+   "row": 13,
+   "no": 9,
+   "name": "General Medicine",
+   "group": "Clinical",
+   "windows": [
+    "08 Feb – 14 Feb",
+    "22 Mar – 26 Mar",
+    "20 Apr – 23 Apr",
+    "12 May – 13 May"
+   ]
+  },
+  {
+   "row": 14,
+   "no": 10,
+   "name": "Dermatology",
+   "group": "Clinical",
+   "windows": [
+    "14 Feb – 15 Feb",
+    "26 Mar",
+    "23 Apr",
+    "14 May"
+   ]
+  },
+  {
+   "row": 15,
+   "no": 11,
+   "name": "Psychiatry",
+   "group": "Clinical",
+   "windows": [
+    "15 Feb",
+    "27 Mar",
+    "23 Apr",
+    "14 May"
+   ]
+  },
+  {
+   "row": 16,
+   "no": 12,
+   "name": "General Surgery",
+   "group": "Clinical",
+   "windows": [
+    "16 Feb – 20 Feb",
+    "27 Mar – 30 Mar",
+    "23 Apr – 26 Apr",
+    "14 May – 16 May"
+   ]
+  },
+  {
+   "row": 17,
+   "no": 13,
+   "name": "Orthopaedics",
+   "group": "Clinical",
+   "windows": [
+    "21 Feb",
+    "30 Mar",
+    "27 Apr",
+    "16 May"
+   ]
+  },
+  {
+   "row": 18,
+   "no": 14,
+   "name": "Anaesthesia",
+   "group": "Clinical",
+   "windows": [
+    "22 Feb",
+    "30 Mar – 02 Apr",
+    "27 Apr",
+    "16 May"
+   ]
+  },
+  {
+   "row": 19,
+   "no": 15,
+   "name": "Radiology",
+   "group": "Clinical",
+   "windows": [
+    "22 Feb – 23 Feb",
+    "02 Apr",
+    "27 Apr",
+    "16 May"
+   ]
+  },
+  {
+   "row": 20,
+   "no": 16,
+   "name": "Obstetrics & Gynaecology (OBG)",
+   "group": "Clinical",
+   "windows": [
+    "23 Feb – 28 Feb",
+    "02 Apr – 04 Apr",
+    "28 Apr – 30 Apr",
+    "17 May"
+   ]
+  },
+  {
+   "row": 21,
+   "no": 17,
+   "name": "Paediatrics",
+   "group": "Clinical",
+   "windows": [
+    "28 Feb – 01 Mar",
+    "04 Apr – 06 Apr",
+    "30 Apr",
+    "18 May"
+   ]
+  },
+  {
+   "row": 22,
+   "no": 18,
+   "name": "ENT",
+   "group": "Clinical",
+   "windows": [
+    "02 Mar",
+    "06 Apr – 07 Apr",
+    "01 May",
+    "18 May"
+   ]
+  },
+  {
+   "row": 23,
+   "no": 19,
+   "name": "Ophthalmology",
+   "group": "Clinical",
+   "windows": [
+    "03 Mar",
+    "07 Apr",
+    "01 May",
+    "18 May"
+   ]
+  }
+ ],
+ "cycles": [
+  {
+   "name": "R1 – Comprehensive",
+   "dates": "Sat 16 Jan – Fri 05 Mar",
+   "gts": "GT-01 → GT-07 (7)",
+   "focus": "Concepts + notes, subject MCQs, PYQs, image Qs; start error notebook"
+  },
+  {
+   "name": "R2 – Consolidation",
+   "dates": "Sat 06 Mar – Fri 09 Apr",
+   "gts": "GT-08 → GT-16 (9)",
+   "focus": "High-yield & volatile facts, clinical concepts, previously wrong MCQs, PYQs"
+  },
+  {
+   "name": "R3 – Intensive",
+   "dates": "Sat 10 Apr – Mon 03 May",
+   "gts": "GT-17 → GT-22 (6)",
+   "focus": "Rapid revision: tables, images, algorithms, bookmarks, error notebook"
+  },
+  {
+   "name": "R4 – Final Revision",
+   "dates": "Tue 04 May – Thu 20 May",
+   "gts": "GT-23 → GT-26 (4)",
+   "focus": "Active recall: volatile lists, bookmarks, PYQs, images, error notebook"
+  }
+ ],
+ "assumptions": [
+  "1. This is a REVISION plan: it assumes you have already studied all 19 subjects once (classes/notes done).",
+  "2. A study day = 2 main sessions of 3 h (each split into two 1.5 h blocks) + 2 h MCQ/PYQ + 1 h images/volatile + 1 h active recall = 10 h.",
+  "3. A Grand Test day is a full day: test (3.5 h) + same-day analysis (3.5 h) + error notebook (1.5 h) = 8.5 h. No new subject is loaded on GT days. The next day's 1 h recall slot is used to re-attempt that GT's wrong/guessed questions (yellow 'follow-up').",
+  "4. ADJUSTMENT: with a GT every 4 days in R2–R4, a buffer every 7 days would leave too few study days for R4. Buffers in R2–R4 are therefore every 8 days (before every second GT), and the longest stretches without a buffer are 10 days (6–15 Mar and 11–20 May). GT-day evenings act as mini-buffers. All 19 subjects are still fully covered in every revision; nothing is dropped.",
+  "5. Subject time follows syllabus volume, difficulty and exam weightage (Medicine, Surgery, OBG, Pathology, PSM, Pharmacology largest). Later revisions are shorter (R2 ≈ 63% of R1, R3 ≈ 43%, R4 ≈ 31%) because recall gets faster.",
+  "6. GT marking assumed +4 / −1 over 200 questions (max 800) – editable on the Grand Test Tracker."
+ ],
+ "schedule": [
+  {
+   "name": "STUDY DAY – 10 h",
+   "slots": [
+    {
+     "time": "07:00–08:00",
+     "activity": "Active recall: yesterday's topics + error notebook (GT follow-up on the day after a GT)",
+     "duration": null
+    },
+    {
+     "time": "08:00–08:45",
+     "activity": "Breakfast / break",
+     "duration": null
+    },
+    {
+     "time": "08:45–11:45",
+     "activity": "Session 1 – main subject (blocks 1–2)",
+     "duration": null
+    },
+    {
+     "time": "11:45–12:00",
+     "activity": "Short break",
+     "duration": null
+    },
+    {
+     "time": "12:00–13:00",
+     "activity": "MCQs + PYQs on Session 1 topics",
+     "duration": null
+    },
+    {
+     "time": "13:00–14:30",
+     "activity": "Lunch + 20-min power nap",
+     "duration": null
+    },
+    {
+     "time": "14:30–17:30",
+     "activity": "Session 2 – main subject (blocks 3–4)",
+     "duration": null
+    },
+    {
+     "time": "17:30–18:15",
+     "activity": "Walk / exercise / tea",
+     "duration": null
+    },
+    {
+     "time": "18:15–19:15",
+     "activity": "MCQs + PYQs on Session 2 topics",
+     "duration": null
+    },
+    {
+     "time": "19:15–20:15",
+     "activity": "Dinner / family time",
+     "duration": null
+    },
+    {
+     "time": "20:15–21:15",
+     "activity": "Image-based Qs + volatile topics of the day",
+     "duration": null
+    },
+    {
+     "time": "21:15–21:30",
+     "activity": "Update Daily Progress Tracker, plan tomorrow",
+     "duration": null
+    },
+    {
+     "time": "22:30",
+     "activity": "Sleep (7.5–8 h is non-negotiable)",
+     "duration": null
+    }
+   ]
+  },
+  {
+   "name": "GRAND TEST DAY – 8.5 h",
+   "slots": [
+    {
+     "time": "07:00–08:30",
+     "activity": "Light breakfast, no new reading (5-min formula/table glance only)",
+     "duration": null
+    },
+    {
+     "time": "09:00–12:30",
+     "activity": "Full-length GT – 200 Q, exam conditions",
+     "duration": null
+    },
+    {
+     "time": "12:30–14:00",
+     "activity": "Lunch + rest (don't check answers yet)",
+     "duration": null
+    },
+    {
+     "time": "14:00–17:30",
+     "activity": "Analysis: every wrong, guessed & unattempted Q; tag mistake category; read explanations",
+     "duration": null
+    },
+    {
+     "time": "17:30–18:30",
+     "activity": "Break / walk",
+     "duration": null
+    },
+    {
+     "time": "18:30–20:00",
+     "activity": "Error notebook entries + 3 action points + revise the 2–3 weakest concepts",
+     "duration": null
+    },
+    {
+     "time": "20:00 onwards",
+     "activity": "Fill Grand Test Tracker, relax, sleep early",
+     "duration": null
+    }
+   ]
+  },
+  {
+   "name": "BUFFER DAY – 9 h",
+   "slots": [
+    {
+     "time": "07:00–08:00",
+     "activity": "Active recall",
+     "duration": null
+    },
+    {
+     "time": "08:45–11:45",
+     "activity": "Backlog block 1 – unfinished topics of the week",
+     "duration": null
+    },
+    {
+     "time": "12:00–13:00",
+     "activity": "Pending MCQs / PYQs",
+     "duration": null
+    },
+    {
+     "time": "14:30–17:30",
+     "activity": "Backlog block 2 or weak subject from the last GT",
+     "duration": null
+    },
+    {
+     "time": "18:15–19:15",
+     "activity": "GT-analysis backlog / error notebook",
+     "duration": null
+    },
+    {
+     "time": "Evening",
+     "activity": "No backlog? Extra image Qs or volatile topics – otherwise rest",
+     "duration": null
+    }
+   ]
+  }
+ ],
+ "howto": [
+  "EVERY NIGHT (5 min): Daily Progress Tracker → fill Topics Completed, MCQs attempted/correct, PYQs, image Qs, effective hours and set Revision Completed = Yes / Partial / No. Master Calendar status and the Monthly Calendar ☐ update themselves.",
+  "AFTER EACH GT: Grand Test Tracker → Correct, Incorrect, mistake counts per category, weak subjects, action points; set Analysis Completed = Yes once analysed. Log each wrong/guessed question in the Error Notebook.",
+  "WHEN A SUBJECT FINISHES: Subject Revision Tracker → set that revision's status to Completed and type the date. Use In Progress while you are mid-way.",
+  "BUFFER DAYS: clear anything marked Partial/No in the tracker first; if the Backlog tile on the Dashboard is 0, use the day for weak subjects (Error Notebook radar) and images.",
+  "DASHBOARD: revision tiles = % of 19 subjects marked Completed in that revision; Backlog = past days not marked Yes; Pending GT analyses = GTs entered but not analysed. Score/accuracy lines should trend upward across R2–R4; if MCQ accuracy drops below ~60% for a week, add that subject to the next buffer day.",
+  "PRINTING: Monthly Calendar prints one month per A4 landscape page (File → Print, ‘Fit all columns on one page’ is pre-set)."
+ ],
+ "abbreviations": "Abbreviations: ANAT Anatomy · PHYS Physiology · BIOC Biochemistry · PATH Pathology · PHAR Pharmacology · MICR Microbiology · FMT Forensic Medicine · PSM Community Medicine · MED General Medicine · DERM Dermatology · PSY Psychiatry · SURG General Surgery · ORTH Orthopaedics · ANES Anaesthesia · RADIO Radiology · OBG Obstetrics & Gynaecology · PED Paediatrics · ENT ENT · OPH Ophthalmology · GT Grand Test · R1–R4 revision · ☐ open / ◐ partial / ☑ done (auto from Daily Tracker – tick it on paper too)",
+ "lists": {
+  "subjects": [
+   "Anatomy",
+   "Physiology",
+   "Biochemistry",
+   "Pathology",
+   "Pharmacology",
+   "Microbiology",
+   "Forensic Medicine (FMT)",
+   "Community Medicine (PSM)",
+   "General Medicine",
+   "Dermatology",
+   "Psychiatry",
+   "General Surgery",
+   "Orthopaedics",
+   "Anaesthesia",
+   "Radiology",
+   "Obstetrics & Gynaecology (OBG)",
+   "Paediatrics",
+   "ENT",
+   "Ophthalmology"
+  ],
+  "mistakeCategories": [
+   "Conceptual error",
+   "Knowledge gap",
+   "Silly mistake",
+   "Incorrect guess",
+   "Misinterpretation of question",
+   "Time-management issue"
+  ],
+  "priority": [
+   "High",
+   "Medium",
+   "Low"
+  ],
+  "status": [
+   "Not Started",
+   "In Progress",
+   "Completed"
+  ],
+  "source": [
+   "Grand Test",
+   "Subject MCQs",
+   "PYQ",
+   "Image Q",
+   "Reading/Notes"
+  ]
+ }
+}

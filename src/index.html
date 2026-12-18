@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <title>NEET PG Planner</title>
+        <base href="/" />
+        <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+        <meta name="description" content="NEET PG 2027 revision planner: daily plan, progress log, grand tests and error notebook." />
+        <meta name="theme-color" content="#f3f5f9" media="(prefers-color-scheme: light)" />
+        <meta name="theme-color" content="#0c1020" media="(prefers-color-scheme: dark)" />
+        <meta name="apple-mobile-web-app-capable" content="yes" />
+        <meta name="mobile-web-app-capable" content="yes" />
+        <meta name="apple-mobile-web-app-title" content="PG Planner" />
+        <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+        <meta name="format-detection" content="telephone=no" />
+        <link rel="manifest" href="manifest.webmanifest" />
+        <link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png" />
+        <link rel="apple-touch-icon" href="icons/apple-touch-icon.png" />
+        <script>
+            // Apply the saved theme before Angular boots so there is no white flash on a dark iPad.
+            (function () {
+                try {
+                    var t = localStorage.getItem('pg.theme') || 'system';
+                    var dark = t === 'dark' || (t === 'system' && window.matchMedia('(prefers-color-scheme: dark)').matches);
+                    if (dark) document.documentElement.classList.add('app-dark');
+                } catch (e) {}
+            })();
+        </script>
+    </head>
+    <body>
+        <app-root></app-root>
+        <noscript>Turn on JavaScript to use the planner.</noscript>
+    </body>
+</html>

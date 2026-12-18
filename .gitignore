@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.angular/
+.vercel/
+backend/instance/
+__pycache__/
+*.pyc
+.venv/
+.env*
