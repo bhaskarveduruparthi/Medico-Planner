@@ -44,6 +44,12 @@ SUBJECT_STATUS = {"Not Started", "In Progress", "Completed"}
 def create_app():
     app = Flask(__name__, static_folder=None)
     db_url = os.environ.get("DATABASE_URL") or os.environ.get("POSTGRES_URL")
+    if not db_url:
+        # Marketplace connections can add a prefix (e.g. STORAGE_DATABASE_URL).
+        for key in sorted(os.environ):
+            if key.endswith(("_DATABASE_URL", "_POSTGRES_URL")) and os.environ[key].startswith(("postgres://", "postgresql://")):
+                db_url = os.environ[key]
+                break
     # On Vercel the filesystem is temporary: without a real database her entries would vanish,
     # so the API refuses to save anything until a Postgres database is connected.
     db_missing = bool(os.environ.get("VERCEL")) and not db_url
